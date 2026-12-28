@@ -14,3 +14,14 @@ venv/
 __pycache__/
 # prueba local; el vídeo definitivo se guarda con otro nombre
 signos/aries-2027/aries-2027.mp4
+.env*
+*.key
+fr/
+pv/
+k/
+*.wav
+*.npy
+node_modules/
+v/
+venv/
+final.mp4

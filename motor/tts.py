@@ -6,7 +6,7 @@ def post(p,b):
     except urllib.error.HTTPError as e: return b'ERR '+e.read()[:400]
 T=open('guion.txt').read().strip()
 def voz():
-    r=post('/v1/text-to-speech/U9TSK9KHMlMU2qkeXlQP/with-timestamps?output_format=mp3_44100_128',{'text':T,'model_id':'eleven_multilingual_v2','language_code':'es','seed':7,'voice_settings':{'stability':.4,'similarity_boost':.8,'style':.35,'speed':1.1}})
+    r=post('/v1/text-to-speech/3amlBWhQrrewyPfd6zPh/with-timestamps?output_format=mp3_44100_128',{'text':T,'model_id':'eleven_multilingual_v2','language_code':'es','seed':7,'voice_settings':{'stability':.5,'similarity_boost':.8,'style':.3,'speed':.95}})
     if r[:3]==b'ERR': return print(r)
     d=json.loads(r);open('voz.mp3','wb').write(base64.b64decode(d['audio_base64']));al=d['alignment'];w=[];c=''
     for ch,s,e in zip(al['characters'],al['character_start_times_seconds'],al['character_end_times_seconds']):

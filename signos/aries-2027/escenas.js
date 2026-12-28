@@ -1,0 +1,27 @@
+function build(){const A=(t0,im,cam,o={})=>SH.push({t0,im,cam,...o});const fl=(l)=>.93+.07*S(l*11)*S(l*7.3);
+const eyes=(k,s)=>{for(const[x,y]of[[.334,.406],[.673,.404]]){const[p,q]=s.P(x,y);glow(p,q,70*s.k/1.43,'#ff8a1e',k*.42);glow(p,q,13*s.k/1.43,'#ffd890',k*.35)}};
+A(0,'cara',[[.5,.47,1.32],[.5,.43,1.12]],{lum:l=>.12+.88*ez((l-.25)/1.3),fog:.34,f:(l,u,s)=>eyes(.55+.45*ez(l*3)*(.8+.2*S(l*5)),s),top:l=>{constel(l-.5,ez((l-.5)*2)*.95)}});
+A(w(4)-.25,'saturno',[[.5,.5,1.0],[.5,.44,1.14]],{fog:.26,ash:46,acol:'230,200,140'});
+A(w(13)-.2,'saturno',[[.46,.9,2.2],[.54,.9,2.45]],{fog:.3,ash:30});
+A(w(16)-.2,'ojo',[[.5,.5,1.25],[.5,.5,1.05]],{fog:.16,ash:14});
+A(w(20)-.12,'tormenta',[[.5,.55,1.05],[.5,.45,1.25]],{cut:1,fog:.4,fsp:3.5,ash:30,up:-.4,acol:'190,200,220',f:l=>{const f=Math.max(Math.exp(-l*9),.8*Math.exp(-Math.abs(l-1.15)*16));c.save();c.globalCompositeOperation='screen';c.globalAlpha=f*.5;c.fillStyle='#b9c6e8';c.fillRect(0,0,W,H);c.restore()}});
+A(w(25)-.3,'reloj',[[.5,.5,1.0],[.5,.5,1.13]],{x:.6,lum:fl,top:l=>title('FORTUNA',l-.1)});
+A(w(33)-.2,'monedas',[[.42,.55,1.25],[.56,.55,1.15]],{lum:fl,fog:.22});
+A(w(36)-.2,'reloj',[[.5,.42,1.7],[.5,.56,1.85]],{lum:fl,fog:.25});
+A(w(42)-.3,'amor',[[.5,.5,1.0],[.5,.5,1.12]],{x:.6,fog:.36,ash:22,acol:'190,205,235',top:l=>title('AMOR',l-.1)});
+A(w(50)-.2,'rosa',[[.5,.55,1.3],[.5,.5,1.1]],{lum:fl,fog:.22});
+A(w(54)-.2,'amor',[[.3,.5,1.7],[.66,.5,1.7]],{fog:.34,ash:20,acol:'190,205,235'});
+A(w(60)-.3,'puerta',[[.5,.5,1.0],[.5,.48,1.3]],{x:.6,fog:.42,shake:l=>{const q=l-(e(65)-.25-w(60)+.3);return q>0?16*Math.exp(-q*7):0},lum:l=>{const q=l-(e(65)-.25-w(60)+.3);return q>0?.35+.65*ez(q*1.2):1},top:l=>title('CAMINO',l-.1)});
+A(w(69)-.25,'abierta',[[.5,.5,1.35],[.5,.5,1.05]],{fog:.38,ash:50,lum:l=>.5+.5*ez(l*1.2)});
+A(w(74)-.3,'velas',[[.5,.5,1.0],[.5,.5,1.16]],{x:.6,lum:fl,fog:.4,top:l=>title('2 DE AGOSTO',l-.9,'ECLIPSE TOTAL')});
+A(w(81)-.15,'eclipse',[[.5,.5,1.0],[.5,.4,1.28]],{fog:.24,ash:36,f:l=>{const f=Math.exp(-l*3.2);c.save();c.globalCompositeOperation='screen';c.globalAlpha=f*.75;c.fillStyle='#fff0cf';c.fillRect(0,0,W,H);c.restore()}});
+A(w(92)-.15,'cara',[[.5,.41,1.75],[.5,.41,2.0]],{fog:.34,f:(l,u,s)=>{eyes(1,s);c.save();c.globalCompositeOperation='multiply';c.globalAlpha=.55;c.fillStyle='#ff4a30';c.fillRect(0,0,W,H);c.restore()}});
+A(w(96)-.2,'velas',[[.5,.5,1.35],[.5,.5,1.5]],{lum:l=>.55*fl(l),fog:.4,top:l=>{gold('IX',540,660,330,ez((l-1.15)*2.4),10);gold('NUEVE',540,880,58,ez((l-1.5)*2.4),22)}});
+A(w(100)-.2,'perfil',[[.5,.5,1.05],[.5,.47,1.2]],{fog:.5,ash:80,acol:'255,70,40',f:l=>{const k=ez((l-.9)*1.6);c.save();c.globalCompositeOperation='multiply';c.globalAlpha=k;c.fillStyle='#ff2a1c';c.fillRect(0,0,W,H);c.restore();glow(540,1500,1000,'#8f0f08',k*.8)}});
+A(w(104)-.2,'ojo',[[.5,.5,1.1],[.5,.5,1.4]],{fog:.16,ash:14});
+A(w(110)-.15,'saturno',[[.5,.56,1.2],[.5,.52,1.4]],{fog:.25,ash:40,acol:'230,200,140'});
+A(w(113)-.2,'tormenta',[[.5,.35,1.55],[.5,.4,1.3]],{fog:.4,fsp:3,ash:30,up:-.4,acol:'190,200,220',f:l=>{const f=.7*Math.exp(-Math.abs(l-1.5)*14);c.save();c.globalCompositeOperation='screen';c.globalAlpha=f*.6;c.fillStyle='#b9c6e8';c.fillRect(0,0,W,H);c.restore()}});
+A(w(120)-.25,'cara',[[.5,.42,1.55],[.5,.44,1.2]],{lum:l=>mix(.95,.07,ez(l/2)),fog:.3,f:(l,u,s)=>eyes(1,s)});
+A(w(121)-.08,'embiste',[[.5,.5,1.0],[.5,.4,2.1]],{cut:1,fast:1,fog:.3,fsp:6,ash:110,up:2.4,shake:(l,u)=>5+34*u*u});
+A(e(122)-.12,'',[[0,0,1],[0,0,1]],{cut:1,fog:.12,ash:26,top:l=>{const a=ez((l-.12)*2.6);glyph(540,780,1.7,a);gold('ARIES',540,1060,118,a,30);gold('2027',540,1175,60,a,24)}})}
+const SUB=[[0,0,'*Aries.*'],[1,3,'Escucha con *atención.*'],[4,7,'En *2027,*'],[8,9,'*Saturno* camina'],[10,12,'sobre tu *signo.*'],[13,15,'Todo el *año.*'],[16,19,'No viene a *castigarte…*'],[20,24,'Viene a ponerte a *prueba.*'],[25,26,'Tu *fortuna.*'],[27,29,'Algo que *esperas*'],[30,32,'va a *tardar.*'],[33,35,'No lo *fuerces.*'],[36,39,'Lo que llega *despacio…*'],[40,41,'se *queda.*'],[42,43,'El *amor.*'],[44,47,'Alguien *cerca* de ti'],[48,49,'guarda *silencio.*'],[50,50,'*Pregunta.*'],[51,53,'Y esta vez,'],[54,56,'escucha la *respuesta*'],[57,59,'hasta el *final.*'],[60,61,'Tu *camino.*'],[62,65,'Una puerta se *cerrará.*'],[66,68,'No la *golpees.*'],[69,71,'Mira *cuál* ha'],[72,73,'quedado *abierta.*'],[74,77,'Y marca esta *fecha:*'],[78,80,'*dos de agosto.*'],[81,84,'El Sol se *apagará*'],[85,87,'en pleno *día.*'],[88,91,'Antes de esa *sombra,*'],[92,95,'no decidas con *rabia.*'],[96,97,'Tu *número,*'],[98,99,'el *nueve.*'],[100,101,'Tu *color,*'],[102,103,'el *rojo.*'],[104,105,'Tu *advertencia:*'],[106,109,'no confundas la *prisa…*'],[110,112,'con el *destino.*'],[113,115,'Porque el *carnero*'],[116,119,'no retrocede por *miedo.*'],[120,120,'*Retrocede…*'],[121,122,'para *embestir.*']];
