@@ -1,6 +1,6 @@
 # PISCIS + PISCIS|♓♓||#8a1010|¿CUÁNTO PEGAN?
 piscis-cara signo=PISCIS+♓ | *Piscis.*
-piscis-perfil espejo signo=PISCIS+♓ | Y *Piscis.*
+piscis-perfil espejo | Y *Piscis.*
 
 manos latido | Dos peces. / El mismo *remolino.*
 

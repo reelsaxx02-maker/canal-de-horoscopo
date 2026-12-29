@@ -1,6 +1,6 @@
 # GÉMINIS + GÉMINIS|♊♊||#8a1010|¿CUÁNTO PEGAN?
 geminis-cara signo=GÉMINIS+♊ | *Géminis.*
-geminis-perfil espejo signo=GÉMINIS+♊ | Y *Géminis.*
+geminis-perfil espejo | Y *Géminis.*
 
 luna latido | En esta pareja / hay *cuatro* personas.
 

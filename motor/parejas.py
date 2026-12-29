@@ -8,7 +8,7 @@ I=[('hilo','manos','copas','rosa'),('manos','fuego','espejo','hilo'),('luna','hi
 def main():
     for k,l in enumerate(x for x in open(D+'parejas.txt') if x.strip()):
         h,g,u,r,c,f=[x.strip() for x in l.split('::')];a,b,n=h.split();A,ga,na=N[a].split();B,gb,nb=N[b].split();i=I[(k*5+k//12)%6]
-        ini=f"{a}-cara signo={A}+{ga} | *{na}.*\n"+(f"{b}-cara signo={B}+{gb} | Y *{nb}.*" if a!=b else f"{a}-perfil espejo signo={A}+{ga} | Y *{na}.*")
+        ini=f"{a}-cara signo={A}+{ga} | *{na}.*\n"+(f"{b}-cara signo={B}+{gb} | Y *{nb}.*" if a!=b else f"{a}-perfil espejo | Y *{na}.*")
         fin=f.split(' / ');z=f"{b}-{'firme' if k%2 else 'accion'}"
         open(D+f'{a}-{b}.txt','w').write(f"""# {A} + {B}|{ga}{gb}||#8a1010|¿CUÁNTO PEGAN?
 {ini}

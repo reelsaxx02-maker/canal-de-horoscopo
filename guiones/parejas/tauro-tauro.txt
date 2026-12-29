@@ -1,6 +1,6 @@
 # TAURO + TAURO|♉♉||#8a1010|¿CUÁNTO PEGAN?
 tauro-cara signo=TAURO+♉ | *Tauro.*
-tauro-perfil espejo signo=TAURO+♉ | Y *Tauro.*
+tauro-perfil espejo | Y *Tauro.*
 
 manos latido | Una casa. / Una mesa. / Y nadie se *va.*
 

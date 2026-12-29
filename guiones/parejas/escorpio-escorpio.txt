@@ -1,6 +1,6 @@
 # ESCORPIO + ESCORPIO|♏♏||#8a1010|¿CUÁNTO PEGAN?
 escorpio-cara signo=ESCORPIO+♏ | *Escorpio.*
-escorpio-perfil espejo signo=ESCORPIO+♏ | Y *Escorpio.*
+escorpio-perfil espejo | Y *Escorpio.*
 
 luna latido | Se vieron *todo.* / En un *segundo.*
 

@@ -1,6 +1,6 @@
 # VIRGO + VIRGO|♍♍||#8a1010|¿CUÁNTO PEGAN?
 virgo-cara signo=VIRGO+♍ | *Virgo.*
-virgo-perfil espejo signo=VIRGO+♍ | Y *Virgo.*
+virgo-perfil espejo | Y *Virgo.*
 
 luna latido | Nadie los *critica* tanto... / como ellos *mismos.*
 

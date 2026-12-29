@@ -1,6 +1,6 @@
 # SAGITARIO + SAGITARIO|♐♐||#8a1010|¿CUÁNTO PEGAN?
 sagitario-cara signo=SAGITARIO+♐ | *Sagitario.*
-sagitario-perfil espejo signo=SAGITARIO+♐ | Y *Sagitario.*
+sagitario-perfil espejo | Y *Sagitario.*
 
 fuego latido | Nadie sabe / dónde *duermen* mañana.
 

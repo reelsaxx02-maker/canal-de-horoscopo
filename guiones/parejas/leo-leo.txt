@@ -1,6 +1,6 @@
 # LEO + LEO|♌♌||#8a1010|¿CUÁNTO PEGAN?
 leo-cara signo=LEO+♌ | *Leo.*
-leo-perfil espejo signo=LEO+♌ | Y *Leo.*
+leo-perfil espejo | Y *Leo.*
 
 fuego latido | Dos *soles.* / Un solo *cielo.*
 

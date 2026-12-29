@@ -1,6 +1,6 @@
 # ARIES + ARIES|♈♈||#8a1010|¿CUÁNTO PEGAN?
 aries-cara signo=ARIES+♈ | *Aries.*
-aries-perfil espejo signo=ARIES+♈ | Y *Aries.*
+aries-perfil espejo | Y *Aries.*
 
 hilo latido | Dos *incendios* / en la misma casa.
 

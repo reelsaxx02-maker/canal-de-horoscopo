@@ -1,6 +1,6 @@
 # CÁNCER + CÁNCER|♋♋||#8a1010|¿CUÁNTO PEGAN?
 cancer-cara signo=CÁNCER+♋ | *Cáncer.*
-cancer-perfil espejo signo=CÁNCER+♋ | Y *Cáncer.*
+cancer-perfil espejo | Y *Cáncer.*
 
 manos latido | Dos corazones / con la misma *cicatriz.*
 

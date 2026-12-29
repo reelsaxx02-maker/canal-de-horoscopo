@@ -1,6 +1,6 @@
 # LIBRA + LIBRA|♎♎||#8a1010|¿CUÁNTO PEGAN?
 libra-cara signo=LIBRA+♎ | *Libra.*
-libra-perfil espejo signo=LIBRA+♎ | Y *Libra.*
+libra-perfil espejo | Y *Libra.*
 
 manos latido | ¿Quién *decide?* / Silencio.
 

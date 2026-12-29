@@ -1,6 +1,6 @@
 # CAPRICORNIO + CAPRICORNIO|♑♑||#8a1010|¿CUÁNTO PEGAN?
 capricornio-cara signo=CAPRICORNIO+♑ | *Capricornio.*
-capricornio-perfil espejo signo=CAPRICORNIO+♑ | Y *Capricornio.*
+capricornio-perfil espejo | Y *Capricornio.*
 
 hilo latido | Tardaron *un año* / en decir te *quiero.*
 

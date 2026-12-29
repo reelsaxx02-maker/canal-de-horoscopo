@@ -1,6 +1,6 @@
 # ACUARIO + ACUARIO|♒♒||#8a1010|¿CUÁNTO PEGAN?
 acuario-cara signo=ACUARIO+♒ | *Acuario.*
-acuario-perfil espejo signo=ACUARIO+♒ | Y *Acuario.*
+acuario-perfil espejo | Y *Acuario.*
 
 fuego latido | Raros. / Por fin... / *iguales.*
 
