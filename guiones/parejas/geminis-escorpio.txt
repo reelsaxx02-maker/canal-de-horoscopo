@@ -1,0 +1,16 @@
+# GÉMINIS + ESCORPIO|♊♏||#8a1010|¿CUÁNTO PEGAN?
+geminis-cara signo=GÉMINIS+♊ | *Géminis.*
+escorpio-cara signo=ESCORPIO+♏ | Y *Escorpio.*
+
+amor latido | Uno lo cuenta *todo.* / El otro sabe / que *no* es todo.
+
+fuego titulo=LO_QUE_LOS_UNE | Se *fascinan.* / Uno es *enigma.* / El otro, *acertijo.*
+
+copas titulo=LO_QUE_LOS_ROMPE | Escorpio busca el *fondo.* / Géminis cambia de *tema.*
+
+manos titulo=EL_SECRETO silencio | Una respuesta *directa.* / Vale más que *cien* detalles.
+
+velas latido pct=43 | En el *amor...* / {*43 por ciento.*|cuarenta y tres por ciento.}
+
+geminis-ojo apaga | Con Escorpio, la *verdad...*
+escorpio-accion corte final | siempre llega *antes.*

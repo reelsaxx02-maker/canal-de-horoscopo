@@ -1,0 +1,16 @@
+# ARIES + VIRGO|♈♍||#8a1010|¿CUÁNTO PEGAN?
+aries-cara signo=ARIES+♈ | *Aries.*
+virgo-cara signo=VIRGO+♍ | Y *Virgo.*
+
+manos latido | Uno *salta.* / El otro ya contó / los *metros.*
+
+fuego titulo=LO_QUE_LOS_UNE | Aries le quita el *miedo.* / Virgo le evita la *caída.*
+
+espejo titulo=LO_QUE_LOS_ROMPE | Para uno es un *consejo.* / Para el otro es una *crítica.*
+
+hilo titulo=EL_SECRETO silencio | Virgo, elige *una* cosa. / Calla las otras *nueve.*
+
+velas latido pct=46 | En el *amor...* / {*46 por ciento.*|cuarenta y seis por ciento.}
+
+aries-ojo apaga | El que salta y el que *mide...*
+virgo-firme corte final | llegan más *lejos.*

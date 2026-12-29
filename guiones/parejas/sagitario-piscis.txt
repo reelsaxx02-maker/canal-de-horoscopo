@@ -1,0 +1,16 @@
+# SAGITARIO + PISCIS|♐♓||#8a1010|¿CUÁNTO PEGAN?
+sagitario-cara signo=SAGITARIO+♐ | *Sagitario.*
+piscis-cara signo=PISCIS+♓ | Y *Piscis.*
+
+hilo latido | Los dos *creen.* / En cosas *distintas.*
+
+manos titulo=LO_QUE_LOS_UNE | Sueños. Viajes. / Y una fe que *contagia.*
+
+copas titulo=LO_QUE_LOS_ROMPE | Una verdad *cruda.* / Un corazón *blando.*
+
+rosa titulo=EL_SECRETO silencio | Sagitario, cuenta hasta *tres.* / Y luego *habla.*
+
+velas latido pct=54 | En el *amor...* / {*54 por ciento.*|cincuenta y cuatro por ciento.}
+
+sagitario-ojo apaga | La flecha cruza el *mar...*
+piscis-firme corte final | si alguien le enseña / la *orilla.*

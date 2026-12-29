@@ -1,0 +1,16 @@
+# ARIES + GÉMINIS|♈♊||#8a1010|¿CUÁNTO PEGAN?
+aries-cara signo=ARIES+♈ | *Aries.*
+geminis-cara signo=GÉMINIS+♊ | Y *Géminis.*
+
+amor latido | Esto empieza con una *broma.* / Y termina muy *tarde.*
+
+fuego titulo=LO_QUE_LOS_UNE | Nunca se *aburren.* / Uno propone. / El otro *sube* la apuesta.
+
+copas titulo=LO_QUE_LOS_ROMPE | Aries dice lo que *siente.* / Géminis dice lo que *piensa.* / No siempre es lo *mismo.*
+
+manos titulo=EL_SECRETO silencio | Menos *juegos.* / Una verdad completa / cada *noche.*
+
+velas latido pct=83 | En el *amor...* / {*83 por ciento.*|ochenta y tres por ciento.}
+
+aries-ojo apaga | El aire no apaga este *fuego...*
+geminis-accion corte final | lo *multiplica.*

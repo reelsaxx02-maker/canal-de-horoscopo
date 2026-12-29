@@ -1,0 +1,16 @@
+# TAURO + ESCORPIO|♉♏||#8a1010|¿CUÁNTO PEGAN?
+tauro-cara signo=TAURO+♉ | *Tauro.*
+escorpio-cara signo=ESCORPIO+♏ | Y *Escorpio.*
+
+manos latido | No fue *casualidad.* / Se *reconocieron.*
+
+fuego titulo=LO_QUE_LOS_UNE | Son *opuestos.* / Y se desean / como si fuera la *última* vez.
+
+espejo titulo=LO_QUE_LOS_ROMPE | Los dos son *celosos.* / Ninguno lo *admite.*
+
+hilo titulo=EL_SECRETO silencio | Dilo en voz alta. / Tengo *miedo* de perderte.
+
+velas latido pct=82 | En el *amor...* / {*82 por ciento.*|ochenta y dos por ciento.}
+
+tauro-ojo apaga | Lo que ninguno *suelta...*
+escorpio-accion corte final | nadie lo puede *quitar.*

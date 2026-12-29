@@ -1,0 +1,28 @@
+# VIRGO|♍|5 CINCO|#b9b09a
+cara | *Virgo.* / Lo que esperas / ya viene en *camino.*
+
+lejos | A finales de *julio,* / *Júpiter* entra en tu signo. / Hacía doce *años.*
+ojo latido | Pero no llega / para quien lo tiene todo / *perfecto.*
+firme corte trueno | Llega para quien / se *atreve.*
+
+mapa titulo=FORTUNA | Tu *fortuna.* / Tienes algo *guardado* / casi listo.
+monton | Enséñalo. / Aunque le falte *algo.*
+reloj | Casi perfecto y *visible...* / vale más que perfecto / y *escondido.*
+
+amor titulo=AMOR | El *amor.* / Corriges cuando quieres / *cuidar.*
+rosa silencio | Esta vez, solo *abraza.*
+
+puerta titulo=CAMINO | Tu *camino.* / La primera mitad del año / será de *silencio.*
+bosque | No es castigo. / Es *preparación.*
+
+velas latido titulo=FINALES_DE_JULIO sub=JÚPITER_ENTRA_EN_VIRGO | Y marca esta *fecha:* / finales de *julio.*
+luna golpe | Se abre tu *año.* / Di que *sí* / antes de sentirte listo.
+
+velas numero | Tu *número,* / el *cinco.*
+perfil color | Tu *color,* / el *marfil.*
+ojo latido | Tu *advertencia:* / no confundas *esperar*...
+lejos | con *prepararte.*
+
+firme trueno latido | Porque la *semilla* / parece enterrada.
+cara apaga | Y solo está...
+accion corte final | a punto de *nacer.*

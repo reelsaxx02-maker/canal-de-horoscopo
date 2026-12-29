@@ -1,0 +1,16 @@
+# VIRGO + CAPRICORNIO|♍♑||#8a1010|¿CUÁNTO PEGAN?
+virgo-cara signo=VIRGO+♍ | *Virgo.*
+capricornio-cara signo=CAPRICORNIO+♑ | Y *Capricornio.*
+
+amor latido | No se prometen *nada.* / Lo *cumplen* todo.
+
+fuego titulo=LO_QUE_LOS_UNE | Misma *paciencia.* / Mismo *silencio.* / Misma meta.
+
+copas titulo=LO_QUE_LOS_ROMPE | El *deber* / se sienta entre los dos. / Cada *noche.*
+
+manos titulo=EL_SECRETO silencio | Dejen algo *sin hacer.* / Y acuéstense *temprano.*
+
+velas latido pct=95 | En el *amor...* / {*95 por ciento.*|noventa y cinco por ciento.}
+
+virgo-ojo apaga | Piedra sobre *piedra...*
+capricornio-accion corte final | esto no se *cae.*

@@ -1,0 +1,16 @@
+# VIRGO + LIBRA|♍♎||#8a1010|¿CUÁNTO PEGAN?
+virgo-cara signo=VIRGO+♍ | *Virgo.*
+libra-cara signo=LIBRA+♎ | Y *Libra.*
+
+manos latido | Uno busca lo *correcto.* / El otro, lo *bonito.*
+
+fuego titulo=LO_QUE_LOS_UNE | Buen gusto. / Buenas *formas.* / Y respeto.
+
+espejo titulo=LO_QUE_LOS_ROMPE | Virgo dice la *verdad.* / Libra la *disfraza.*
+
+hilo titulo=EL_SECRETO silencio | Verdad y *tacto.* / Las dos. / A la *vez.*
+
+velas latido pct=56 | En el *amor...* / {*56 por ciento.*|cincuenta y seis por ciento.}
+
+virgo-ojo apaga | La belleza sin verdad...
+libra-firme corte final | se *agrieta.*

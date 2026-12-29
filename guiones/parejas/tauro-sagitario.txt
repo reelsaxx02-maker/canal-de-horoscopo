@@ -1,0 +1,16 @@
+# TAURO + SAGITARIO|♉♐||#8a1010|¿CUÁNTO PEGAN?
+tauro-cara signo=TAURO+♉ | *Tauro.*
+sagitario-cara signo=SAGITARIO+♐ | Y *Sagitario.*
+
+hilo latido | Uno tiene las *llaves.* / El otro, el *boleto.*
+
+manos titulo=LO_QUE_LOS_UNE | Sagitario le hace *reír.* / Tauro le hace *volver.*
+
+copas titulo=LO_QUE_LOS_ROMPE | Uno siente *jaula.* / El otro siente *abandono.*
+
+rosa titulo=EL_SECRETO silencio | Pongan *fecha* a la vuelta. / Antes de cada *salida.*
+
+velas latido pct=38 | En el *amor...* / {*38 por ciento.*|treinta y ocho por ciento.}
+
+tauro-ojo apaga | No es difícil *quererse...*
+sagitario-firme corte final | es difícil *quedarse.*

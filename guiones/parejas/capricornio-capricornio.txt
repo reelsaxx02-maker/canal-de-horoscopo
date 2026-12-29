@@ -1,0 +1,16 @@
+# CAPRICORNIO + CAPRICORNIO|♑♑||#8a1010|¿CUÁNTO PEGAN?
+capricornio-cara signo=CAPRICORNIO+♑ | *Capricornio.*
+capricornio-perfil espejo signo=CAPRICORNIO+♑ | Y *Capricornio.*
+
+hilo latido | Tardaron *un año* / en decir te *quiero.*
+
+manos titulo=LO_QUE_LOS_UNE | Lealtad. Metas. / Y un humor / que solo *ellos* entienden.
+
+copas titulo=LO_QUE_LOS_ROMPE | Dos agendas. / Ningún *hueco.*
+
+rosa titulo=EL_SECRETO silencio | Reserven *una noche.* / Como si fuera / una *reunión.*
+
+velas latido pct=82 | En el *amor...* / {*82 por ciento.*|ochenta y dos por ciento.}
+
+capricornio-ojo apaga | Dos montañas *juntas...*
+capricornio-accion corte final | ya son una *cordillera.*

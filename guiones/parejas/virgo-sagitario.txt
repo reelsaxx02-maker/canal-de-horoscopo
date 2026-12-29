@@ -1,0 +1,16 @@
+# VIRGO + SAGITARIO|♍♐||#8a1010|¿CUÁNTO PEGAN?
+virgo-cara signo=VIRGO+♍ | *Virgo.*
+sagitario-cara signo=SAGITARIO+♐ | Y *Sagitario.*
+
+manos latido | Uno lee las *instrucciones.* / El otro ya las *tiró.*
+
+luna titulo=LO_QUE_LOS_UNE | Uno abre el *mundo.* / El otro evita el *desastre.*
+
+espejo titulo=LO_QUE_LOS_ROMPE | Para uno es *desorden.* / Para el otro es *vida.*
+
+rosa titulo=EL_SECRETO silencio | Un día *sin plan.* / Un día *con plan.* / Y en paz.
+
+velas latido pct=44 | En el *amor...* / {*44 por ciento.*|cuarenta y cuatro por ciento.}
+
+virgo-ojo apaga | Uno pone las *alas...*
+sagitario-firme corte final | el otro revisa las *plumas.*

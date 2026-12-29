@@ -1,0 +1,16 @@
+# LIBRA + ESCORPIO|♎♏||#8a1010|¿CUÁNTO PEGAN?
+libra-cara signo=LIBRA+♎ | *Libra.*
+escorpio-cara signo=ESCORPIO+♏ | Y *Escorpio.*
+
+hilo latido | Uno busca *equilibrio.* / El otro, el *abismo.*
+
+manos titulo=LO_QUE_LOS_UNE | Libra lo *suaviza.* / Escorpio lo *desnuda.* / El alma.
+
+copas titulo=LO_QUE_LOS_ROMPE | Libra es amable con *todos.* / Escorpio lleva la *cuenta.*
+
+rosa titulo=EL_SECRETO silencio | Libra, dilo *claro.* / Con quién. / Y *por qué.*
+
+velas latido pct=62 | En el *amor...* / {*62 por ciento.*|sesenta y dos por ciento.}
+
+libra-ojo apaga | La luz que se *asoma* al pozo...
+escorpio-accion corte final | también se ve a sí *misma.*

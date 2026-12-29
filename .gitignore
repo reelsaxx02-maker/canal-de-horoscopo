@@ -24,3 +24,7 @@ node_modules/
 v/
 venv/
 final.mp4
+hoja.png
+__pycache__/
+plan-tmp*
+hoja.png

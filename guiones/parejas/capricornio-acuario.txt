@@ -1,0 +1,16 @@
+# CAPRICORNIO + ACUARIO|♑♒||#8a1010|¿CUÁNTO PEGAN?
+capricornio-cara signo=CAPRICORNIO+♑ | *Capricornio.*
+acuario-cara signo=ACUARIO+♒ | Y *Acuario.*
+
+manos latido | Uno respeta las *reglas.* / El otro las *reescribe.*
+
+luna titulo=LO_QUE_LOS_UNE | Los dos llevan / a *Saturno* dentro. / Son más *serios* / de lo que parecen.
+
+espejo titulo=LO_QUE_LOS_ROMPE | Uno pide *compromiso.* / El otro pide *espacio.*
+
+rosa titulo=EL_SECRETO silencio | Escriban sus *propias* reglas. / Tres. / No *más.*
+
+velas latido pct=52 | En el *amor...* / {*52 por ciento.*|cincuenta y dos por ciento.}
+
+capricornio-ojo apaga | Lo antiguo y lo *nuevo...*
+acuario-firme corte final | pueden compartir *techo.*

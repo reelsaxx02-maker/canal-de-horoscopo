@@ -1,0 +1,28 @@
+# LIBRA|♎|6 SEIS|#3f6fae
+cara | *Libra.* / Alguien va a ponerte / a *elegir.*
+
+lejos | En {2027|dos mil veintisiete}, *Saturno* / se planta frente a tu signo. / Todo el *año.*
+ojo latido | Pesa cada *promesa.* / Pesa cada *vínculo.*
+firme corte trueno | Y lo que no pesa *nada...* / se *cae.*
+
+llave titulo=FORTUNA | Tu *fortuna.* / Un acuerdo te parecerá / *justo.*
+monton | Léelo otra vez. / Busca lo que no *dice.*
+reloj | Y no regales / tu *tiempo.*
+
+espejo titulo=AMOR | El *amor.* / Dices que todo está *bien* / para no discutir.
+rosa silencio | Esa paz / tiene un *precio.*
+
+puerta titulo=CAMINO | Tu *camino.* / No podrás gustarle / a *todos.*
+bosque | Elige a quién / no quieres *fallarle.* / Empieza por *ti.*
+
+velas latido titulo=22_DE_MARZO sub=LUNA_LLENA_EN_LIBRA | Y marca esta *fecha:* / *veintidós de marzo.*
+luna golpe | La luna *llena* / cae sobre tu balanza. / Ese día, *decide.*
+
+velas numero | Tu *número,* / el *seis.*
+perfil color | Tu *color,* / el *azul.*
+ojo latido | Tu *advertencia:* / no confundas *paz*...
+lejos | con *silencio.*
+
+firme trueno latido | Porque la *balanza* / no duda por miedo.
+cara apaga | Se detiene...
+accion corte final | antes de *caer.*

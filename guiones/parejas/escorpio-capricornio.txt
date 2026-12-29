@@ -1,0 +1,16 @@
+# ESCORPIO + CAPRICORNIO|♏♑||#8a1010|¿CUÁNTO PEGAN?
+escorpio-cara signo=ESCORPIO+♏ | *Escorpio.*
+capricornio-cara signo=CAPRICORNIO+♑ | Y *Capricornio.*
+
+hilo latido | Nadie sabe / que están *juntos.* / Todavía.
+
+manos titulo=LO_QUE_LOS_UNE | Fuertes. Reservados. / Construyen en *silencio.*
+
+copas titulo=LO_QUE_LOS_ROMPE | Los dos *controlan.* / Los dos *desconfían.*
+
+rosa titulo=EL_SECRETO silencio | Muestren *una* debilidad. / Una. / Y *respétenla.*
+
+velas latido pct=87 | En el *amor...* / {*87 por ciento.*|ochenta y siete por ciento.}
+
+escorpio-ojo apaga | Lo que se guarda *entre dos...*
+capricornio-firme corte final | no lo rompe *nadie.*

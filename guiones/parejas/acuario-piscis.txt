@@ -1,0 +1,16 @@
+# ACUARIO + PISCIS|♒♓||#8a1010|¿CUÁNTO PEGAN?
+acuario-cara signo=ACUARIO+♒ | *Acuario.*
+piscis-cara signo=PISCIS+♓ | Y *Piscis.*
+
+luna latido | Uno vive en el *futuro.* / El otro, en un *sueño.*
+
+hilo titulo=LO_QUE_LOS_UNE | Compasión. Imaginación. / Quieren un mundo *mejor.*
+
+puerta titulo=LO_QUE_LOS_ROMPE | Acuario *razona.* / Piscis se siente *solo.*
+
+copas titulo=EL_SECRETO silencio | No le des *teorías.* / Dale *presencia.*
+
+velas latido pct=61 | En el *amor...* / {*61 por ciento.*|sesenta y uno por ciento.}
+
+acuario-ojo apaga | Los dos viven *lejos...*
+piscis-accion corte final | encuéntrense a *medio camino.*

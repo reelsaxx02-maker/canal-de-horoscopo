@@ -1,0 +1,16 @@
+# GÉMINIS + ACUARIO|♊♒||#8a1010|¿CUÁNTO PEGAN?
+geminis-cara signo=GÉMINIS+♊ | *Géminis.*
+acuario-cara signo=ACUARIO+♒ | Y *Acuario.*
+
+manos latido | Hablan un *idioma* / que nadie más *conoce.*
+
+fuego titulo=LO_QUE_LOS_UNE | Ideas. Libertad. / Y cero *dramas.*
+
+espejo titulo=LO_QUE_LOS_ROMPE | Todo pasa en la *cabeza.* / El cuerpo *espera.*
+
+hilo titulo=EL_SECRETO silencio | Dejen de *hablar.* / *Abrácense.*
+
+velas latido pct=90 | En el *amor...* / {*90 por ciento.*|noventa por ciento.}
+
+geminis-ojo apaga | La mente los *encontró...*
+acuario-firme corte final | la piel los *decide.*

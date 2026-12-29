@@ -1,0 +1,16 @@
+# ARIES + ACUARIO|♈♒||#8a1010|¿CUÁNTO PEGAN?
+aries-cara signo=ARIES+♈ | *Aries.*
+acuario-cara signo=ACUARIO+♒ | Y *Acuario.*
+
+luna latido | Nadie los *entiende.* / Y les da *igual.*
+
+hilo titulo=LO_QUE_LOS_UNE | Son *libres.* / Y ninguno intenta / *encerrar* al otro.
+
+puerta titulo=LO_QUE_LOS_ROMPE | Aries quiere *fuego.* / Acuario, a veces, / se vuelve *hielo.*
+
+copas titulo=EL_SECRETO silencio | Acuario, *abraza.* / Aries, no lo tomes / como un *desprecio.*
+
+velas latido pct=80 | En el *amor...* / {*80 por ciento.*|ochenta por ciento.}
+
+aries-ojo apaga | Los que no se *encierran...*
+acuario-accion corte final | son los que se *quedan.*

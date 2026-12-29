@@ -1,0 +1,16 @@
+# TAURO + VIRGO|♉♍||#8a1010|¿CUÁNTO PEGAN?
+tauro-cara signo=TAURO+♉ | *Tauro.*
+virgo-cara signo=VIRGO+♍ | Y *Virgo.*
+
+fuego latido | Se demuestran el amor / en cosas *pequeñas.*
+
+manos titulo=LO_QUE_LOS_UNE | Uno *cumple.* / El otro lo *nota.* / Con eso basta.
+
+bosque titulo=LO_QUE_LOS_ROMPE | Virgo *corrige.* / Tauro se *cierra.* / Y cae el silencio.
+
+rosa titulo=EL_SECRETO silencio | Hagan algo *inútil* juntos. / Solo por *placer.*
+
+velas latido pct=90 | En el *amor...* / {*90 por ciento.*|noventa por ciento.}
+
+tauro-ojo apaga | No parece una *pasión...*
+virgo-accion corte final | parece una *vida.*

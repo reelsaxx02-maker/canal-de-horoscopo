@@ -1,0 +1,28 @@
+# SAGITARIO|♐|3 TRES|#6a3fa0
+cara | *Sagitario.* / Tu flecha / ya está en el *aire.*
+
+lejos | *Júpiter,* tu regente, / arde en signo de *fuego* / hasta finales de julio.
+ojo latido | Te da *impulso.* / Te da *hambre.*
+firme corte trueno | Pero no te dice / si apuntas *bien.*
+
+mapa titulo=FORTUNA | Tu *fortuna.* / Verás tres *oportunidades.*
+monton | Dos son *ruido.*
+reloj | Elige la que da *miedo...* / no la que da *prisa.*
+
+amor titulo=AMOR | El *amor.* / Te vas antes / de que te *dejen.*
+rosa silencio | Esta vez, quédate / hasta el *final* / de la conversación.
+
+puerta titulo=CAMINO | Tu *camino.* / Prometiste algo / que has *olvidado.*
+bosque | Alguien no lo *olvidó.* / Cúmplelo.
+
+velas latido titulo=MEDIADOS_DE_ABRIL sub=JÚPITER_RETOMA_SU_MARCHA | Y marca esta *fecha:* / mediados de *abril.*
+luna golpe | *Júpiter* deja de retroceder. / Y lo que estaba *parado...* / avanza.
+
+velas numero | Tu *número,* / el *tres.*
+perfil color | Tu *color,* / el *púrpura.*
+ojo latido | Tu *advertencia:* / no confundas *huir*...
+lejos | con ser *libre.*
+
+firme trueno latido | Porque el *arquero* / primero tira hacia *atrás.*
+cara apaga | Respira...
+accion corte final | y *suelta.*

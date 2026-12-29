@@ -1,0 +1,28 @@
+# ESCORPIO|♏|8 OCHO|#8a1024
+cara | *Escorpio.* / Lo que *ocultas* / ya no cabe.
+
+lejos | *Plutón,* tu regente, / tensa tu signo / durante todo {2027|dos mil veintisiete}.
+ojo latido | Remueve lo *enterrado.* / Lo que nadie *sabe.*
+firme corte trueno | No para *destruirte.* / Para que dejes / de *vigilarlo.*
+
+llave titulo=FORTUNA | Tu *fortuna.* / Alguien te propondrá / algo a *medias.*
+monton | Pregunta quién *gana.* / Y mira sus *ojos.*
+reloj | Tu instinto... / ya lo *sabe.*
+
+amor titulo=AMOR | El *amor.* / Pones a prueba / a quien ya se *quedó.*
+rosa silencio | Baja la *guardia.* / Una vez.
+
+puerta titulo=CAMINO | Tu *camino.* / Tendrás ocasión / de *vengarte.*
+bosque | Déjala pasar. / Eso será tu *victoria.*
+
+velas latido titulo=20_DE_MAYO sub=LUNA_LLENA_EN_ESCORPIO | Y marca esta *fecha:* / *veinte de mayo.*
+luna golpe | La luna *llena* / entra en tu sombra. / Lo que veas, no lo *niegues.*
+
+velas numero | Tu *número,* / el *ocho.*
+perfil color | Tu *color,* / el *granate.*
+ojo latido | Tu *advertencia:* / no confundas *controlar*...
+lejos | con *confiar.*
+
+firme trueno latido | Porque el *escorpión* / no ataca por *rabia.*
+cara apaga | Espera...
+accion corte final | y nunca *falla.*

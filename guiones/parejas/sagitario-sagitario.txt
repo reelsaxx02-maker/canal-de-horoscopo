@@ -1,0 +1,16 @@
+# SAGITARIO + SAGITARIO|♐♐||#8a1010|¿CUÁNTO PEGAN?
+sagitario-cara signo=SAGITARIO+♐ | *Sagitario.*
+sagitario-perfil espejo signo=SAGITARIO+♐ | Y *Sagitario.*
+
+fuego latido | Nadie sabe / dónde *duermen* mañana.
+
+manos titulo=LO_QUE_LOS_UNE | Risa. Verdad. / Y un *mapa* sin terminar.
+
+bosque titulo=LO_QUE_LOS_ROMPE | Los dos se *van.* / Nadie *espera.*
+
+rosa titulo=EL_SECRETO silencio | Un lugar *fijo.* / Aunque sea / una *mesa.*
+
+velas latido pct=79 | En el *amor...* / {*79 por ciento.*|setenta y nueve por ciento.}
+
+sagitario-ojo apaga | Dos flechas *juntas...*
+sagitario-accion corte final | necesitan un mismo *blanco.*

@@ -1,0 +1,16 @@
+# GÉMINIS + PISCIS|♊♓||#8a1010|¿CUÁNTO PEGAN?
+geminis-cara signo=GÉMINIS+♊ | *Géminis.*
+piscis-cara signo=PISCIS+♓ | Y *Piscis.*
+
+hilo latido | Uno dice *palabras.* / El otro oye *lo demás.*
+
+manos titulo=LO_QUE_LOS_UNE | Imaginan mundos *enteros.* / Y viven un rato en *ellos.*
+
+copas titulo=LO_QUE_LOS_ROMPE | Los dos dudan. / Nadie toma el *timón.*
+
+rosa titulo=EL_SECRETO silencio | Pónganle *nombre* / a lo que *son.* / Esta semana.
+
+velas latido pct=45 | En el *amor...* / {*45 por ciento.*|cuarenta y cinco por ciento.}
+
+geminis-ojo apaga | Sin nombre, el *mar...*
+piscis-accion corte final | se lo lleva *todo.*

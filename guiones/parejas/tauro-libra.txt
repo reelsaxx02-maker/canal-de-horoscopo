@@ -1,0 +1,16 @@
+# TAURO + LIBRA|♉♎||#8a1010|¿CUÁNTO PEGAN?
+tauro-cara signo=TAURO+♉ | *Tauro.*
+libra-cara signo=LIBRA+♎ | Y *Libra.*
+
+luna latido | Los gobierna *Venus.* / A los *dos.*
+
+hilo titulo=LO_QUE_LOS_UNE | Aman la *belleza.* / El tacto. / La *calma.*
+
+puerta titulo=LO_QUE_LOS_ROMPE | Libra quiere *salir.* / Tauro quiere *quedarse.* / Y nadie lo dice.
+
+copas titulo=EL_SECRETO silencio | Digan *no* / sin pedir *disculpas.*
+
+velas latido pct=60 | En el *amor...* / {*60 por ciento.*|sesenta por ciento.}
+
+tauro-ojo apaga | La misma *diosa...*
+libra-firme corte final | con dos *idiomas.*

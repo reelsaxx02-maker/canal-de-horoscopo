@@ -1,0 +1,16 @@
+# LEO + CAPRICORNIO|♌♑||#8a1010|¿CUÁNTO PEGAN?
+leo-cara signo=LEO+♌ | *Leo.*
+capricornio-cara signo=CAPRICORNIO+♑ | Y *Capricornio.*
+
+amor latido | Uno quiere *gloria.* / El otro quiere *cumbre.*
+
+fuego titulo=LO_QUE_LOS_UNE | Ambición. / Y una palabra / que se *cumple.*
+
+copas titulo=LO_QUE_LOS_ROMPE | Leo pide *calor.* / Capricornio pide *tiempo.*
+
+manos titulo=EL_SECRETO silencio | Capricornio, *celébralo.* / No esperes / a la *cima.*
+
+velas latido pct=57 | En el *amor...* / {*57 por ciento.*|cincuenta y siete por ciento.}
+
+leo-ojo apaga | Juntos llegan *arriba...*
+capricornio-firme corte final | si nadie sube *solo.*

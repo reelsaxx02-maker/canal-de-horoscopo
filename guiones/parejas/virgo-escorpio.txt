@@ -1,0 +1,16 @@
+# VIRGO + ESCORPIO|♍♏||#8a1010|¿CUÁNTO PEGAN?
+virgo-cara signo=VIRGO+♍ | *Virgo.*
+escorpio-cara signo=ESCORPIO+♏ | Y *Escorpio.*
+
+hilo latido | Se observaron *meses* / antes de *hablar.*
+
+manos titulo=LO_QUE_LOS_UNE | Discretos. Intensos. / Nada se les *escapa.*
+
+copas titulo=LO_QUE_LOS_ROMPE | Virgo *analiza.* / Escorpio *sospecha.* / Y nadie pregunta.
+
+rosa titulo=EL_SECRETO silencio | Pregunten. / Antes de *imaginar.*
+
+velas latido pct=88 | En el *amor...* / {*88 por ciento.*|ochenta y ocho por ciento.}
+
+virgo-ojo apaga | Lo que no se *presume...*
+escorpio-accion corte final | es lo que más *arde.*

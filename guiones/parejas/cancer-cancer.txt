@@ -1,0 +1,16 @@
+# CÁNCER + CÁNCER|♋♋||#8a1010|¿CUÁNTO PEGAN?
+cancer-cara signo=CÁNCER+♋ | *Cáncer.*
+cancer-perfil espejo signo=CÁNCER+♋ | Y *Cáncer.*
+
+manos latido | Dos corazones / con la misma *cicatriz.*
+
+luna titulo=LO_QUE_LOS_UNE | Se cuidan / antes de que el otro lo *pida.*
+
+espejo titulo=LO_QUE_LOS_ROMPE | Si uno se *hunde...* / el otro se hunde *con él.*
+
+rosa titulo=EL_SECRETO silencio | Uno llora. / El otro *sostiene.* / Por *turnos.*
+
+velas latido pct=80 | En el *amor...* / {*80 por ciento.*|ochenta por ciento.}
+
+cancer-ojo apaga | Dos lunas en el mismo *cielo...*
+cancer-firme corte final | suben la *marea.*

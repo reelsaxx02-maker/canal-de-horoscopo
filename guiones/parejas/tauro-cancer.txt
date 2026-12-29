@@ -1,0 +1,16 @@
+# TAURO + CÁNCER|♉♋||#8a1010|¿CUÁNTO PEGAN?
+tauro-cara signo=TAURO+♉ | *Tauro.*
+cancer-cara signo=CÁNCER+♋ | Y *Cáncer.*
+
+manos latido | Esto no hace *ruido.* / Por eso *dura.*
+
+luna titulo=LO_QUE_LOS_UNE | Uno da *seguridad.* / El otro da *hogar.*
+
+espejo titulo=LO_QUE_LOS_ROMPE | Los dos *guardan.* / Y lo guardado / un día *pesa.*
+
+rosa titulo=EL_SECRETO silencio | Una vez por *semana,* / digan lo que nadie / se atreve a *decir.*
+
+velas latido pct=92 | En el *amor...* / {*92 por ciento.*|noventa y dos por ciento.}
+
+tauro-ojo apaga | Lo que se construye *despacio...*
+cancer-accion corte final | no se cae de *golpe.*

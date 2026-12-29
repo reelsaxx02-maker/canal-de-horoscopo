@@ -1,0 +1,16 @@
+# LIBRA + CAPRICORNIO|♎♑||#8a1010|¿CUÁNTO PEGAN?
+libra-cara signo=LIBRA+♎ | *Libra.*
+capricornio-cara signo=CAPRICORNIO+♑ | Y *Capricornio.*
+
+manos latido | Uno seduce / *despacio.* / El otro no se *entera.*
+
+luna titulo=LO_QUE_LOS_UNE | Los dos quieren / algo *serio.* / Con *forma.*
+
+espejo titulo=LO_QUE_LOS_ROMPE | Libra pide *romance.* / Capricornio enseña *resultados.*
+
+rosa titulo=EL_SECRETO silencio | Una *flor.* / Un martes / *cualquiera.*
+
+velas latido pct=50 | En el *amor...* / {*50 por ciento.*|cincuenta por ciento.}
+
+libra-ojo apaga | Lo sólido también...
+capricornio-accion corte final | necesita *belleza.*

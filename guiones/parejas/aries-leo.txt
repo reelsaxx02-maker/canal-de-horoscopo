@@ -1,0 +1,16 @@
+# ARIES + LEO|♈♌||#8a1010|¿CUÁNTO PEGAN?
+aries-cara signo=ARIES+♈ | *Aries.*
+leo-cara signo=LEO+♌ | Y *Leo.*
+
+luna latido | Cuando entran *juntos...* / la sala se *calla.*
+
+hilo titulo=LO_QUE_LOS_UNE | Se *admiran.* / Y no les da *vergüenza* decirlo.
+
+puerta titulo=LO_QUE_LOS_ROMPE | Solo hay un *trono.* / Y los dos lo han *visto.*
+
+copas titulo=EL_SECRETO silencio | Aplaude *primero.* / Aunque hoy no te toque / *brillar.*
+
+velas latido pct=91 | En el *amor...* / {*91 por ciento.*|noventa y uno por ciento.}
+
+aries-ojo apaga | Un reino con dos *coronas...*
+leo-accion corte final | solo cae desde *dentro.*

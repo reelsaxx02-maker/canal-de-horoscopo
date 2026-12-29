@@ -1,0 +1,16 @@
+# ACUARIO + ACUARIO|♒♒||#8a1010|¿CUÁNTO PEGAN?
+acuario-cara signo=ACUARIO+♒ | *Acuario.*
+acuario-perfil espejo signo=ACUARIO+♒ | Y *Acuario.*
+
+fuego latido | Raros. / Por fin... / *iguales.*
+
+manos titulo=LO_QUE_LOS_UNE | Se dan *aire.* / Y se dan *la razón.*
+
+bosque titulo=LO_QUE_LOS_ROMPE | ¿Y quién habla / de *sentimientos?* / Nadie.
+
+rosa titulo=EL_SECRETO silencio | Hoy, *uno.* / Di *uno* solo.
+
+velas latido pct=73 | En el *amor...* / {*73 por ciento.*|setenta y tres por ciento.}
+
+acuario-ojo apaga | Dos rayos en la misma *noche...*
+acuario-firme corte final | *iluminan* todo.

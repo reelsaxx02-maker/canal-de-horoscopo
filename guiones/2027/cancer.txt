@@ -1,0 +1,28 @@
+# CÁNCER|♋|2 DOS|#8fa3b8
+cara | *Cáncer.* / Llevas demasiado tiempo / *aguantando.*
+
+lejos | En {2027|dos mil veintisiete}, *Saturno* / observa desde lo alto. / Y ve lo que *cargas.*
+ojo latido | Lo tuyo. / Y lo de los *demás.*
+firme corte trueno | Este año te hará / una *pregunta.* / ¿Quién te cuida a *ti?*
+
+llave titulo=FORTUNA | Tu *fortuna.* / Tu trabajo empieza / a *verse.*
+monton | Ponle *precio.* / Sin pedir *perdón.*
+reloj | Quien te valora... / no se *asusta.*
+
+amor titulo=AMOR | El *amor.* / Esperas que *adivinen* / lo que sientes.
+rosa silencio | No lo harán. / *Dilo.*
+
+puerta titulo=CAMINO | Tu *camino.* / Volverá alguien / del *pasado.*
+bosque | Escucha. / Pero no le entregues / las *llaves.*
+
+velas latido titulo=18_DE_JULIO sub=LUNA_LLENA_FRENTE_A_TI | Y marca esta *fecha:* / *dieciocho de julio.*
+luna golpe | La *luna,* que te gobierna, / se llena frente a *ti.* / Ese día, pon un *límite.*
+
+velas numero | Tu *número,* / el *dos.*
+perfil color | Tu *color,* / el *plata.*
+ojo latido | Tu *advertencia:* / no confundas *amar*...
+lejos | con *cargar.*
+
+firme trueno latido | Porque el cangrejo / no se esconde por *débil.*
+cara apaga | Se cubre...
+accion corte final | porque guarda algo *valioso.*

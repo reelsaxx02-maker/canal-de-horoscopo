@@ -1,0 +1,16 @@
+# LEO + PISCIS|♌♓||#8a1010|¿CUÁNTO PEGAN?
+leo-cara signo=LEO+♌ | *Leo.*
+piscis-cara signo=PISCIS+♓ | Y *Piscis.*
+
+fuego latido | Uno *ruge.* / El otro *susurra.*
+
+manos titulo=LO_QUE_LOS_UNE | Leo lo *defiende.* / Piscis lo *comprende.*
+
+bosque titulo=LO_QUE_LOS_ROMPE | Leo no ve / que el otro se *apaga.*
+
+rosa titulo=EL_SECRETO silencio | Leo, baja la *luz.* / Escucha ese *susurro.*
+
+velas latido pct=55 | En el *amor...* / {*55 por ciento.*|cincuenta y cinco por ciento.}
+
+leo-ojo apaga | El más *fuerte* de los dos...
+piscis-firme corte final | no siempre es quien *ruge.*

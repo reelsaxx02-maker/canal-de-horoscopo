@@ -1,0 +1,16 @@
+# ARIES + PISCIS|♈♓||#8a1010|¿CUÁNTO PEGAN?
+aries-cara signo=ARIES+♈ | *Aries.*
+piscis-cara signo=PISCIS+♓ | Y *Piscis.*
+
+manos latido | Uno habla muy *alto.* / El otro lo oye *todo.*
+
+fuego titulo=LO_QUE_LOS_UNE | Piscis ve la herida / que Aries *esconde.* / Y no se *asusta.*
+
+espejo titulo=LO_QUE_LOS_ROMPE | Aries hiere sin *querer.* / Piscis sufre sin *decirlo.*
+
+hilo titulo=EL_SECRETO silencio | Piscis, di *basta.* / Aries, cree lo que *oyes.*
+
+velas latido pct=52 | En el *amor...* / {*52 por ciento.*|cincuenta y dos por ciento.}
+
+aries-ojo apaga | El agua no viene a *apagarte...*
+piscis-firme corte final | viene a que *descanses.*

@@ -1,0 +1,16 @@
+# GÉMINIS + SAGITARIO|♊♐||#8a1010|¿CUÁNTO PEGAN?
+geminis-cara signo=GÉMINIS+♊ | *Géminis.*
+sagitario-cara signo=SAGITARIO+♐ | Y *Sagitario.*
+
+fuego latido | Opuestos. / Y se *ríen* de eso.
+
+manos titulo=LO_QUE_LOS_UNE | Aprenden *juntos.* / Viajan. Discuten. / *Repiten.*
+
+bosque titulo=LO_QUE_LOS_ROMPE | Los dos dejan / la puerta *abierta.* / Por si *acaso.*
+
+rosa titulo=EL_SECRETO silencio | Cierren *una* puerta. / La de *salida.*
+
+velas latido pct=78 | En el *amor...* / {*78 por ciento.*|setenta y ocho por ciento.}
+
+geminis-ojo apaga | No les falta *mundo...*
+sagitario-firme corte final | les falta *quedarse.*

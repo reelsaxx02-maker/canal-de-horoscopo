@@ -1,0 +1,16 @@
+# CÁNCER + SAGITARIO|♋♐||#8a1010|¿CUÁNTO PEGAN?
+cancer-cara signo=CÁNCER+♋ | *Cáncer.*
+sagitario-cara signo=SAGITARIO+♐ | Y *Sagitario.*
+
+manos latido | Uno hace *nido.* / El otro hace *planes de viaje.*
+
+fuego titulo=LO_QUE_LOS_UNE | Sagitario trae *luz.* / Cáncer trae *hogar.*
+
+espejo titulo=LO_QUE_LOS_ROMPE | Una verdad sin *filtro.* / Un silencio de tres *días.*
+
+hilo titulo=EL_SECRETO silencio | Sagitario, *suaviza.* / Cáncer, *suelta* un poco.
+
+velas latido pct=36 | En el *amor...* / {*36 por ciento.*|treinta y seis por ciento.}
+
+cancer-ojo apaga | Quien vuelve *por gusto...*
+sagitario-accion corte final | vale más que quien no se *va.*

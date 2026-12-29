@@ -1,0 +1,16 @@
+# GÉMINIS + CAPRICORNIO|♊♑||#8a1010|¿CUÁNTO PEGAN?
+geminis-cara signo=GÉMINIS+♊ | *Géminis.*
+capricornio-cara signo=CAPRICORNIO+♑ | Y *Capricornio.*
+
+luna latido | Uno *improvisa.* / El otro ya lo *planificó.*
+
+hilo titulo=LO_QUE_LOS_UNE | Capricornio le da *forma.* / Géminis le quita *peso.*
+
+puerta titulo=LO_QUE_LOS_ROMPE | Uno parece *frío.* / El otro parece poco *serio.* / Ninguno lo *es.*
+
+copas titulo=EL_SECRETO silencio | Llega a la *hora.* / Es su forma / de sentirse *amado.*
+
+velas latido pct=42 | En el *amor...* / {*42 por ciento.*|cuarenta y dos por ciento.}
+
+geminis-ojo apaga | Lo ligero y lo *firme...*
+capricornio-accion corte final | hacen un *puente.*

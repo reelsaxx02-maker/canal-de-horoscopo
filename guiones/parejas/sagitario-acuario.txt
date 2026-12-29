@@ -1,0 +1,16 @@
+# SAGITARIO + ACUARIO|♐♒||#8a1010|¿CUÁNTO PEGAN?
+sagitario-cara signo=SAGITARIO+♐ | *Sagitario.*
+acuario-cara signo=ACUARIO+♒ | Y *Acuario.*
+
+manos latido | Nada de *cadenas.* / Ese fue el *trato.*
+
+fuego titulo=LO_QUE_LOS_UNE | Amistad. Futuro. / Y ninguna *regla* ajena.
+
+espejo titulo=LO_QUE_LOS_ROMPE | Tan *libres...* / que a veces / se *olvidan.*
+
+hilo titulo=EL_SECRETO silencio | Una llamada. / *Cada día.* / Aunque sea corta.
+
+velas latido pct=89 | En el *amor...* / {*89 por ciento.*|ochenta y nueve por ciento.}
+
+sagitario-ojo apaga | Los libres también...
+acuario-accion corte final | *eligen* volver.

@@ -1,0 +1,16 @@
+# CAPRICORNIO + PISCIS|♑♓||#8a1010|¿CUÁNTO PEGAN?
+capricornio-cara signo=CAPRICORNIO+♑ | *Capricornio.*
+piscis-cara signo=PISCIS+♓ | Y *Piscis.*
+
+amor latido | Uno construye el *puerto.* / El otro trae el *mar.*
+
+fuego titulo=LO_QUE_LOS_UNE | Uno *protege.* / El otro *ablanda* la piedra.
+
+copas titulo=LO_QUE_LOS_ROMPE | Capricornio no *explica.* / Piscis imagina / lo *peor.*
+
+manos titulo=EL_SECRETO silencio | Di dónde *estás.* / Y qué te *pasa.* / Con palabras.
+
+velas latido pct=85 | En el *amor...* / {*85 por ciento.*|ochenta y cinco por ciento.}
+
+capricornio-ojo apaga | Hasta la roca más *dura...*
+piscis-accion corte final | cede ante el *agua.*

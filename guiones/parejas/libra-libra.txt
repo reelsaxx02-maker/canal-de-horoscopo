@@ -1,0 +1,16 @@
+# LIBRA + LIBRA|♎♎||#8a1010|¿CUÁNTO PEGAN?
+libra-cara signo=LIBRA+♎ | *Libra.*
+libra-perfil espejo signo=LIBRA+♎ | Y *Libra.*
+
+manos latido | ¿Quién *decide?* / Silencio.
+
+fuego titulo=LO_QUE_LOS_UNE | Armonía. Detalles. / Y ganas de hacerlo *bien.*
+
+espejo titulo=LO_QUE_LOS_ROMPE | Los dos ceden. / Y los dos lo *apuntan.*
+
+hilo titulo=EL_SECRETO silencio | Di lo que *quieres.* / Sin preguntar / lo que quiere *el otro.*
+
+velas latido pct=74 | En el *amor...* / {*74 por ciento.*|setenta y cuatro por ciento.}
+
+libra-ojo apaga | Una balanza *quieta...*
+libra-firme corte final | también se *oxida.*

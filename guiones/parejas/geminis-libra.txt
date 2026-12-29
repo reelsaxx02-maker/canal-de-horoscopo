@@ -1,0 +1,16 @@
+# GÉMINIS + LIBRA|♊♎||#8a1010|¿CUÁNTO PEGAN?
+geminis-cara signo=GÉMINIS+♊ | *Géminis.*
+libra-cara signo=LIBRA+♎ | Y *Libra.*
+
+manos latido | Esta conversación / empezó en otra *vida.*
+
+luna titulo=LO_QUE_LOS_UNE | Ligeros. / Curiosos. / Se *entienden* al vuelo.
+
+espejo titulo=LO_QUE_LOS_ROMPE | Los dos *esquivan* / lo que duele. / Y se *acumula.*
+
+rosa titulo=EL_SECRETO silencio | Hablen de *eso.* / Ya saben / de *qué.*
+
+velas latido pct=92 | En el *amor...* / {*92 por ciento.*|noventa y dos por ciento.}
+
+geminis-ojo apaga | Dos vientos *juntos...*
+libra-firme corte final | también son *tormenta.*

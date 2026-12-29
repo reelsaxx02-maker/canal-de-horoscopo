@@ -1,0 +1,16 @@
+# LEO + ACUARIO|♌♒||#8a1010|¿CUÁNTO PEGAN?
+leo-cara signo=LEO+♌ | *Leo.*
+acuario-cara signo=ACUARIO+♒ | Y *Acuario.*
+
+amor latido | Uno busca *corona.* / El otro no cree / en *reyes.*
+
+fuego titulo=LO_QUE_LOS_UNE | Por eso se *atraen.* / Nadie los había / *desafiado* así.
+
+copas titulo=LO_QUE_LOS_ROMPE | Leo quiere ser *el primero.* / Acuario trata a *todos* igual.
+
+manos titulo=EL_SECRETO silencio | Acuario, hazle sentir / *único.* / Lo es.
+
+velas latido pct=70 | En el *amor...* / {*70 por ciento.*|setenta por ciento.}
+
+leo-ojo apaga | Los opuestos se *miran...*
+acuario-accion corte final | y ninguno *parpadea.*

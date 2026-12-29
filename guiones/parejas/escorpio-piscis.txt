@@ -1,0 +1,16 @@
+# ESCORPIO + PISCIS|♏♓||#8a1010|¿CUÁNTO PEGAN?
+escorpio-cara signo=ESCORPIO+♏ | *Escorpio.*
+piscis-cara signo=PISCIS+♓ | Y *Piscis.*
+
+amor latido | Se conocían / de *antes.* / De mucho antes.
+
+fuego titulo=LO_QUE_LOS_UNE | Intuición. Entrega. / Lo que uno *calla,* / el otro lo *sueña.*
+
+copas titulo=LO_QUE_LOS_ROMPE | Escorpio *prueba.* / Piscis *se pierde.*
+
+manos titulo=EL_SECRETO silencio | Escorpio, no lo pongas / a *prueba.* / Ya se *quedó.*
+
+velas latido pct=96 | En el *amor...* / {*96 por ciento.*|noventa y seis por ciento.}
+
+escorpio-ojo apaga | Hay amores que se *eligen...*
+piscis-firme corte final | y hay amores que se *recuerdan.*

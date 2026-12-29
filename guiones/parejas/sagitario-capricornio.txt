@@ -1,0 +1,16 @@
+# SAGITARIO + CAPRICORNIO|♐♑||#8a1010|¿CUÁNTO PEGAN?
+sagitario-cara signo=SAGITARIO+♐ | *Sagitario.*
+capricornio-cara signo=CAPRICORNIO+♑ | Y *Capricornio.*
+
+luna latido | Uno mira el *horizonte.* / El otro, el *escalón.*
+
+hilo titulo=LO_QUE_LOS_UNE | Uno le da *fe.* / El otro le da *método.*
+
+puerta titulo=LO_QUE_LOS_ROMPE | Uno cree que *exagera.* / El otro cree que *frena.*
+
+copas titulo=EL_SECRETO silencio | Un sueño *grande.* / Partido en pasos *pequeños.*
+
+velas latido pct=46 | En el *amor...* / {*46 por ciento.*|cuarenta y seis por ciento.}
+
+sagitario-ojo apaga | La cima también...
+capricornio-firme corte final | tiene *horizonte.*

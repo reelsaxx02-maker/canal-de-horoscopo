@@ -1,0 +1,16 @@
+# LEO + LEO|♌♌||#8a1010|¿CUÁNTO PEGAN?
+leo-cara signo=LEO+♌ | *Leo.*
+leo-perfil espejo signo=LEO+♌ | Y *Leo.*
+
+fuego latido | Dos *soles.* / Un solo *cielo.*
+
+manos titulo=LO_QUE_LOS_UNE | Pasión. Orgullo. / Y una *lealtad* / sin grietas.
+
+bosque titulo=LO_QUE_LOS_ROMPE | ¿Quién pide *perdón?* / Nadie. / Nunca.
+
+rosa titulo=EL_SECRETO silencio | Pide perdón *primero.* / Es lo más *regio* / que harás hoy.
+
+velas latido pct=72 | En el *amor...* / {*72 por ciento.*|setenta y dos por ciento.}
+
+leo-ojo apaga | Dos leones no se *vencen...*
+leo-accion corte final | se *guardan* la espalda.

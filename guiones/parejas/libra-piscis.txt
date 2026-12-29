@@ -1,0 +1,16 @@
+# LIBRA + PISCIS|♎♓||#8a1010|¿CUÁNTO PEGAN?
+libra-cara signo=LIBRA+♎ | *Libra.*
+piscis-cara signo=PISCIS+♓ | Y *Piscis.*
+
+fuego latido | Dos románticos. / Y nadie al *volante.*
+
+manos titulo=LO_QUE_LOS_UNE | Ternura. Arte. / Y una *delicadeza* rara.
+
+bosque titulo=LO_QUE_LOS_ROMPE | Ninguno quiere *herir.* / Así que ninguno / *avisa.*
+
+rosa titulo=EL_SECRETO silencio | Avisa. / La verdad *pequeña* / evita la *grande.*
+
+velas latido pct=58 | En el *amor...* / {*58 por ciento.*|cincuenta y ocho por ciento.}
+
+libra-ojo apaga | Un amor de *cristal...*
+piscis-accion corte final | se sostiene con *firmeza.*

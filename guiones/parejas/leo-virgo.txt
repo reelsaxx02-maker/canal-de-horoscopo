@@ -1,0 +1,16 @@
+# LEO + VIRGO|♌♍||#8a1010|¿CUÁNTO PEGAN?
+leo-cara signo=LEO+♌ | *Leo.*
+virgo-cara signo=VIRGO+♍ | Y *Virgo.*
+
+luna latido | Uno ve el *conjunto.* / El otro ve la *mancha.*
+
+hilo titulo=LO_QUE_LOS_UNE | Virgo *sostiene.* / Leo *ilumina.*
+
+puerta titulo=LO_QUE_LOS_ROMPE | Leo espera un *elogio.* / Virgo señala un *error.*
+
+copas titulo=EL_SECRETO silencio | Virgo, primero lo *bueno.* / Siempre *primero.*
+
+velas latido pct=48 | En el *amor...* / {*48 por ciento.*|cuarenta y ocho por ciento.}
+
+leo-ojo apaga | Quien cuida tus *detalles...*
+virgo-firme corte final | también te *admira.*

@@ -1,0 +1,16 @@
+# ARIES + SAGITARIO|♈♐||#8a1010|¿CUÁNTO PEGAN?
+aries-cara signo=ARIES+♈ | *Aries.*
+sagitario-cara signo=SAGITARIO+♐ | Y *Sagitario.*
+
+amor latido | Dos maletas. / Ningún *plan.*
+
+fuego titulo=LO_QUE_LOS_UNE | Se ríen de lo *mismo.* / Y se lanzan a la *vez.*
+
+copas titulo=LO_QUE_LOS_ROMPE | Nadie se queda / a apagar las *luces.* / A pagar las *cuentas.*
+
+manos titulo=EL_SECRETO silencio | Repártanse lo *aburrido.* / Es lo único / que los puede *separar.*
+
+velas latido pct=93 | En el *amor...* / {*93 por ciento.*|noventa y tres por ciento.}
+
+aries-ojo apaga | Mientras haya *camino...*
+sagitario-accion corte final | habrá *pareja.*

@@ -1,0 +1,16 @@
+# CÁNCER + LEO|♋♌||#8a1010|¿CUÁNTO PEGAN?
+cancer-cara signo=CÁNCER+♋ | *Cáncer.*
+leo-cara signo=LEO+♌ | Y *Leo.*
+
+amor latido | Uno brilla de *día.* / El otro, de *noche.*
+
+fuego titulo=LO_QUE_LOS_UNE | Leo *protege.* / Cáncer *adora.* / Los dos son *leales.*
+
+copas titulo=LO_QUE_LOS_ROMPE | Leo necesita *público.* / Cáncer necesita *puerta cerrada.*
+
+manos titulo=EL_SECRETO silencio | Una noche *fuera.* / Una noche *dentro.* / Sin negociar.
+
+velas latido pct=63 | En el *amor...* / {*63 por ciento.*|sesenta y tres por ciento.}
+
+cancer-ojo apaga | El sol y la luna...
+leo-accion corte final | comparten el mismo *cielo.*

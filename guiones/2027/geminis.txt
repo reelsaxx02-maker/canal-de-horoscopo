@@ -1,0 +1,28 @@
+# GÉMINIS|♊|5 CINCO|#c9a227
+cara | *Géminis.* / Uno de los dos / está *mintiendo.*
+
+lejos | En {2027|dos mil veintisiete}, *Urano* / recorre tu signo. / El planeta del *rayo.*
+ojo latido | No avisa. / No pide *permiso.*
+firme corte trueno | Y viene a mostrarte / quién eres de *verdad.*
+
+mapa titulo=FORTUNA | Tu *fortuna.* / Tendrás dos *caminos* / delante.
+monton | No tomes los *dos.*
+reloj | Lo que divides... / se queda a *medias.*
+
+espejo titulo=AMOR | El *amor.* / Alguien nota / que no estás *presente.*
+rosa silencio | Deja de explicar. / *Quédate.*
+
+puerta titulo=CAMINO | Tu *camino.* / Una noticia cambiará / tus *planes.*
+bosque | No respondas esa *noche.* / Espera a que / amanezca.
+
+velas latido titulo=13_DE_DICIEMBRE sub=LUNA_LLENA_EN_GÉMINIS | Y marca esta *fecha:* / *trece de diciembre.*
+luna golpe | La luna *llena* / ilumina tu signo. / Lo que callaste, *saldrá.*
+
+velas numero | Tu *número,* / el *cinco.*
+perfil color | Tu *color,* / el *amarillo.*
+ojo latido | Tu *advertencia:* / no confundas hablar *mucho*...
+lejos | con decir la *verdad.*
+
+firme trueno latido | Porque tu enemigo / nunca estuvo *afuera.*
+cara apaga | Te mira...
+accion corte final | desde el *espejo.*

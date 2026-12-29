@@ -1,0 +1,16 @@
+# ARIES + CAPRICORNIO|♈♑||#8a1010|¿CUÁNTO PEGAN?
+aries-cara signo=ARIES+♈ | *Aries.*
+capricornio-cara signo=CAPRICORNIO+♑ | Y *Capricornio.*
+
+fuego latido | Los dos quieren *ganar.* / El problema es *cuándo.*
+
+manos titulo=LO_QUE_LOS_UNE | Se respetan. / Ninguno soporta / a los *débiles.*
+
+bosque titulo=LO_QUE_LOS_ROMPE | Uno quiere *hoy.* / El otro habla / de dentro de diez *años.*
+
+rosa titulo=EL_SECRETO silencio | Pónganse una meta *juntos.* / Con *fecha.*
+
+velas latido pct=50 | En el *amor...* / {*50 por ciento.*|cincuenta por ciento.}
+
+aries-ojo apaga | La cabra pone el *mapa...*
+capricornio-firme corte final | el carnero, las *piernas.*

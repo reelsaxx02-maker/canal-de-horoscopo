@@ -1,0 +1,28 @@
+# ACUARIO|♒|11 ONCE|#1f7fd6
+cara | *Acuario.* / Ya no eres / quien *eras.*
+
+lejos | *Plutón* atraviesa tu signo. / Va *lento.* / Y no deja nada *igual.*
+ojo latido | Lo has notado. / Hay gente que ya / no te *reconoce.*
+firme corte trueno | No te *pierdes.* / Te estás *transformando.*
+
+mapa titulo=FORTUNA | Tu *fortuna.* / Esa idea *extraña* / que nadie entiende...
+monton | Empieza en *pequeño.* / Esta *semana.*
+reloj | Lo raro de hoy / será lo *normal* mañana.
+
+espejo titulo=AMOR | El *amor.* / Te alejas / cuando algo te *importa.*
+rosa silencio | Avisa. / El silencio también *hiere.*
+
+puerta titulo=CAMINO | Tu *camino.* / Un grupo dejará / de ser tu *sitio.*
+bosque | Vete sin *ruido.* / Ya hay otro / *esperándote.*
+
+velas latido titulo=6_DE_FEBRERO sub=ECLIPSE_ANULAR_EN_ACUARIO | Y marca esta *fecha:* / *seis de febrero.*
+anular golpe | Un anillo de *fuego* / en el cielo. / *Eclipse* en tu signo.
+
+velas numero | Tu *número,* / el *once.*
+perfil color | Tu *color,* / el *azul* eléctrico.
+ojo latido | Tu *advertencia:* / no confundas ser *distinto*...
+lejos | con estar *solo.*
+
+firme trueno latido | Porque el *agua* / no rompe la piedra / por *fuerza.*
+cara apaga | *Insiste...*
+accion corte final | hasta que *cede.*

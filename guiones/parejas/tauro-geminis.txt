@@ -1,0 +1,16 @@
+# TAURO + GÉMINIS|♉♊||#8a1010|¿CUÁNTO PEGAN?
+tauro-cara signo=TAURO+♉ | *Tauro.*
+geminis-cara signo=GÉMINIS+♊ | Y *Géminis.*
+
+hilo latido | Uno busca *raíces.* / El otro, *ventanas.*
+
+manos titulo=LO_QUE_LOS_UNE | Géminis le trae el *mundo.* / Tauro le da un *lugar.*
+
+copas titulo=LO_QUE_LOS_ROMPE | Géminis cambia de *idea.* / Tauro no cambia / ni de *silla.*
+
+rosa titulo=EL_SECRETO silencio | No le pidas que sea como *tú.* / Pídele una *hora* al día.
+
+velas latido pct=41 | En el *amor...* / {*41 por ciento.*|cuarenta y uno por ciento.}
+
+tauro-ojo apaga | El viento también *vuelve...*
+geminis-firme corte final | si nadie cierra la *ventana.*

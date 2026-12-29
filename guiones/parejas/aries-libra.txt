@@ -1,0 +1,16 @@
+# ARIES + LIBRA|♈♎||#8a1010|¿CUÁNTO PEGAN?
+aries-cara signo=ARIES+♈ | *Aries.*
+libra-cara signo=LIBRA+♎ | Y *Libra.*
+
+hilo latido | Son exactamente / lo *contrario.*
+
+manos titulo=LO_QUE_LOS_UNE | Por eso no pueden dejar / de *mirarse.*
+
+copas titulo=LO_QUE_LOS_ROMPE | Aries decide *solo.* / Libra no decide *nunca.*
+
+rosa titulo=EL_SECRETO silencio | Aries, *pregunta.* / Libra, *responde.* / A la primera.
+
+velas latido pct=76 | En el *amor...* / {*76 por ciento.*|setenta y seis por ciento.}
+
+aries-ojo apaga | Los opuestos no se *completan...*
+libra-accion corte final | se *despiertan.*

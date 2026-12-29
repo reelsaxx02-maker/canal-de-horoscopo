@@ -1,0 +1,16 @@
+# LIBRA + ACUARIO|♎♒||#8a1010|¿CUÁNTO PEGAN?
+libra-cara signo=LIBRA+♎ | *Libra.*
+acuario-cara signo=ACUARIO+♒ | Y *Acuario.*
+
+amor latido | Primero fueron *amigos.* / Dicen *ellos.*
+
+fuego titulo=LO_QUE_LOS_UNE | Se respetan. / Se escuchan. / Se dejan *ser.*
+
+copas titulo=LO_QUE_LOS_ROMPE | Nadie dice / *te necesito.* / Y se nota.
+
+manos titulo=EL_SECRETO silencio | Dilo. / No te hace *menos libre.*
+
+velas latido pct=91 | En el *amor...* / {*91 por ciento.*|noventa y uno por ciento.}
+
+libra-ojo apaga | Dos libertades que se *eligen...*
+acuario-firme corte final | cada *mañana.*

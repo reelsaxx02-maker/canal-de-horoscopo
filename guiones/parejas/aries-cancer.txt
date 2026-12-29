@@ -1,0 +1,16 @@
+# ARIES + CÁNCER|♈♋||#8a1010|¿CUÁNTO PEGAN?
+aries-cara signo=ARIES+♈ | *Aries.*
+cancer-cara signo=CÁNCER+♋ | Y *Cáncer.*
+
+fuego latido | Uno *golpea* la puerta. / El otro tiene la *llave.*
+
+manos titulo=LO_QUE_LOS_UNE | Aries *protege.* / Cáncer *cuida.* / Los dos defienden lo *suyo.*
+
+bosque titulo=LO_QUE_LOS_ROMPE | Uno olvida sus palabras / en un *minuto.* / Al otro le dura un *mes.*
+
+rosa titulo=EL_SECRETO silencio | Aries, baja el *tono.* / Cáncer, di que te *dolió.*
+
+velas latido pct=47 | En el *amor...* / {*47 por ciento.*|cuarenta y siete por ciento.}
+
+aries-ojo apaga | No es *guerra...*
+cancer-firme corte final | son dos formas de tener *miedo.*

@@ -1,0 +1,16 @@
+# VIRGO + PISCIS|♍♓||#8a1010|¿CUÁNTO PEGAN?
+virgo-cara signo=VIRGO+♍ | *Virgo.*
+piscis-cara signo=PISCIS+♓ | Y *Piscis.*
+
+luna latido | Uno cree en los *hechos.* / El otro, en los *presagios.*
+
+hilo titulo=LO_QUE_LOS_UNE | Son *opuestos.* / Y se *curan.*
+
+puerta titulo=LO_QUE_LOS_ROMPE | Virgo quiere *entenderlo.* / Piscis quiere que lo *sienta.*
+
+copas titulo=EL_SECRETO silencio | No lo *corrijas.* / Hoy solo *escúchale.*
+
+velas latido pct=81 | En el *amor...* / {*81 por ciento.*|ochenta y uno por ciento.}
+
+virgo-ojo apaga | Lo que uno *ordena...*
+piscis-accion corte final | el otro lo hace *sagrado.*

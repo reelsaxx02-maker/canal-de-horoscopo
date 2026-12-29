@@ -1,0 +1,16 @@
+# ESCORPIO + ACUARIO|♏♒||#8a1010|¿CUÁNTO PEGAN?
+escorpio-cara signo=ESCORPIO+♏ | *Escorpio.*
+acuario-cara signo=ACUARIO+♒ | Y *Acuario.*
+
+manos latido | Uno quiere tu *alma.* / El otro te presta / su *mente.*
+
+luna titulo=LO_QUE_LOS_UNE | Se *desafían.* / Ninguno había conocido / a alguien *así.*
+
+espejo titulo=LO_QUE_LOS_ROMPE | Uno exige *intensidad.* / El otro se *congela.*
+
+rosa titulo=EL_SECRETO silencio | Menos *examen.* / Más *paciencia.*
+
+velas latido pct=42 | En el *amor...* / {*42 por ciento.*|cuarenta y dos por ciento.}
+
+escorpio-ojo apaga | El rayo cae en el *agua...*
+acuario-accion corte final | y nada queda *igual.*

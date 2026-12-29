@@ -1,0 +1,16 @@
+# TAURO + LEO|♉♌||#8a1010|¿CUÁNTO PEGAN?
+tauro-cara signo=TAURO+♉ | *Tauro.*
+leo-cara signo=LEO+♌ | Y *Leo.*
+
+amor latido | Dos *orgullos.* / Una sola *puerta.*
+
+fuego titulo=LO_QUE_LOS_UNE | Les gusta lo *bueno.* / Y saben *cuidar* lo suyo.
+
+copas titulo=LO_QUE_LOS_ROMPE | Leo necesita *aplausos.* / Tauro cree que ya se *nota.*
+
+manos titulo=EL_SECRETO silencio | Tauro, *dilo.* / Leo, mira lo que *hace.* / Ahí está.
+
+velas latido pct=54 | En el *amor...* / {*54 por ciento.*|cincuenta y cuatro por ciento.}
+
+tauro-ojo apaga | El toro no se *arrodilla...*
+leo-firme corte final | pero se *queda.*

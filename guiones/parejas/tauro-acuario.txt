@@ -1,0 +1,16 @@
+# TAURO + ACUARIO|♉♒||#8a1010|¿CUÁNTO PEGAN?
+tauro-cara signo=TAURO+♉ | *Tauro.*
+acuario-cara signo=ACUARIO+♒ | Y *Acuario.*
+
+amor latido | Uno guarda *todo.* / El otro no guarda *nada.*
+
+fuego titulo=LO_QUE_LOS_UNE | Se *intrigan.* / Cada uno tiene / lo que al otro le *falta.*
+
+copas titulo=LO_QUE_LOS_ROMPE | Los dos son *tercos.* / Y los dos lo *niegan.*
+
+manos titulo=EL_SECRETO silencio | Cedan *una vez* cada uno. / Y lleven la *cuenta.*
+
+velas latido pct=40 | En el *amor...* / {*40 por ciento.*|cuarenta por ciento.}
+
+tauro-ojo apaga | Si ninguno se *mueve...*
+acuario-firme corte final | alguien se *irá.*

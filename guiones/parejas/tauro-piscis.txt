@@ -1,0 +1,16 @@
+# TAURO + PISCIS|♉♓||#8a1010|¿CUÁNTO PEGAN?
+tauro-cara signo=TAURO+♉ | *Tauro.*
+piscis-cara signo=PISCIS+♓ | Y *Piscis.*
+
+fuego latido | Uno *sueña.* / El otro pone el *suelo.*
+
+manos titulo=LO_QUE_LOS_UNE | Tauro da *calma.* / Piscis da *magia.*
+
+bosque titulo=LO_QUE_LOS_ROMPE | Piscis calla / para no *molestar.* / Tauro no lo *ve.*
+
+rosa titulo=EL_SECRETO silencio | Tauro, *pregunta* dos veces. / La primera / dirá que *nada.*
+
+velas latido pct=87 | En el *amor...* / {*87 por ciento.*|ochenta y siete por ciento.}
+
+tauro-ojo apaga | El río necesita *orilla...*
+piscis-accion corte final | y la orilla, *agua.*

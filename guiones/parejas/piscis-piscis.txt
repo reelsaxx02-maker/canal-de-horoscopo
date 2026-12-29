@@ -1,0 +1,16 @@
+# PISCIS + PISCIS|♓♓||#8a1010|¿CUÁNTO PEGAN?
+piscis-cara signo=PISCIS+♓ | *Piscis.*
+piscis-perfil espejo signo=PISCIS+♓ | Y *Piscis.*
+
+manos latido | Dos peces. / El mismo *remolino.*
+
+fuego titulo=LO_QUE_LOS_UNE | Ternura. Perdón. / Y un mundo *propio.*
+
+espejo titulo=LO_QUE_LOS_ROMPE | Nadie quiere ver / la *realidad.*
+
+hilo titulo=EL_SECRETO silencio | Uno mira las *cuentas.* / El otro prepara la *cena.* / Y cambien.
+
+velas latido pct=78 | En el *amor...* / {*78 por ciento.*|setenta y ocho por ciento.}
+
+piscis-ojo apaga | Naden *juntos...*
+piscis-firme corte final | pero sepan dónde está / la *orilla.*

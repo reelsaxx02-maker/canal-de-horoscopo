@@ -1,0 +1,16 @@
+# GÉMINIS + GÉMINIS|♊♊||#8a1010|¿CUÁNTO PEGAN?
+geminis-cara signo=GÉMINIS+♊ | *Géminis.*
+geminis-perfil espejo signo=GÉMINIS+♊ | Y *Géminis.*
+
+luna latido | En esta pareja / hay *cuatro* personas.
+
+hilo titulo=LO_QUE_LOS_UNE | Hablan hasta el *amanecer.* / Y no se cansan.
+
+puerta titulo=LO_QUE_LOS_ROMPE | Todo se *comenta.* / Nada se *decide.*
+
+copas titulo=EL_SECRETO silencio | Elijan *una* cosa. / Y termínenla.
+
+velas latido pct=65 | En el *amor...* / {*65 por ciento.*|sesenta y cinco por ciento.}
+
+geminis-ojo apaga | Dos espejos *enfrentados...*
+geminis-firme corte final | no tienen *fin.*

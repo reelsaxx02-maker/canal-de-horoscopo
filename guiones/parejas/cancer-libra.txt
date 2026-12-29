@@ -1,0 +1,16 @@
+# CÁNCER + LIBRA|♋♎||#8a1010|¿CUÁNTO PEGAN?
+cancer-cara signo=CÁNCER+♋ | *Cáncer.*
+libra-cara signo=LIBRA+♎ | Y *Libra.*
+
+fuego latido | Uno siente *demasiado.* / El otro lo quiere *en paz.*
+
+manos titulo=LO_QUE_LOS_UNE | Los dos buscan *pareja.* / De las de *verdad.*
+
+bosque titulo=LO_QUE_LOS_ROMPE | Libra razona el *dolor.* / Cáncer no quiere *razones.*
+
+rosa titulo=EL_SECRETO silencio | Libra, no *expliques.* / Quédate *callado* a su lado.
+
+velas latido pct=51 | En el *amor...* / {*51 por ciento.*|cincuenta y uno por ciento.}
+
+cancer-ojo apaga | No le des un *argumento...*
+libra-accion corte final | dale la *mano.*

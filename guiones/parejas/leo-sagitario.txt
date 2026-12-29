@@ -1,0 +1,16 @@
+# LEO + SAGITARIO|♌♐||#8a1010|¿CUÁNTO PEGAN?
+leo-cara signo=LEO+♌ | *Leo.*
+sagitario-cara signo=SAGITARIO+♐ | Y *Sagitario.*
+
+manos latido | Donde ellos llegan... / empieza la *fiesta.*
+
+luna titulo=LO_QUE_LOS_UNE | Generosos. Valientes. / Se *contagian* la vida.
+
+espejo titulo=LO_QUE_LOS_ROMPE | Prometen *mucho.* / Los dos. / Y luego...
+
+rosa titulo=EL_SECRETO silencio | Cumplan *una* promesa. / La más *pequeña.*
+
+velas latido pct=92 | En el *amor...* / {*92 por ciento.*|noventa y dos por ciento.}
+
+leo-ojo apaga | El fuego que se *cuida...*
+sagitario-accion corte final | dura toda la *noche.*

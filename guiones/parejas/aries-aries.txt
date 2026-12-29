@@ -1,0 +1,16 @@
+# ARIES + ARIES|♈♈||#8a1010|¿CUÁNTO PEGAN?
+aries-cara signo=ARIES+♈ | *Aries.*
+aries-perfil espejo signo=ARIES+♈ | Y *Aries.*
+
+hilo latido | Dos *incendios* / en la misma casa.
+
+manos titulo=LO_QUE_LOS_UNE | Se entienden sin *hablar.* / Los dos dan el primer *paso.*
+
+copas titulo=LO_QUE_LOS_ROMPE | Los dos quieren tener *razón.* / Y ninguno *baja* la voz.
+
+rosa titulo=EL_SECRETO silencio | Uno de los dos / tiene que *callar* primero. / Hoy, sé *tú.*
+
+velas latido pct=68 | En el *amor...* / {*68 por ciento.*|sesenta y ocho por ciento.}
+
+aries-ojo apaga | Dos carneros no se *empujan...*
+aries-accion corte final | corren en la misma *dirección.*

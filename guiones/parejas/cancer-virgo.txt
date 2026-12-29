@@ -1,0 +1,16 @@
+# CÁNCER + VIRGO|♋♍||#8a1010|¿CUÁNTO PEGAN?
+cancer-cara signo=CÁNCER+♋ | *Cáncer.*
+virgo-cara signo=VIRGO+♍ | Y *Virgo.*
+
+fuego latido | Se quieren / en voz *baja.*
+
+manos titulo=LO_QUE_LOS_UNE | Virgo *resuelve.* / Cáncer *abraza.* / No falta nada.
+
+bosque titulo=LO_QUE_LOS_ROMPE | Virgo da *soluciones* / cuando Cáncer / pide *consuelo.*
+
+rosa titulo=EL_SECRETO silencio | Antes de hablar, *pregunta.* / ¿Quieres ayuda / o quieres un *abrazo?*
+
+velas latido pct=86 | En el *amor...* / {*86 por ciento.*|ochenta y seis por ciento.}
+
+cancer-ojo apaga | El amor que no *presume...*
+virgo-firme corte final | es el que *permanece.*

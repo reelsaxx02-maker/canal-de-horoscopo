@@ -1,0 +1,16 @@
+# GÉMINIS + LEO|♊♌||#8a1010|¿CUÁNTO PEGAN?
+geminis-cara signo=GÉMINIS+♊ | *Géminis.*
+leo-cara signo=LEO+♌ | Y *Leo.*
+
+manos latido | Uno cuenta la *historia.* / El otro la *protagoniza.*
+
+fuego titulo=LO_QUE_LOS_UNE | Se *divierten.* / Y se nota desde *lejos.*
+
+espejo titulo=LO_QUE_LOS_ROMPE | Géminis coquetea / sin darse *cuenta.* / Leo *sí* se da cuenta.
+
+hilo titulo=EL_SECRETO silencio | En público, *elígele.* / Que lo *vean* todos.
+
+velas latido pct=81 | En el *amor...* / {*81 por ciento.*|ochenta y uno por ciento.}
+
+geminis-ojo apaga | El sol necesita *aire...*
+leo-firme corte final | para seguir *ardiendo.*

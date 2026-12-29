@@ -1,0 +1,16 @@
+# TAURO + CAPRICORNIO|♉♑||#8a1010|¿CUÁNTO PEGAN?
+tauro-cara signo=TAURO+♉ | *Tauro.*
+capricornio-cara signo=CAPRICORNIO+♑ | Y *Capricornio.*
+
+manos latido | Este amor se firma / con *hechos.*
+
+luna titulo=LO_QUE_LOS_UNE | Los dos piensan / en *mañana.* / Y ninguno *huye.*
+
+espejo titulo=LO_QUE_LOS_ROMPE | Trabajan tanto por la *casa...* / que se olvidan / de *vivirla.*
+
+rosa titulo=EL_SECRETO silencio | Apaguen el *trabajo.* / Mírense. / Sin *prisa.*
+
+velas latido pct=94 | En el *amor...* / {*94 por ciento.*|noventa y cuatro por ciento.}
+
+tauro-ojo apaga | Montaña y tierra...
+capricornio-accion corte final | son la misma *roca.*

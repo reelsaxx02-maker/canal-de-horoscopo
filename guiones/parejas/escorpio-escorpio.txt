@@ -1,0 +1,16 @@
+# ESCORPIO + ESCORPIO|♏♏||#8a1010|¿CUÁNTO PEGAN?
+escorpio-cara signo=ESCORPIO+♏ | *Escorpio.*
+escorpio-perfil espejo signo=ESCORPIO+♏ | Y *Escorpio.*
+
+luna latido | Se vieron *todo.* / En un *segundo.*
+
+hilo titulo=LO_QUE_LOS_UNE | Entrega *total.* / O nada. / No conocen el *medio.*
+
+puerta titulo=LO_QUE_LOS_ROMPE | Dos memorias / que no *olvidan.* / Ni perdonan.
+
+copas titulo=EL_SECRETO silencio | Quemen *una* cuenta pendiente. / La *más vieja.*
+
+velas latido pct=75 | En el *amor...* / {*75 por ciento.*|setenta y cinco por ciento.}
+
+escorpio-ojo apaga | Dos sombras *juntas...*
+escorpio-firme corte final | o se ocultan, / o se *salvan.*

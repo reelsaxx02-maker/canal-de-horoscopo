@@ -1,0 +1,16 @@
+# GÉMINIS + VIRGO|♊♍||#8a1010|¿CUÁNTO PEGAN?
+geminis-cara signo=GÉMINIS+♊ | *Géminis.*
+virgo-cara signo=VIRGO+♍ | Y *Virgo.*
+
+hilo latido | Los dos piensan / *demasiado.*
+
+manos titulo=LO_QUE_LOS_UNE | Comparten planeta. / Una *mirada* les basta.
+
+copas titulo=LO_QUE_LOS_ROMPE | Géminis lo deja *abierto.* / Virgo no puede / *dormir* así.
+
+rosa titulo=EL_SECRETO silencio | Menos *análisis.* / Más *manos.*
+
+velas latido pct=53 | En el *amor...* / {*53 por ciento.*|cincuenta y tres por ciento.}
+
+geminis-ojo apaga | La cabeza los *unió...*
+virgo-accion corte final | que no los *separe.*

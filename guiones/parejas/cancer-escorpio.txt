@@ -1,0 +1,16 @@
+# CÁNCER + ESCORPIO|♋♏||#8a1010|¿CUÁNTO PEGAN?
+cancer-cara signo=CÁNCER+♋ | *Cáncer.*
+escorpio-cara signo=ESCORPIO+♏ | Y *Escorpio.*
+
+luna latido | No hizo falta / *decir* nada.
+
+hilo titulo=LO_QUE_LOS_UNE | Se *leen.* / Los dos saben / lo que es sentir *demasiado.*
+
+puerta titulo=LO_QUE_LOS_ROMPE | Cuando se hieren, / saben exactamente / *dónde.*
+
+copas titulo=EL_SECRETO silencio | Nunca uses / lo que te confió *llorando.*
+
+velas latido pct=95 | En el *amor...* / {*95 por ciento.*|noventa y cinco por ciento.}
+
+cancer-ojo apaga | Dos aguas *profundas...*
+escorpio-firme corte final | no hacen *ruido.*

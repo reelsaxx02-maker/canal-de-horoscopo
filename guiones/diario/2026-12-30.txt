@@ -1,0 +1,33 @@
+# HOY|☽||#8a1010|30 DE DICIEMBRE
+luna | *Hoy,* el cielo / te pone un *límite.*
+
+aries-lejos latido titulo=30_DE_DICIEMBRE | *Saturno* frena al Sol. / Busca tu *signo.*
+
+aries-cara signo=ARIES+♈ | *Aries.* Alguien espera / una *respuesta* tuya. / No la aplaces.
+
+tauro-cara signo=TAURO+♉ | *Tauro.* Termina / lo que *empezaste.* / Solo eso.
+
+geminis-cara signo=GÉMINIS+♊ | *Géminis.* Date un *gusto.* / Hoy no lo *expliques.*
+
+cancer-cara signo=CÁNCER+♋ | *Cáncer.* En casa / hay una palabra *pendiente.* / Dila con calma.
+
+leo-cara signo=LEO+♌ | *Leo.* Lee ese mensaje / *dos veces.* / Luego contesta.
+
+velas trueno | *Respira.* / Aún falta tu *signo.*
+
+virgo-cara signo=VIRGO+♍ | *Virgo.* Revisa un *gasto.* / Vales más / de lo que *cobras.*
+
+libra-cara signo=LIBRA+♎ | *Libra.* La Luna / entra en tu *signo.* / Elígete.
+
+escorpio-cara signo=ESCORPIO+♏ | *Escorpio.* Hoy, *calla.* / Observa quién / se pone *nervioso.*
+
+sagitario-cara signo=SAGITARIO+♐ | *Sagitario.* Un *amigo* / necesita que llames. / Hazlo *primero.*
+
+capricornio-cara signo=CAPRICORNIO+♑ | *Capricornio.* El límite / es para *ti.* / Descansa sin culpa.
+
+acuario-cara signo=ACUARIO+♒ | *Acuario.* Una idea *lejana* / te llama. / Apúntala.
+
+piscis-cara signo=PISCIS+♓ | *Piscis.* Alguien quiere / *contarte* algo. / Guárdalo bien.
+
+espejo apaga | Lo que hoy te *frena...*
+eclipse2 corte final | mañana te *sostiene.*

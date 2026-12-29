@@ -1,0 +1,28 @@
+# LEO|♌|1 UNO|#d9a648
+cara | *Leo.* / Este año / el *Sol* se apaga / en tu signo.
+
+lejos | Tu astro. Tu *fuerza.* / A plena luz del *día.*
+ojo latido | Pero antes, *Júpiter* / camina contigo / hasta finales de *julio.*
+firme corte trueno | Tienes siete *meses.* / No los *desperdicies.*
+
+monton titulo=FORTUNA | Tu *fortuna.* / Se abrirá una *ocasión.*
+llave | Pídela tú. / Nadie vendrá a *ofrecértela.*
+reloj | Y lee *dos veces* / antes de firmar.
+
+amor titulo=AMOR | El *amor.* / Quieres que te *admiren.*
+rosa silencio | Pero alguien solo quiere / *conocerte.*
+
+puerta titulo=CAMINO | Tu *camino.* / Te tocará *perder* / una discusión.
+bosque | Piérdela. / Ganarás a la *persona.*
+
+velas latido titulo=2_DE_AGOSTO sub=ECLIPSE_TOTAL_EN_LEO | Y marca esta *fecha:* / *dos de agosto.*
+eclipse2 golpe | *Eclipse total* / en tu signo. / Algo termina. / Algo *empieza.*
+
+velas numero | Tu *número,* / el *uno.*
+perfil color | Tu *color,* / el *oro.*
+ojo latido | Tu *advertencia:* / no confundas *aplausos*...
+lejos | con *amor.*
+
+firme trueno latido | Porque el *león* / no necesita gritar / que es *rey.*
+cara apaga | Se levanta...
+accion corte final | y todos *callan.*

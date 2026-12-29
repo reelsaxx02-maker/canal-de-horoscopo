@@ -1,0 +1,16 @@
+# LEO + LIBRA|♌♎||#8a1010|¿CUÁNTO PEGAN?
+leo-cara signo=LEO+♌ | *Leo.*
+libra-cara signo=LIBRA+♎ | Y *Libra.*
+
+manos latido | Hechos para que los *miren.*
+
+fuego titulo=LO_QUE_LOS_UNE | Encanto. Elegancia. / Y ganas de *gustarse.*
+
+espejo titulo=LO_QUE_LOS_ROMPE | Libra duda. / Leo lo toma / como un *rechazo.*
+
+hilo titulo=EL_SECRETO silencio | Libra, *elígelo.* / En voz alta. / Sin *peros.*
+
+velas latido pct=85 | En el *amor...* / {*85 por ciento.*|ochenta y cinco por ciento.}
+
+leo-ojo apaga | Lo que brilla *fuera...*
+libra-accion corte final | hay que cuidarlo *dentro.*

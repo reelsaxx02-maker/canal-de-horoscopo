@@ -1,0 +1,16 @@
+# GÉMINIS + CÁNCER|♊♋||#8a1010|¿CUÁNTO PEGAN?
+geminis-cara signo=GÉMINIS+♊ | *Géminis.*
+cancer-cara signo=CÁNCER+♋ | Y *Cáncer.*
+
+luna latido | Uno *pregunta.* / El otro se *esconde.*
+
+hilo titulo=LO_QUE_LOS_UNE | Géminis lo saca / de su *caparazón.* / Cáncer le enseña a *sentir.*
+
+puerta titulo=LO_QUE_LOS_ROMPE | Una broma a *destiempo.* / Y se cierra la *puerta.*
+
+copas titulo=EL_SECRETO silencio | Géminis, no te *rías.* / Hoy *no.*
+
+velas latido pct=49 | En el *amor...* / {*49 por ciento.*|cuarenta y nueve por ciento.}
+
+geminis-ojo apaga | Quien sabe *esperar* fuera...
+cancer-accion corte final | termina *entrando.*

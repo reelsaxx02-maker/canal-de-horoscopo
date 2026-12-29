@@ -1,0 +1,16 @@
+# CÁNCER + PISCIS|♋♓||#8a1010|¿CUÁNTO PEGAN?
+cancer-cara signo=CÁNCER+♋ | *Cáncer.*
+piscis-cara signo=PISCIS+♓ | Y *Piscis.*
+
+amor latido | Parece que se *soñaron.*
+
+fuego titulo=LO_QUE_LOS_UNE | Se entienden con la *mirada.* / Y lloran en la misma *película.*
+
+copas titulo=LO_QUE_LOS_ROMPE | Se protegen *tanto...* / que se ocultan / lo que *importa.*
+
+manos titulo=EL_SECRETO silencio | Una verdad *incómoda.* / Dicha con *cariño.*
+
+velas latido pct=94 | En el *amor...* / {*94 por ciento.*|noventa y cuatro por ciento.}
+
+cancer-ojo apaga | Que el sueño no les impida...
+piscis-firme corte final | *despertar* juntos.

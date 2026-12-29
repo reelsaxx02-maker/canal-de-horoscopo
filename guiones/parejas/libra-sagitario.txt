@@ -1,0 +1,16 @@
+# LIBRA + SAGITARIO|♎♐||#8a1010|¿CUÁNTO PEGAN?
+libra-cara signo=LIBRA+♎ | *Libra.*
+sagitario-cara signo=SAGITARIO+♐ | Y *Sagitario.*
+
+manos latido | Todo parece / *fácil* con ellos.
+
+luna titulo=LO_QUE_LOS_UNE | Optimismo. Encanto. / Y siempre un *plan.*
+
+espejo titulo=LO_QUE_LOS_ROMPE | Cuando algo se *complica...* / los dos miran / hacia *otro lado.*
+
+rosa titulo=EL_SECRETO silencio | Quédense en lo *difícil.* / Diez minutos *más.*
+
+velas latido pct=84 | En el *amor...* / {*84 por ciento.*|ochenta y cuatro por ciento.}
+
+libra-ojo apaga | Días buenos tiene *cualquiera...*
+sagitario-firme corte final | cuenten los *malos.*

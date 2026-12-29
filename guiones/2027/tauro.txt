@@ -1,0 +1,28 @@
+# TAURO|♉|6 SEIS|#2f8f4e
+cara | *Tauro.* / Hay alguien / detrás de tu *puerta.*
+
+lejos | Se llama *Saturno.* / Entrará en tu signo / en {2028|dos mil veintiocho}.
+ojo latido | Por eso {2027|dos mil veintisiete} / no es un año *cualquiera.*
+firme corte trueno | Es tu última oportunidad / de poner *orden.*
+
+llave titulo=FORTUNA | Tu *fortuna.* / Revisa lo que *guardas.*
+monton | Hay algo que pagas / y ya no *necesitas.*
+reloj | Suéltalo antes / de que *pese* más.
+
+amor titulo=AMOR | El *amor.* / Confundes *calma* / con costumbre.
+rosa silencio | Di en voz alta / lo que das por *sabido.*
+
+puerta titulo=CAMINO | Tu *camino.* / Te pedirán que *cedas.*
+bosque | No digas que no / por *orgullo.* / Pregúntate qué *proteges.*
+
+velas latido titulo=14_DE_MAYO sub=VENUS_ENTRA_EN_TAURO | Y marca esta *fecha:* / *catorce de mayo.*
+luna golpe | *Venus* vuelve a tu signo. / Ese día, no te *escondas.*
+
+velas numero | Tu *número,* / el *seis.*
+perfil color | Tu *color,* / el *verde.*
+ojo latido | Tu *advertencia:* / no confundas *firmeza*...
+lejos | con *miedo* a cambiar.
+
+firme trueno latido | Porque al *toro* / nadie lo *empuja.*
+cara apaga | Se mueve...
+accion corte final | cuando él *decide.*

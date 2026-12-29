@@ -1,0 +1,28 @@
+# PISCIS|♓|7 SIETE|#1fa39a
+cara | *Piscis.* / Lo más *pesado* / ya pasó.
+
+lejos | *Saturno* salió de tu signo. / Fueron tres años / de *peso.*
+ojo latido | Nadie supo / cuánto te *costó.*
+firme corte trueno | En {2027|dos mil veintisiete} / vuelves a la *superficie.*
+
+llave titulo=FORTUNA | Tu *fortuna.* / Pon tu talento / por *escrito.*
+monton | Con *fecha.* / Con *precio.*
+reloj | Un sueño sin fecha... / se *hunde.*
+
+amor titulo=AMOR | El *amor.* / Quieres *salvar* / a quien no pidió ayuda.
+rosa silencio | Pregunta primero. / Y *créele.*
+
+puerta titulo=CAMINO | Tu *camino.* / Tendrás un *presentimiento.*
+bosque | No lo *cuentes.* / Obsérvalo *tres días.*
+
+velas latido titulo=26_DE_MARZO sub=VENUS_ENTRA_EN_PISCIS | Y marca esta *fecha:* / *veintiséis de marzo.*
+luna golpe | *Venus* entra en tus aguas. / Déjate *querer.*
+
+velas numero | Tu *número,* / el *siete.*
+perfil color | Tu *color,* / el *turquesa.*
+ojo latido | Tu *advertencia:* / no confundas *sentir*...
+lejos | con *hundirte.*
+
+firme trueno latido | Porque el *pez* / no lucha contra el mar.
+cara apaga | Lo *escucha...*
+accion corte final | y lo *atraviesa.*

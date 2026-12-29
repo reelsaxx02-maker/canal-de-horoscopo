@@ -1,0 +1,16 @@
+# TAURO + TAURO|♉♉||#8a1010|¿CUÁNTO PEGAN?
+tauro-cara signo=TAURO+♉ | *Tauro.*
+tauro-perfil espejo signo=TAURO+♉ | Y *Tauro.*
+
+manos latido | Una casa. / Una mesa. / Y nadie se *va.*
+
+fuego titulo=LO_QUE_LOS_UNE | Quieren lo *mismo.* / Paz. Piel. Y buena *comida.*
+
+espejo titulo=LO_QUE_LOS_ROMPE | Cuando se enfadan, / pueden callar *semanas.*
+
+hilo titulo=EL_SECRETO silencio | Quien rompa el *silencio* / no pierde. / *Gana.*
+
+velas latido pct=84 | En el *amor...* / {*84 por ciento.*|ochenta y cuatro por ciento.}
+
+tauro-ojo apaga | Dos raíces en la misma *tierra...*
+tauro-accion corte final | no las arranca *nadie.*
