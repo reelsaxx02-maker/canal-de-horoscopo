@@ -45,7 +45,7 @@ for i,p in enumerate(P):
     if p.get('golpe'):add(riser(2.2),t-2.3,.55);add(boom(30,4.5),t-.05,1.1);add(bell(73.4,7),t+.1,.45);v=1.2
     if p.get('numero'):add(boom(),t,.5);add(bell(),t+min(d*.5,1.1),.34)
     if p.get('color'):add(boom(),t+min(d*.45,.9),.5)
-    if p.get('pct'):add(riser(min(d*.5,1.6)),t,.4);add(boom(34,3),t+min(d*.5,1.6),.9);add(bell(146.8),t+min(d*.5,1.6),.4);v=.8
+    if p.get('pct'):q=t+min(d*.4,1)+.95;add(riser(1.6),q-1.6,.45);add(boom(34,3),q,.9);add(bell(146.8),q,.4);v=.8
     if p.get('signo'):add(boom(40,2),t-.1,.6);add(bell([110,130.8,146.8,98][i%4],4),t-.08,.22)
     if im=='reloj':
         q=t;k=0
