@@ -4,7 +4,7 @@ virgo-cara signo=VIRGO+♍ | Y *Virgo.*
 
 fuego latido | Se demuestran el amor / en cosas *pequeñas.*
 
-manos titulo=LO_QUE_LOS_UNE | Uno *cumple.* / El otro lo *nota.* / Con eso basta.
+juntos titulo=LO_QUE_LOS_UNE | Uno *cumple.* / El otro lo *nota.* / Con eso basta.
 
 bosque titulo=LO_QUE_LOS_ROMPE | Virgo *corrige.* / Tauro se *cierra.* / Y cae el silencio.
 

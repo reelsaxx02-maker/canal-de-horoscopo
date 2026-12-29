@@ -4,7 +4,7 @@ escorpio-cara signo=ESCORPIO+♏ | Y *Escorpio.*
 
 hilo latido | Se observaron *meses* / antes de *hablar.*
 
-manos titulo=LO_QUE_LOS_UNE | Discretos. Intensos. / Nada se les *escapa.*
+juntos titulo=LO_QUE_LOS_UNE | Discretos. Intensos. / Nada se les *escapa.*
 
 copas titulo=LO_QUE_LOS_ROMPE | Virgo *analiza.* / Escorpio *sospecha.* / Y nadie pregunta.
 

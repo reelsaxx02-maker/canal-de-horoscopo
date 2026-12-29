@@ -4,7 +4,7 @@ aries-perfil espejo | Y *Aries.*
 
 hilo latido | Dos *incendios* / en la misma casa.
 
-manos titulo=LO_QUE_LOS_UNE | Se entienden sin *hablar.* / Los dos dan el primer *paso.*
+juntos titulo=LO_QUE_LOS_UNE | Se entienden sin *hablar.* / Los dos dan el primer *paso.*
 
 copas titulo=LO_QUE_LOS_ROMPE | Los dos quieren tener *razón.* / Y ninguno *baja* la voz.
 

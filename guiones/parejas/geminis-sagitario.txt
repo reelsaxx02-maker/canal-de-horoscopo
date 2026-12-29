@@ -4,7 +4,7 @@ sagitario-cara signo=SAGITARIO+♐ | Y *Sagitario.*
 
 fuego latido | Opuestos. / Y se *ríen* de eso.
 
-manos titulo=LO_QUE_LOS_UNE | Aprenden *juntos.* / Viajan. Discuten. / *Repiten.*
+juntos titulo=LO_QUE_LOS_UNE | Aprenden *juntos.* / Viajan. Discuten. / *Repiten.*
 
 bosque titulo=LO_QUE_LOS_ROMPE | Los dos dejan / la puerta *abierta.* / Por si *acaso.*
 

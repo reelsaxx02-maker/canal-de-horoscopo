@@ -4,7 +4,7 @@ capricornio-cara signo=CAPRICORNIO+♑ | Y *Capricornio.*
 
 hilo latido | Nadie sabe / que están *juntos.* / Todavía.
 
-manos titulo=LO_QUE_LOS_UNE | Fuertes. Reservados. / Construyen en *silencio.*
+juntos titulo=LO_QUE_LOS_UNE | Fuertes. Reservados. / Construyen en *silencio.*
 
 copas titulo=LO_QUE_LOS_ROMPE | Los dos *controlan.* / Los dos *desconfían.*
 

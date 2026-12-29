@@ -4,7 +4,7 @@ piscis-cara signo=PISCIS+♓ | Y *Piscis.*
 
 fuego latido | Dos románticos. / Y nadie al *volante.*
 
-manos titulo=LO_QUE_LOS_UNE | Ternura. Arte. / Y una *delicadeza* rara.
+juntos titulo=LO_QUE_LOS_UNE | Ternura. Arte. / Y una *delicadeza* rara.
 
 bosque titulo=LO_QUE_LOS_ROMPE | Ninguno quiere *herir.* / Así que ninguno / *avisa.*
 

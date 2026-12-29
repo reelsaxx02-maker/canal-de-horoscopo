@@ -4,7 +4,7 @@ piscis-cara signo=PISCIS+♓ | Y *Piscis.*
 
 fuego latido | Uno *sueña.* / El otro pone el *suelo.*
 
-manos titulo=LO_QUE_LOS_UNE | Tauro da *calma.* / Piscis da *magia.*
+juntos titulo=LO_QUE_LOS_UNE | Tauro da *calma.* / Piscis da *magia.*
 
 bosque titulo=LO_QUE_LOS_ROMPE | Piscis calla / para no *molestar.* / Tauro no lo *ve.*
 

@@ -4,7 +4,7 @@ capricornio-cara signo=CAPRICORNIO+♑ | Y *Capricornio.*
 
 hilo latido | Uno guarda la *casa.* / El otro guarda el *muro.*
 
-manos titulo=LO_QUE_LOS_UNE | Son *opuestos.* / Juntos son una *familia.*
+juntos titulo=LO_QUE_LOS_UNE | Son *opuestos.* / Juntos son una *familia.*
 
 copas titulo=LO_QUE_LOS_ROMPE | Uno espera *ternura.* / El otro entrega *trabajo.*
 

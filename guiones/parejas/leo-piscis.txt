@@ -4,7 +4,7 @@ piscis-cara signo=PISCIS+♓ | Y *Piscis.*
 
 fuego latido | Uno *ruge.* / El otro *susurra.*
 
-manos titulo=LO_QUE_LOS_UNE | Leo lo *defiende.* / Piscis lo *comprende.*
+juntos titulo=LO_QUE_LOS_UNE | Leo lo *defiende.* / Piscis lo *comprende.*
 
 bosque titulo=LO_QUE_LOS_ROMPE | Leo no ve / que el otro se *apaga.*
 

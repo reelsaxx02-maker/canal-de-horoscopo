@@ -4,7 +4,7 @@ sagitario-perfil espejo | Y *Sagitario.*
 
 fuego latido | Nadie sabe / dónde *duermen* mañana.
 
-manos titulo=LO_QUE_LOS_UNE | Risa. Verdad. / Y un *mapa* sin terminar.
+juntos titulo=LO_QUE_LOS_UNE | Risa. Verdad. / Y un *mapa* sin terminar.
 
 bosque titulo=LO_QUE_LOS_ROMPE | Los dos se *van.* / Nadie *espera.*
 

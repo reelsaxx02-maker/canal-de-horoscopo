@@ -222,7 +222,8 @@
 "p": "An annular solar eclipse, a perfect thin ring of golden fire around a black disc in a dark sky above a black sea horizon, thin clouds"
 },
 "manos": {
-"p": "A man's hand and a woman's hand reaching toward each other from opposite sides, open relaxed hands seen from the side with the index fingertips almost touching, a small gap between them, black background, golden rim light, floating dust"
+"p": "A man's hand and a woman's hand reaching toward each other from opposite sides, open relaxed hands seen from the side with the index fingertips almost touching, a small gap between them, black background, golden rim light, floating dust",
+"s": 2
 },
 "hilo": {
 "p": "A thin red thread tied around two adult fingers from different hands, stretching across a dark background, golden rim light, macro"
@@ -265,5 +266,9 @@
 },
 "aries-perfil": {
 "p": "Side profile of a dark ram with a massive spiral horn, head lowered, dramatic golden rim light tracing the horn ridges, falling ash, black background"
+},
+"juntos": {
+"p": "A couple holding hands while walking away, close-up of their joined hands seen from behind, dark coats, night mist, golden rim light",
+"s": 3
 }
 }
