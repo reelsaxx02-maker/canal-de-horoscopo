@@ -10,9 +10,10 @@ Lee antes `README.md` (series, estilo, formato de guion). Todo va en español se
    - El consejo de cada signo sale de la casa donde está la Luna y del aspecto más exacto del día. Lo que se afirme del cielo tiene que estar en la salida de `cielo.py`.
    - Una orden pequeña y concreta por signo, 7 a 12 palabras. Misterio y tensión, nunca amenazas: nada de enfermedades, muertes, rupturas seguras ni dinero prometido.
    - Lee los últimos 7 guiones y no repitas consejos, ganchos ni cierres. Cambia también los fondos del gancho, la pausa y el cierre (`luna`, `velas`, `espejo`, `reloj`, `bosque`, `mapa`, `llave`, `puerta`, `eclipse2`, `anular`…).
-   - Reparte los planos del animal: además de `-cara`, usa `-perfil`, `-firme`, `-accion` o `-ojo` según el día.
+   - Reparte los planos del animal: además de `-cara`, usa `-perfil`, `-firme`, `-accion` o `-ojo` según el día. Excepción: `sagitario`, `virgo` y `capricornio` en `-firme` o `-accion` quedan con la cabeza tapada por el nombre; con ellos usa `-cara` u otro plano que lo deje libre.
+   - `aries-lejos` enseña a Saturno: úsalo solo si la frase habla de Saturno. La imagen y lo que se dice tienen que coincidir.
 5. `motor/diario.sh AAAA-MM-DD` en segundo plano (15 a 30 minutos).
-6. Mira `videos/diario/AAAA-MM-DD/hoja.png` y la revisión: subtítulos legibles, nada en negro, nombres que se entienden, lo que se oye igual al guion. El reconocedor escribe mal algunos signos (Pisis, Scorpio): eso no es un fallo. Si una frase sale mal, cámbiala, borra `plan.json` y repite.
+6. Mira `videos/diario/AAAA-MM-DD/hoja.png` y la revisión: subtítulos legibles, nada en negro, nombres que se entienden, lo que se oye igual al guion. El reconocedor escribe mal algunos signos (Pisis, Scorpio): eso no es un fallo. Si una frase sale mal, cámbiala, borra `plan.json` y repite. Si solo cambia una imagen, cambia el nombre en el guion y en `im` de `plan.json`, y vuelve a lanzar `motor/diario.sh` (la voz se conserva).
 7. Sube a `main` el guion, el vídeo y `plan.json`, y envía el vídeo al dueño.
 
 ## Publicar

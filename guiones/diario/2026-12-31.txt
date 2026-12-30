@@ -1,33 +1,33 @@
 # HOY|☽||#8a1010|31 DE DICIEMBRE
-luna | *Última* noche. / El cielo cierra una *puerta.*
+puerta | *Última* noche. / El cielo cierra una *puerta.*
 
-aries-lejos latido titulo=31_DE_DICIEMBRE | *Marte* empuja al Sol. / Busca tu *signo.*
+mapa latido titulo=31_DE_DICIEMBRE | *Marte* empuja al Sol. / Busca tu *signo.*
 
-aries-cara signo=ARIES+♈ | *Aries.* Brinda con quien / se *quedó.* / No con quien faltó.
+aries-firme signo=ARIES+♈ | *Aries.* Brinda con quien / se *quedó.* / No con quien faltó.
 
-tauro-cara signo=TAURO+♉ | *Tauro.* Ordena una cosa / antes de las *doce.* / Una.
+tauro-accion signo=TAURO+♉ | *Tauro.* Ordena una cosa / antes de las *doce.* / Una.
 
-geminis-cara signo=GÉMINIS+♊ | *Géminis.* Esta noche, / *baila.* / Mañana lo explicas.
+geminis-firme signo=GÉMINIS+♊ | *Géminis.* Esta noche, / *baila.* / Mañana lo explicas.
 
-cancer-cara signo=CÁNCER+♋ | *Cáncer.* Abre tu *casa.* / O abre / una conversación.
+cancer-firme signo=CÁNCER+♋ | *Cáncer.* Abre tu *casa.* / O abre / una conversación.
 
-leo-cara signo=LEO+♌ | *Leo.* Escribe tú *primero.* / El orgullo / no cruza el año.
+leo-accion signo=LEO+♌ | *Leo.* Escribe tú *primero.* / El orgullo / no cruza el año.
 
-velas trueno | *Silencio.* / Aún falta tu *signo.*
+bosque trueno | *Silencio.* / Aún falta tu *signo.*
 
 virgo-cara signo=VIRGO+♍ | *Virgo.* Hoy tienes / más *fuerza.* / Úsala para ti.
 
-libra-cara signo=LIBRA+♎ | *Libra.* La Luna / sigue *contigo.* / Pide lo que quieres.
+libra-firme signo=LIBRA+♎ | *Libra.* La Luna / sigue *contigo.* / Pide lo que quieres.
 
-escorpio-cara signo=ESCORPIO+♏ | *Escorpio.* Suelta un *secreto.* / Aunque sea / en un papel.
+escorpio-accion signo=ESCORPIO+♏ | *Escorpio.* Suelta un *secreto.* / Aunque sea / en un papel.
 
 sagitario-cara signo=SAGITARIO+♐ | *Sagitario.* Tu *gente* / te está buscando. / Aparece.
 
 capricornio-cara signo=CAPRICORNIO+♑ | *Capricornio.* Mira / todo lo que *subiste.* / Hoy no subas más.
 
-acuario-cara signo=ACUARIO+♒ | *Acuario.* Elige / un *destino.* / Ponle fecha.
+acuario-accion signo=ACUARIO+♒ | *Acuario.* Elige / un *destino.* / Ponle fecha.
 
-piscis-cara signo=PISCIS+♓ | *Piscis.* Confía en *uno.* / No en todos.
+piscis-accion signo=PISCIS+♓ | *Piscis.* Confía en *uno.* / No en todos.
 
 reloj apaga | Lo que *sueltas* esta noche...
 eclipse2 corte final | no *cruza* contigo.
