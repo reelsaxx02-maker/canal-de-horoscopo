@@ -16,5 +16,17 @@ Lee antes `README.md` (series, estilo, formato de guion). Todo va en español se
 6. Mira `videos/diario/AAAA-MM-DD/hoja.png` y la revisión: subtítulos legibles, nada en negro, nombres que se entienden, lo que se oye igual al guion. El reconocedor escribe mal algunos signos (Pisis, Scorpio): eso no es un fallo. Si una frase sale mal, cámbiala, borra `plan.json` y repite. Si solo cambia una imagen, cambia el nombre en el guion y en `im` de `plan.json`, y vuelve a lanzar `motor/diario.sh` (la voz se conserva).
 7. Sube a `main` el guion, el vídeo y `plan.json`, y envía el vídeo al dueño.
 
-## Publicar
-El canal aún no tiene cuenta conectada. No publiques estos vídeos en las cuentas de otros proyectos del dueño.
+## Publicar (Buffer, en automático)
+El dueño pidió que generar, subir y programar se haga solo, sin pedirle permiso. Son 5 vídeos al día: 7:00 diario, 11:00, 14:00, 18:00 y 21:00 (Nueva York).
+1. Organización de Buffer "My organization" (`6b1ee98c77cc36a7485d6f58`). Canales del horóscopo: TikTok `matica_fuego` y Facebook `Solo Oros`, más el YouTube del horóscopo cuando aparezca conectado. El dueño puede cambiar el nombre de usuario. Nunca publiques en canales de sus otros proyectos (Datos X / dato.x18, Street Duni, Street Flavor, moorbians, selah, vaya lio), ni aquí ni en Metricool.
+2. `list_posts` de cada canal (scheduled, sending, sent y error de los últimos 3 días). Buffer es la verdad: lo que ya está a una hora no se repite.
+3. `python3 publicar/calendario.py 2` da lo que toca, con hora, título, texto y enlace. Para cada canal, programa por orden lo que falte. El plan gratis admite 10 en espera por canal: si se llena, lo demás queda para mañana.
+   - Sube cada archivo una sola vez con `upload_asset` (url) y usa su id en todos los canales. El vídeo tiene que estar ya en `main` (`existe: true`).
+   - `create_post`: `schedulingType: automatic`, `mode: customScheduled`, `dueAt` = `hora`.
+   - TikTok: `tiktok.isAiGenerated: true`. Facebook: `facebook.type: reel`. YouTube: `type: short`, `title` = titulo, `categoryId: "24"`, `privacy: public`, `madeForKids: false`, `isAiGenerated: true`.
+4. Si una publicación salió con error, mira el motivo y vuelve a programarla una vez en un hueco libre. Si YouTube rechaza los Shorts por la limitación del plan gratis, sigue con las otras redes y díselo al dueño una vez, sin insistir cada día.
+
+## Reserva
+El calendario dice cuántos días de reserva quedan (`dias_de_reserva`). Las parejas y los signos de 2027 se acaban el 21 de enero de 2027. Con menos de 15 días, haz también 4 vídeos nuevos cada día, después de programar:
+- De 25 a 35 segundos, con el formato y el estilo de siempre. Series por turno, los 12 signos cada una: lo que cada signo esconde en el amor; lo que nunca le debes decir a cada signo; el mes de cada signo (con `cielo.py`); quién le conviene a cada signo como amigo.
+- Guion en `guiones/reserva/AAAA-MM-DD-n-tema.txt`; `motor/voz.py videos/reserva <guion>` y `motor/hacer.sh` (`prev`, mirar la hoja, y final). Junto al vídeo, `ficha.json` con `titulo` y `texto` (máximo 5 etiquetas). El calendario los coge solo.
