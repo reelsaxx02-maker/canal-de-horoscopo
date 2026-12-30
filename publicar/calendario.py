@@ -34,7 +34,7 @@ def reserva():
     """videos/reserva/<nombre>/ficha.json con titulo, texto y signo: vídeos nuevos, en orden de creación (nombre AAAA-MM-DD-n-tema)."""
     D=R+'/videos/reserva';o=[]
     for n in sorted(os.listdir(D)) if os.path.isdir(D) else []:
-        if os.path.exists(f'{D}/{n}/ficha.json'):o.append(dict(tipo='reserva',archivo=f'videos/reserva/{n}/{n}.mp4',**json.load(open(f'{D}/{n}/ficha.json'))))
+        if os.path.exists(f'{D}/{n}/ficha.json') and os.path.exists(f'{D}/{n}/{n}.mp4'):o.append(dict(tipo='reserva',archivo=f'videos/reserva/{n}/{n}.mp4',**json.load(open(f'{D}/{n}/ficha.json'))))
     return o
 def portada(x):
     """Ruta de la portada de un vídeo del calendario."""

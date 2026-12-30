@@ -17,7 +17,7 @@ anular trueno | *Quieto.* / Aún falta tu *signo.*
 
 virgo-cara signo=VIRGO+♍ | *Virgo.* Manda / ese *mensaje.* / Ya está bien escrito.
 
-libra-perfil signo=LIBRA+♎ | *Libra.* Anota / cuánto *gastas* hoy. / Todo.
+libra-cara signo=LIBRA+♎ | *Libra.* Anota / cuánto *gastas* hoy. / Todo.
 
 escorpio-perfil signo=ESCORPIO+♏ | *Escorpio.* La Luna / llega a tu *signo.* / Que te vean.
 

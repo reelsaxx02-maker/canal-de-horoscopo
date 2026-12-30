@@ -1,0 +1,33 @@
+# HOY|☽||#8a1010|2 DE ENERO
+velas | Hoy, el *amor* / pide demasiado.
+
+luna latido titulo=2_DE_ENERO | Venus y Júpiter / están en *tensión.* / Busca tu *signo.*
+
+aries-ojo signo=ARIES+♈ | *Aries.* Lo que compartes / tiene un *límite.* / Dilo hoy.
+
+tauro-ojo signo=TAURO+♉ | *Tauro.* Escucha / a tu *pareja.* / Sin preparar la respuesta.
+
+geminis-accion signo=GÉMINIS+♊ | *Géminis.* Cierra / una *tarea* vieja. / La más incómoda.
+
+cancer-accion signo=CÁNCER+♋ | *Cáncer.* Haz algo / solo por *placer.* / Sin pedir permiso.
+
+leo-ojo signo=LEO+♌ | *Leo.* Quédate en *casa.* / Alguien ahí / te necesita cerca.
+
+reloj trueno | *Espera.* / Aún falta tu *signo.*
+
+virgo-ojo signo=VIRGO+♍ | *Virgo.* Hoy tu voz / *convence.* / Pide esa conversación.
+
+libra-firme signo=LIBRA+♎ | *Libra.* No compres / para *llenar* un hueco. / Míralo primero.
+
+escorpio-ojo signo=ESCORPIO+♏ | *Escorpio.* La Luna / sigue en tu *signo.* / Da tú el paso.
+
+sagitario-ojo signo=SAGITARIO+♐ | *Sagitario.* Apaga / el *teléfono* un rato. / Algo quiere hablarte.
+
+capricornio-ojo signo=CAPRICORNIO+♑ | *Capricornio.* Acepta / esa *invitación.* / No todo es trabajo.
+
+acuario-firme signo=ACUARIO+♒ | *Acuario.* Alguien *observa* / lo que haces. / Hazlo bien.
+
+piscis-ojo signo=PISCIS+♓ | *Piscis.* Cambia / de *camino* hoy. / Aunque sea una calle.
+
+copas apaga | Dar de más no es *amor...*
+espejo corte final | es *miedo* a que se vayan.
