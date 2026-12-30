@@ -1,0 +1,13 @@
+# TAURO|♉||#2f8f4e|NUNCA SE LO DIGAS
+tauro-cara signo=TAURO+♉ | *Tauro.* / Lo aguantas *casi* todo. / Menos esto.
+
+puerta titulo=LA_FRASE latido | *Eres un exagerado.* / Y se cierra / una puerta por dentro.
+
+copas titulo=LO_QUE_PASA | No discutes. / *Recuerdas.* / Y lo recuerdas años.
+
+rosa titulo=CÓMO_SE_ARREGLA silencio | Con *hechos.* / Una cena, un abrazo, / tiempo.
+
+reloj titulo=TU_CONSEJO | Di *me dolió.* / El mismo día. / No el mes que viene.
+
+tauro-ojo apaga | El toro *perdona...*
+tauro-accion corte final | pero no vuelve / al mismo *sitio.*

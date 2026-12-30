@@ -1,0 +1,57 @@
+# HOY|☽||#8a1010|4 DE ENERO
+reloj | La Luna *corre.* / Saturno le pide calma.
+
+bosque latido titulo=4_DE_ENERO | Hoy gana / quien sabe *esperar.* / Busca tu *signo.*
+
+tauro-accion signo=TAURO+♉ | *Tauro.* Alguien te va a *contar* algo. / No lo repitas. / Ni una vez.
+
+tauro-cara signo=TAURO+♉ | Una *deuda* pequeña / pesa más de lo que parece. / Ciérrala.
+
+geminis-cara signo=GÉMINIS+♊ | *Géminis.* Tu pareja dijo algo / hace *días.* / Vuelve a preguntarle.
+
+geminis-accion signo=GÉMINIS+♊ | Un *trato* se hace entre dos. / Escucha primero. / Ofrece después.
+
+cancer-firme signo=CÁNCER+♋ | *Cáncer.* Cuidas a todos. / Hoy deja que alguien / *cocine* para ti.
+
+cancer-cara signo=CÁNCER+♋ | Haz una lista / de tres *tareas.* / Y tacha una.
+
+leo-cara signo=LEO+♌ | *Leo.* Atrévete a *invitar.* / El peor no / dura un minuto.
+
+leo-accion signo=LEO+♌ | Eso que haces / por *gusto,* enséñalo. / Alguien lo está buscando.
+
+virgo-cara signo=VIRGO+♍ | *Virgo.* Llama a tu *madre.* / O a quien / te hizo de madre.
+
+virgo-ojo signo=VIRGO+♍ | Hoy vas con *prisa.* / Revisa las llaves / antes de cerrar la puerta.
+
+libra-firme signo=LIBRA+♎ | *Libra.* Lo escribiste y lo *borraste.* / Escríbelo otra vez. / Y envíalo.
+
+libra-cara signo=LIBRA+♎ | Una llamada *corta* / puede ahorrarte / una semana de dudas.
+
+eclipse2 trueno | *Alto.* / Aún falta tu *signo.*
+
+escorpio-accion signo=ESCORPIO+♏ | *Escorpio.* Dejaste de pedir / para no *deber* nada. / Pide un favor.
+
+escorpio-cara signo=ESCORPIO+♏ | Mira tu *cuenta.* / Sin miedo. / Saber es empezar a mandar.
+
+sagitario-cara signo=SAGITARIO+♐ | *Sagitario.* La Luna / sigue en tu *signo.* / Di lo que nadie se atreve.
+
+sagitario-perfil signo=SAGITARIO+♐ | Cámbiate algo. / El pelo, la ropa, la *hora.* / Se va a notar.
+
+capricornio-perfil signo=CAPRICORNIO+♑ | *Capricornio.* Hoy no *expliques* / tu silencio. / Quien te quiere, espera.
+
+capricornio-cara signo=CAPRICORNIO+♑ | Duerme / antes de *medianoche.* / Mañana decides mejor.
+
+acuario-cara signo=ACUARIO+♒ | *Acuario.* Un amigo se *alejó.* / No fue por ti. / Búscalo.
+
+acuario-accion signo=ACUARIO+♒ | Tu plan necesita / a *otra* persona. / Dile el tuyo completo.
+
+piscis-accion signo=PISCIS+♓ | *Piscis.* Alguien del *trabajo* / nota cómo estás. / Déjate preguntar.
+
+piscis-cara signo=PISCIS+♓ | Termina / lo que *prometiste.* / Aunque nadie te lo recuerde.
+
+aries-cara signo=ARIES+♈ | *Aries.* Alguien que viene de *lejos* / piensa distinto a ti. / Escúchalo.
+
+aries-lejos signo=ARIES+♈ | Saturno sigue en tu *signo.* / Hoy la Luna lo ayuda. / Avanza despacio.
+
+mapa apaga | Lo que hoy va *lento...*
+llave corte final | llega *entero.*

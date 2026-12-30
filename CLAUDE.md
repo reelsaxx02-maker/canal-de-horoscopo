@@ -3,7 +3,7 @@
 Lee antes `README.md` (series, estilo, formato de guion). Todo va en español sencillo. El repositorio es público: ni claves ni datos personales.
 
 ## Horóscopo diario
-1. `git pull`. Fecha a producir: la primera sin vídeo en `videos/diario/` empezando por mañana (hora de Nueva York), como mucho dos días por delante. Si no falta ninguna, no hagas nada.
+1. `git pull`. Fecha a producir: las **dos** primeras sin vídeo en `videos/diario/` empezando por mañana (hora de Nueva York). El dueño quiere dos horóscopos nuevos cada día para que se acumulen días por delante; el cielo de una fecha futura también sale de `cielo.py`.
 2. `motor/instalar.sh` en segundo plano (varios minutos).
 3. `~/horoscopo-herramientas/v/bin/python motor/cielo.py AAAA-MM-DD`: el cielo real de ese día.
 4. Escribe `guiones/diario/AAAA-MM-DD.txt` con la misma estructura que los anteriores: gancho con el cielo del día, los 12 signos y cierre en dos golpes.
@@ -37,7 +37,7 @@ El dueño pidió que generar, subir y programar se haga solo, sin pedirle permis
 ## Publicador sin Claude
 `.github/workflows/publicar.yml` lanza `publicar/robot.py` tres veces al día en GitHub: rellena Buffer hasta 10 en espera por canal con lo que dice el calendario, mete las portadas y deja el resultado en `publicar/ultimo.txt`. Así sigue publicando aunque no haya créditos. Necesita el secreto `BUFFER_API_KEY` en el repositorio. Cuando se acaban los vídeos nuevos, repite el que lleve más tiempo sin salir. Haz `git pull` antes de tocar `programado.json`. Para lanzarlo a mano: cambia `publicar/lanzar.txt` y súbelo.
 
-## Reserva: 6 vídeos nuevos al día
-El dueño quiere cada día 6 vídeos de un solo signo, y que nunca falte qué publicar aunque un día no haya créditos. Además del diario, haz cada día al menos 6 vídeos nuevos **sin fecha**, uno por signo, siguiendo el orden de los signos.
+## Reserva: 8 vídeos nuevos al día
+Se publican 6 vídeos de un solo signo al día y se hacen 8, para que se acumulen: el dueño quiere que nunca falte qué publicar aunque un día no haya créditos. Además del diario, haz cada día **8** vídeos nuevos **sin fecha**, uno por signo, siguiendo el orden de los signos.
 - De 25 a 35 segundos, con el formato y el estilo de siempre. Series, de 12 en 12: lo que escondes en el amor; lo que nunca te deben decir; por qué te alejas; lo que te hace fuerte; quién te conviene cerca.
 - Guion en `guiones/reserva/NNN-signo-tema.txt` (NNN correlativo); `motor/reserva.sh` hace todos los que falten; mira cada `hoja.png`. En la cabecera del guion pon siempre el pie (5.º campo): si falta, sale "2027". Junto al vídeo, `ficha.json` con `signo`, `titulo` y `texto` (máximo 5 etiquetas). El calendario y las portadas los cogen solos.
