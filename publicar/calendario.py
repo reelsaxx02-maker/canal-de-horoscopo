@@ -31,28 +31,66 @@ def p_diario(d):
     e=f'{d.day} de {M[d.month-1]}'
     return dict(tipo='diario',archivo=f'videos/diario/{d}/{d}.mp4',titulo=f'Horóscopo de hoy, {e}: los 12 signos',texto=f'Horóscopo de hoy, {e}. Los 12 signos. Busca el tuyo y escucha hasta el final. ¿Qué signo eres?\n\n#horoscopo #horoscopodehoy #signos #zodiaco #astrologia')
 def reserva():
-    """videos/reserva/<nombre>/ficha.json con titulo y texto: vídeos nuevos, en orden de creación (nombre AAAA-MM-DD-n-tema)."""
+    """videos/reserva/<nombre>/ficha.json con titulo, texto y signo: vídeos nuevos, en orden de creación (nombre AAAA-MM-DD-n-tema)."""
     D=R+'/videos/reserva';o=[]
     for n in sorted(os.listdir(D)) if os.path.isdir(D) else []:
         if os.path.exists(f'{D}/{n}/ficha.json'):o.append(dict(tipo='reserva',archivo=f'videos/reserva/{n}/{n}.mp4',**json.load(open(f'{D}/{n}/ficha.json'))))
     return o
+def portada(x):
+    """Ruta de la portada de un vídeo del calendario."""
+    return 'portadas/'+dict(signo='signos',pareja='parejas',diario='diario',reserva='reserva')[x['tipo']]+'/'+os.path.basename(x['archivo'])[:-4]+'.jpg'
+def datos_portadas(filtro=''):
+    o=[]
+    for s in S:o.append(dict(tipo='signo',a=s,A=S[s].upper(),sello='2027',gancho=GANCHO[s][0].upper()+GANCHO[s][1:]+'.',salida=portada(p_signo(s))))
+    for k in parejas():
+        a,b=k.split('-');o.append(dict(tipo='pareja',a=a,b=b,A=S[a].upper(),B=S[b].upper(),salida=portada(p_pareja(k))))
+    for f in sorted(os.listdir(R+'/guiones/diario')):
+        d=date.fromisoformat(f[:-4]);o.append(dict(tipo='diario',dia=str(d.day),mes=M[d.month-1].upper(),salida=portada(p_diario(d))))
+    for x in reserva():
+        if x.get('signo'):o.append(dict(tipo='reserva',a=x['signo'],A=S[x['signo']].upper(),gancho=x['titulo'].split(':')[-1].strip(),salida=portada(x)))
+    return [x for x in o if filtro in x['salida']]
+HORAS=(7,11,14,16,18,21)
+REG=R+'/publicar/programado.json'
+def fijos():
+    """Lo ya repartido: {hora: archivo}. Lo escribe este programa; así un vídeo nuevo no mueve ni repite lo anterior."""
+    return json.load(open(REG)) if os.path.exists(REG) else {}
+def ficha(a):
+    n=os.path.basename(a)[:-4]
+    if '/parejas/' in a:return p_pareja(n)
+    if '/diario/' in a:return p_diario(date.fromisoformat(n))
+    if '/reserva/' in a:return next(x for x in reserva() if x['archivo']==a)
+    return p_signo(n.split('-')[0])
 def calendario(hasta):
-    P=[p_pareja(x) for x in parejas()];G=[p_signo(x) for x in S];V=reserva();o=[];d=INICIO
+    """REGLA DEL DUEÑO: la fecha que se ve en el vídeo es la del día en que se publica.
+    El diario solo puede salir en su propia fecha; si falta el archivo, su hueco lo ocupa un vídeo sin fecha.
+    Los de los signos 2027 dicen el año: solo salen en enero de 2027. Parejas y reserva no llevan fecha."""
+    Y=fijos();u=set(Y.values());libre=lambda L:[x for x in L if x['archivo'] not in u]
+    P=libre(p_pareja(x) for x in parejas());G=libre(p_signo(x) for x in S);V=libre(reserva());o=[];d=INICIO
+    hoy=datetime.now(Z).date()
+    def sinfecha():
+        if V and (len(o)%2 or not P):return V.pop(0)
+        if P:return P.pop(0)
+        return dict(tipo='FALTA',archivo='',titulo='',texto='')
     while d<=hasta:
-        for h in (7,11,14,18,21):
-            if d==INICIO and h in(7,11):continue
-            if h==7 or(d==INICIO and h==14):x=p_diario(d)
-            elif h==18 and G:x=G.pop(0)
-            elif P:x=P.pop(0)
-            elif V:x=V.pop(0)
-            else:x=dict(tipo='FALTA',archivo='',titulo='',texto='')
-            o.append(dict(hora=datetime(d.year,d.month,d.day,h,tzinfo=Z).isoformat(),**x))
+        for h in HORAS:
+            if d==INICIO and h<14:continue
+            k=datetime(d.year,d.month,d.day,h,tzinfo=Z).isoformat()
+            if k in Y:x=ficha(Y[k])
+            elif h==7 or(d==INICIO and h==14):
+                x=p_diario(d)
+                if d<=hoy and not os.path.exists(f"{R}/{x['archivo']}"):x=sinfecha()
+            elif h==18 and G and d.year==2027 and d.month==1:x=G.pop(0)
+            else:x=sinfecha()
+            o.append(dict(hora=k,**x))
         d+=timedelta(1)
     return o
 if __name__=='__main__':
+    if sys.argv[1:2]==['portadas']:print(json.dumps(datos_portadas(sys.argv[2] if len(sys.argv)>2 else ''),ensure_ascii=False));sys.exit()
     n=int(sys.argv[1]) if len(sys.argv)>1 else 2;a=datetime.now(Z)
     r=[x for x in calendario((a+timedelta(n)).date()) if a+timedelta(minutes=5)<datetime.fromisoformat(x['hora'])<=a+timedelta(n)]
     for x in r:
-        if x['archivo']:x['url']=URL+x['archivo'];x['existe']=os.path.exists(f"{R}/{x['archivo']}")
+        if x['archivo']:x['url']=URL+x['archivo'];x['portada']=portada(x);x['existe']=os.path.exists(f"{R}/{x['archivo']}")
+    if n<=3:
+        Y=fijos();Y.update({x['hora']:x['archivo'] for x in r if x['archivo'] and x['existe']});json.dump(dict(sorted(Y.items())),open(REG,'w'),indent=0)
     libres=sum(1 for x in calendario(a.date()+timedelta(60)) if x['tipo'] in('pareja','signo','reserva') and datetime.fromisoformat(x['hora'])>a)
-    print(json.dumps(dict(ahora=a.isoformat(timespec='seconds'),dias_de_reserva=round(libres/4,1),publicaciones=r),ensure_ascii=False,indent=1))
+    print(json.dumps(dict(ahora=a.isoformat(timespec='seconds'),dias_de_reserva=round(libres/5,1),publicaciones=r),ensure_ascii=False,indent=1))

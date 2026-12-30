@@ -1,0 +1,33 @@
+# HOY|☽||#8a1010|1 DE ENERO
+eclipse2 | Primer *día.* / El Sol y Mercurio / son *uno* solo.
+
+mapa latido titulo=1_DE_ENERO | Lo que hoy digas / va a *pesar.* / Busca tu *signo.*
+
+aries-perfil signo=ARIES+♈ | *Aries.* Confía un *secreto.* / Elige bien / a quién.
+
+tauro-perfil signo=TAURO+♉ | *Tauro.* Haz un *trato* / con quien amas. / Y cúmplelo.
+
+geminis-perfil signo=GÉMINIS+♊ | *Géminis.* Empieza / un *hábito* pequeño. / Ridículamente pequeño.
+
+cancer-perfil signo=CÁNCER+♋ | *Cáncer.* Dile a alguien / que te *gusta.* / Sin rodeos.
+
+leo-perfil signo=LEO+♌ | *Leo.* Llama a tu *familia.* / Pregunta más / de lo que hablas.
+
+anular trueno | *Quieto.* / Aún falta tu *signo.*
+
+virgo-cara signo=VIRGO+♍ | *Virgo.* Manda / ese *mensaje.* / Ya está bien escrito.
+
+libra-perfil signo=LIBRA+♎ | *Libra.* Anota / cuánto *gastas* hoy. / Todo.
+
+escorpio-perfil signo=ESCORPIO+♏ | *Escorpio.* La Luna / llega a tu *signo.* / Que te vean.
+
+sagitario-cara signo=SAGITARIO+♐ | *Sagitario.* Busca / una hora a *solas.* / Defiéndela.
+
+capricornio-cara signo=CAPRICORNIO+♑ | *Capricornio.* Di tu *plan* / en voz alta. / Hoy se escucha.
+
+acuario-perfil signo=ACUARIO+♒ | *Acuario.* Escribe / una sola *meta.* / Tacha las demás.
+
+piscis-perfil signo=PISCIS+♓ | *Piscis.* Aprende / algo *nuevo.* / Diez minutos bastan.
+
+llave apaga | El año no te pide *promesas...*
+puerta corte final | te pide el primer *paso.*

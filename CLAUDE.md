@@ -17,16 +17,22 @@ Lee antes `README.md` (series, estilo, formato de guion). Todo va en español se
 7. Sube a `main` el guion, el vídeo y `plan.json`, y envía el vídeo al dueño.
 
 ## Publicar (Buffer, en automático)
-El dueño pidió que generar, subir y programar se haga solo, sin pedirle permiso. Son 5 vídeos al día: 7:00 diario, 11:00, 14:00, 18:00 y 21:00 (Nueva York).
+El dueño pidió que generar, subir y programar se haga solo, sin pedirle permiso. Son 6 vídeos al día: 7:00 diario, 11:00, 14:00, 16:00, 18:00 y 21:00 (Nueva York).
+
+**Fechas (regla del dueño):** la fecha que se ve o se oye en un vídeo es exactamente la del día en que se publica. El diario sale solo en su día; si no llega a tiempo, no se sube otro día. Todo lo demás se hace sin fecha, sin mes y sin año. Los de los signos que dicen 2027 salen solo en enero de 2027.
+
+**Portadas (regla del dueño):** nombre y símbolo del signo sobre el color de ese signo; ni animales ni personas. `python3 publicar/calendario.py portadas <filtro> | node portadas/portada.cjs` las hace; en un diario nuevo, haz también la suya.
+
 1. Organización de Buffer "My organization" (`6b1ee98c77cc36a7485d6f58`). Canales del horóscopo: TikTok `matica_fuego` y Facebook `Solo Oros`, más el YouTube del horóscopo cuando aparezca conectado. El dueño puede cambiar el nombre de usuario. Nunca publiques en canales de sus otros proyectos (Datos X / dato.x18, Street Duni, Street Flavor, moorbians, selah, vaya lio), ni aquí ni en Metricool.
 2. `list_posts` de cada canal (scheduled, sending, sent y error de los últimos 3 días). Buffer es la verdad: lo que ya está a una hora no se repite.
 3. `python3 publicar/calendario.py 2` da lo que toca, con hora, título, texto y enlace. Para cada canal, programa por orden lo que falte. El plan gratis admite 10 en espera por canal: si se llena, lo demás queda para mañana.
-   - Sube cada archivo una sola vez con `upload_asset` (url) y usa su id en todos los canales. El vídeo tiene que estar ya en `main` (`existe: true`).
+   - Antes, `publicar/preparar.sh <archivo> <portada> <salida>` mete la portada en los 3 primeros fotogramas. Sube esa copia con `upload_asset` (file, y luego el PUT) una sola vez y usa su id en todos los canales.
+   - El programa apunta en `publicar/programado.json` lo que reparte: súbelo a `main` al terminar.
    - `create_post`: `schedulingType: automatic`, `mode: customScheduled`, `dueAt` = `hora`.
    - TikTok: `tiktok.isAiGenerated: true`. Facebook: `facebook.type: reel`. YouTube: `type: short`, `title` = titulo, `categoryId: "24"`, `privacy: public`, `madeForKids: false`, `isAiGenerated: true`.
 4. Si una publicación salió con error, mira el motivo y vuelve a programarla una vez en un hueco libre. Si YouTube rechaza los Shorts por la limitación del plan gratis, sigue con las otras redes y díselo al dueño una vez, sin insistir cada día.
 
-## Reserva
-El calendario dice cuántos días de reserva quedan (`dias_de_reserva`). Las parejas y los signos de 2027 se acaban el 21 de enero de 2027. Con menos de 15 días, haz también 4 vídeos nuevos cada día, después de programar:
-- De 25 a 35 segundos, con el formato y el estilo de siempre. Series por turno, los 12 signos cada una: lo que cada signo esconde en el amor; lo que nunca le debes decir a cada signo; el mes de cada signo (con `cielo.py`); quién le conviene a cada signo como amigo.
-- Guion en `guiones/reserva/AAAA-MM-DD-n-tema.txt`; `motor/voz.py videos/reserva <guion>` y `motor/hacer.sh` (`prev`, mirar la hoja, y final). Junto al vídeo, `ficha.json` con `titulo` y `texto` (máximo 5 etiquetas). El calendario los coge solo.
+## Reserva: 6 vídeos nuevos al día
+El dueño quiere 6 al día y que nunca falte qué publicar, aunque un día no haya créditos. Además del diario, haz cada día al menos 5 vídeos nuevos **sin fecha**, uno por signo, siguiendo el orden de los signos.
+- De 25 a 35 segundos, con el formato y el estilo de siempre. Series, de 12 en 12: lo que escondes en el amor; lo que nunca te deben decir; por qué te alejas; lo que te hace fuerte; quién te conviene cerca.
+- Guion en `guiones/reserva/NNN-signo-tema.txt` (NNN correlativo); `motor/voz.py videos/reserva <guion>` y `motor/hacer.sh` (`prev`, mirar la hoja, y final). Junto al vídeo, `ficha.json` con `signo`, `titulo` y `texto` (máximo 5 etiquetas). El calendario y las portadas los cogen solos.
