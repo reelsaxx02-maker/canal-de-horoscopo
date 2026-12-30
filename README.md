@@ -26,6 +26,6 @@ python motor/voz.py videos/<serie> guiones/<serie>/<nombre>.txt   # voz y plan.j
 motor/hacer.sh videos/<serie>/<nombre> prev                        # hoja de revisión
 motor/hacer.sh videos/<serie>/<nombre>                             # vídeo final
 ```
-Entorno: `pip install qwen-tts faster-whisper soundfile ephem numpy`, Node con Playwright y ffmpeg.
+Entorno: `motor/instalar.sh` lo prepara; el diario completo se hace con `motor/diario.sh AAAA-MM-DD`. Hacen falta Node con Playwright y ffmpeg.
 Voz: Qwen3-TTS 1.7B Base (Apache 2.0), narrador propio en `motor/voz/narrador.mp3`; `QWEN_BASE` apunta a una copia local del modelo. Unos 5 minutos de cálculo por minuto de voz.
 Imágenes nuevas: `python motor/imagenes.py <carpeta_modelo> <claves>` con `yangsu0423/flux.2-klein-4b-int4-ov` y `openvino-genai`; pide unos 13 GB de RAM y no puede correr a la vez que la voz.
