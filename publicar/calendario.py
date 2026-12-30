@@ -66,11 +66,13 @@ def calendario(hasta):
     Los de los signos 2027 dicen el año: solo salen en enero de 2027. Parejas y reserva no llevan fecha."""
     Y=fijos();u=set(Y.values());libre=lambda L:[x for x in L if x['archivo'] not in u]
     P=libre(p_pareja(x) for x in parejas());G=libre(p_signo(x) for x in S);V=libre(reserva());o=[];d=INICIO
-    hoy=datetime.now(Z).date()
     def sinfecha():
         if V and (len(o)%2 or not P):return V.pop(0)
         if P:return P.pop(0)
-        return dict(tipo='FALTA',archivo='',titulo='',texto='')
+        uso={}
+        for q,a in sorted(list(Y.items())+[(z['hora'],z['archivo']) for z in o]):
+            if ('/parejas/' in a or '/reserva/' in a) and q<k:uso[a]=q
+        a=min(uso,key=uso.get);return dict(ficha(a),repetido=True)
     while d<=hasta:
         for h in HORAS:
             if d==INICIO and h<14:continue
@@ -78,19 +80,22 @@ def calendario(hasta):
             if k in Y:x=ficha(Y[k])
             elif h==7 or(d==INICIO and h==14):
                 x=p_diario(d)
-                if d<=hoy and not os.path.exists(f"{R}/{x['archivo']}"):x=sinfecha()
+                # si a 10 horas de salir no está hecho, su hueco es para uno sin fecha
+                if datetime.fromisoformat(k)-datetime.now(Z)<timedelta(hours=10) and not os.path.exists(f"{R}/{x['archivo']}"):x=sinfecha()
             elif h==18 and G and d.year==2027 and d.month==1:x=G.pop(0)
             else:x=sinfecha()
             o.append(dict(hora=k,**x))
         d+=timedelta(1)
     return o
+def reparte(n):
+    """Lo que toca desde ahora hasta dentro de n días. Si n<=3 lo deja apuntado en programado.json."""
+    a=datetime.now(Z);r=[x for x in calendario((a+timedelta(n)).date()) if a+timedelta(minutes=10)<datetime.fromisoformat(x['hora'])<=a+timedelta(n)]
+    for x in r:x['url']=URL+x['archivo'];x['portada']=portada(x);x['existe']=os.path.exists(f"{R}/{x['archivo']}")
+    if n<=3:
+        Y=fijos();Y.update({x['hora']:x['archivo'] for x in r if x['existe']});json.dump(dict(sorted(Y.items())),open(REG,'w'),indent=0)
+    return r
 if __name__=='__main__':
     if sys.argv[1:2]==['portadas']:print(json.dumps(datos_portadas(sys.argv[2] if len(sys.argv)>2 else ''),ensure_ascii=False));sys.exit()
-    n=int(sys.argv[1]) if len(sys.argv)>1 else 2;a=datetime.now(Z)
-    r=[x for x in calendario((a+timedelta(n)).date()) if a+timedelta(minutes=5)<datetime.fromisoformat(x['hora'])<=a+timedelta(n)]
-    for x in r:
-        if x['archivo']:x['url']=URL+x['archivo'];x['portada']=portada(x);x['existe']=os.path.exists(f"{R}/{x['archivo']}")
-    if n<=3:
-        Y=fijos();Y.update({x['hora']:x['archivo'] for x in r if x['archivo'] and x['existe']});json.dump(dict(sorted(Y.items())),open(REG,'w'),indent=0)
-    libres=sum(1 for x in calendario(a.date()+timedelta(60)) if x['tipo'] in('pareja','signo','reserva') and datetime.fromisoformat(x['hora'])>a)
+    n=float(sys.argv[1]) if len(sys.argv)>1 else 2;a=datetime.now(Z);r=reparte(n)
+    libres=sum(1 for x in calendario(a.date()+timedelta(60)) if x['tipo']!='diario' and not x.get('repetido') and datetime.fromisoformat(x['hora'])>a)
     print(json.dumps(dict(ahora=a.isoformat(timespec='seconds'),dias_de_reserva=round(libres/5,1),publicaciones=r),ensure_ascii=False,indent=1))

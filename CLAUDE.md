@@ -32,6 +32,9 @@ El dueño pidió que generar, subir y programar se haga solo, sin pedirle permis
    - TikTok: `tiktok.isAiGenerated: true`. Facebook: `facebook.type: reel`. YouTube: `type: short`, `title` = titulo, `categoryId: "24"`, `privacy: public`, `madeForKids: false`, `isAiGenerated: true`.
 4. Si una publicación salió con error, mira el motivo y vuelve a programarla una vez en un hueco libre. Si YouTube rechaza los Shorts por la limitación del plan gratis, sigue con las otras redes y díselo al dueño una vez, sin insistir cada día.
 
+## Publicador sin Claude
+`.github/workflows/publicar.yml` lanza `publicar/robot.py` tres veces al día en GitHub: rellena Buffer hasta 10 en espera por canal con lo que dice el calendario, mete las portadas y deja el resultado en `publicar/ultimo.txt`. Así sigue publicando aunque no haya créditos. Necesita el secreto `BUFFER_API_KEY` en el repositorio. Cuando se acaban los vídeos nuevos, repite el que lleve más tiempo sin salir. Haz `git pull` antes de tocar `programado.json`. Para lanzarlo a mano: cambia `publicar/lanzar.txt` y súbelo.
+
 ## Reserva: 6 vídeos nuevos al día
 El dueño quiere 6 al día y que nunca falte qué publicar, aunque un día no haya créditos. Además del diario, haz cada día al menos 5 vídeos nuevos **sin fecha**, uno por signo, siguiendo el orden de los signos.
 - De 25 a 35 segundos, con el formato y el estilo de siempre. Series, de 12 en 12: lo que escondes en el amor; lo que nunca te deben decir; por qué te alejas; lo que te hace fuerte; quién te conviene cerca.
