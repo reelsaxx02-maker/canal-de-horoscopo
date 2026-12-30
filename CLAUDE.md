@@ -38,4 +38,4 @@ El dueño pidió que generar, subir y programar se haga solo, sin pedirle permis
 ## Reserva: 6 vídeos nuevos al día
 El dueño quiere 6 al día y que nunca falte qué publicar, aunque un día no haya créditos. Además del diario, haz cada día al menos 5 vídeos nuevos **sin fecha**, uno por signo, siguiendo el orden de los signos.
 - De 25 a 35 segundos, con el formato y el estilo de siempre. Series, de 12 en 12: lo que escondes en el amor; lo que nunca te deben decir; por qué te alejas; lo que te hace fuerte; quién te conviene cerca.
-- Guion en `guiones/reserva/NNN-signo-tema.txt` (NNN correlativo); `motor/voz.py videos/reserva <guion>` y `motor/hacer.sh` (`prev`, mirar la hoja, y final). Junto al vídeo, `ficha.json` con `signo`, `titulo` y `texto` (máximo 5 etiquetas). El calendario y las portadas los cogen solos.
+- Guion en `guiones/reserva/NNN-signo-tema.txt` (NNN correlativo); `motor/reserva.sh` hace todos los que falten; mira cada `hoja.png`. En la cabecera del guion pon siempre el pie (5.º campo): si falta, sale "2027". Junto al vídeo, `ficha.json` con `signo`, `titulo` y `texto` (máximo 5 etiquetas). El calendario y las portadas los cogen solos.
