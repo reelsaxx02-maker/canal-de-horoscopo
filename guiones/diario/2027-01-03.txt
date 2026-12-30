@@ -1,0 +1,57 @@
+# HOY|☽||#8a1010|3 DE ENERO
+espejo | Hoy alguien / va a sentir de *más.*
+
+luna latido titulo=3_DE_ENERO | La Luna se une a *Venus.* / Y Júpiter lo agranda todo. / Busca tu *signo.*
+
+sagitario-cara signo=SAGITARIO+♐ | *Sagitario.* La Luna / entra hoy en tu *signo.* / Se te va a notar.
+
+sagitario-ojo signo=SAGITARIO+♐ | Antes de decir que sí, / *duerme* una noche. / Mañana lo verás claro.
+
+capricornio-cara signo=CAPRICORNIO+♑ | *Capricornio.* Un *amigo* te mira / de otra manera. / Obsérvalo sin prisa.
+
+capricornio-ojo signo=CAPRICORNIO+♑ | En el trabajo, / *reparte* la carga. / No todo depende de ti.
+
+acuario-cara signo=ACUARIO+♒ | *Acuario.* Deja de *esconder* / lo que sientes. / Ya se nota.
+
+acuario-firme signo=ACUARIO+♒ | Alguien con *poder* / te está escuchando. / Elige bien tus palabras.
+
+piscis-cara signo=PISCIS+♓ | *Piscis.* Escríbele / a esa persona que está *lejos.* / Todavía te piensa.
+
+piscis-firme signo=PISCIS+♓ | Estudia algo / que te dé *miedo.* / Ahí está tu puerta.
+
+aries-cara signo=ARIES+♈ | *Aries.* Hay una *pregunta* / que llevas días evitando. / Hazla esta noche.
+
+aries-firme signo=ARIES+♈ | Con el dinero *compartido,* / cuentas claras. / Y por escrito.
+
+tauro-perfil signo=TAURO+♉ | *Tauro.* Tu pareja / no necesita *regalos.* / Necesita tu tiempo.
+
+tauro-cara signo=TAURO+♉ | Si firmas algo, / lee la letra *pequeña.* / Dos veces.
+
+bosque trueno | *Silencio.* / Aún falta tu *signo.*
+
+geminis-cara signo=GÉMINIS+♊ | *Géminis.* Deja el teléfono / cuando te hablen de *amor.* / Mira a los ojos.
+
+geminis-firme signo=GÉMINIS+♊ | Ordena tu *mesa.* / Lo que buscas / está ahí debajo.
+
+cancer-cara signo=CÁNCER+♋ | *Cáncer.* Alguien / te hace *reír* sin esfuerzo. / Fíjate en quién.
+
+cancer-firme signo=CÁNCER+♋ | Aquello que creas / con las *manos* / vale más de lo que piensas.
+
+leo-perfil signo=LEO+♌ | *Leo.* En tu casa / hay un *silencio* largo. / Rómpelo tú.
+
+leo-cara signo=LEO+♌ | No gastes / para *impresionar* a nadie. / Hoy menos que nunca.
+
+virgo-cara signo=VIRGO+♍ | *Virgo.* Lo dijiste con *razón.* / Pero lo dijiste duro. / Llama otra vez.
+
+virgo-perfil signo=VIRGO+♍ | Empieza por / lo más *difícil.* / Hoy tienes energía de sobra.
+
+libra-cara signo=LIBRA+♎ | *Libra.* No des amor / para que te *aprueben.* / Dalo porque quieres.
+
+libra-firme signo=LIBRA+♎ | Ponle *precio* / a tu tiempo. / Y no lo rebajes.
+
+escorpio-cara signo=ESCORPIO+♏ | *Escorpio.* Venus y la Luna / se juntan en tu *signo.* / Alguien no deja de mirarte.
+
+escorpio-perfil signo=ESCORPIO+♏ | Lo que quieres, / pídelo *claro.* / Sin pruebas ni trampas.
+
+velas apaga | No todo lo que *brilla* hoy...
+anular corte final | sigue *encendido* mañana.

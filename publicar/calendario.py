@@ -49,7 +49,10 @@ def datos_portadas(filtro=''):
     for x in reserva():
         if x.get('signo'):o.append(dict(tipo='reserva',a=x['signo'],A=S[x['signo']].upper(),gancho=x['titulo'].split(':')[-1].strip(),salida=portada(x)))
     return [x for x in o if filtro in x['salida']]
-HORAS=(7,11,14,16,18,21)
+HORAS=(7,9,11,14,16,18,21)
+def orden(d):
+    """Los 12 signos empezando cada día por uno distinto (en 12 días todos han sido el primero)."""
+    k=list(S);i=d.toordinal()*5%12;return k[i:]+k[:i]
 REG=R+'/publicar/programado.json'
 def fijos():
     """Lo ya repartido: {hora: archivo}. Lo escribe este programa; así un vídeo nuevo no mueve ni repite lo anterior."""
@@ -61,29 +64,33 @@ def ficha(a):
     if '/reserva/' in a:return next(x for x in reserva() if x['archivo']==a)
     return p_signo(n.split('-')[0])
 def calendario(hasta):
-    """REGLA DEL DUEÑO: la fecha que se ve en el vídeo es la del día en que se publica.
-    El diario solo puede salir en su propia fecha; si falta el archivo, su hueco lo ocupa un vídeo sin fecha.
-    Los de los signos 2027 dicen el año: solo salen en enero de 2027. Parejas y reserva no llevan fecha."""
+    """REGLAS DEL DUEÑO: 7 al día, el horóscopo del día (7:00) y 6 vídeos de un solo signo; los 12 signos se completan cada dos días.
+    La fecha que se ve en el vídeo es la del día en que se publica: el diario solo sale en su propia fecha.
+    Los de los signos 2027 dicen el año: solo salen en enero de 2027. Parejas y reserva no llevan fecha.
+    Si a un signo no le queda vídeo nuevo, sale una pareja con ese signo; si no quedan parejas, se repite lo más antiguo."""
     Y=fijos();u=set(Y.values());libre=lambda L:[x for x in L if x['archivo'] not in u]
-    P=libre(p_pareja(x) for x in parejas());G=libre(p_signo(x) for x in S);V=libre(reserva());o=[];d=INICIO
-    def sinfecha():
-        if V and (len(o)%2 or not P):return V.pop(0)
+    P=libre(p_pareja(x) for x in parejas());G={s:libre([p_signo(s)]) for s in S};V={s:libre(x for x in reserva() if x['signo']==s) for s in S};o=[];d=INICIO
+    def toca(s):
+        if G[s] and (d.year,d.month)==(2027,1):return G[s].pop()
+        if V[s]:return V[s].pop(0)
+        for x in P:
+            if s in os.path.basename(x['archivo'])[:-4].split('-'):P.remove(x);return x
         if P:return P.pop(0)
         uso={}
         for q,a in sorted(list(Y.items())+[(z['hora'],z['archivo']) for z in o]):
             if ('/parejas/' in a or '/reserva/' in a) and q<k:uso[a]=q
         a=min(uso,key=uso.get);return dict(ficha(a),repetido=True)
     while d<=hasta:
+        B=list(S)[6*(d.toordinal()%2==date(2027,1,2).toordinal()%2):][:6];T=[s for s in orden(d) if s in B]
         for h in HORAS:
-            if d==INICIO and h<14:continue
             k=datetime(d.year,d.month,d.day,h,tzinfo=Z).isoformat()
             if k in Y:x=ficha(Y[k])
-            elif h==7 or(d==INICIO and h==14):
+            elif d<date(2027,1,1):continue
+            elif h==7:
                 x=p_diario(d)
                 # si a 10 horas de salir no está hecho, su hueco es para uno sin fecha
-                if datetime.fromisoformat(k)-datetime.now(Z)<timedelta(hours=10) and not os.path.exists(f"{R}/{x['archivo']}"):x=sinfecha()
-            elif h==18 and G and d.year==2027 and d.month==1:x=G.pop(0)
-            else:x=sinfecha()
+                if datetime.fromisoformat(k)-datetime.now(Z)<timedelta(hours=10) and not os.path.exists(f"{R}/{x['archivo']}"):x=toca(orden(d)[0])
+            else:x=toca(T[HORAS.index(h)-1])
             o.append(dict(hora=k,**x))
         d+=timedelta(1)
     return o
@@ -96,6 +103,7 @@ def reparte(n):
     return r
 if __name__=='__main__':
     if sys.argv[1:2]==['portadas']:print(json.dumps(datos_portadas(sys.argv[2] if len(sys.argv)>2 else ''),ensure_ascii=False));sys.exit()
+    if sys.argv[1:2]==['orden']:print(*orden(date.fromisoformat(sys.argv[2])));sys.exit()
     n=float(sys.argv[1]) if len(sys.argv)>1 else 2;a=datetime.now(Z);r=reparte(n)
     libres=sum(1 for x in calendario(a.date()+timedelta(60)) if x['tipo']!='diario' and not x.get('repetido') and datetime.fromisoformat(x['hora'])>a)
-    print(json.dumps(dict(ahora=a.isoformat(timespec='seconds'),dias_de_reserva=round(libres/5,1),publicaciones=r),ensure_ascii=False,indent=1))
+    print(json.dumps(dict(ahora=a.isoformat(timespec='seconds'),dias_de_reserva=round(libres/6,1),publicaciones=r),ensure_ascii=False,indent=1))
