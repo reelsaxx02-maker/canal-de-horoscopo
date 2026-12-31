@@ -34,6 +34,14 @@ El dueño pidió que generar, subir y programar se haga solo, sin pedirle permis
    - TikTok: `tiktok.isAiGenerated: true`. Facebook: `facebook.type: reel`. YouTube: `type: short`, `title` = titulo, `categoryId: "24"`, `privacy: public`, `madeForKids: false`, `isAiGenerated: true`.
 4. Si una publicación salió con error, mira el motivo y vuelve a programarla una vez en un hueco libre. Si YouTube rechaza los Shorts por la limitación del plan gratis, sigue con las otras redes y díselo al dueño una vez, sin insistir cada día.
 
+## Mirar qué funciona (regla del dueño)
+Cada vez que se completan los 12 signos, es decir, cada día de parejas (3, 6, 9… de enero de 2027 y así cada tres días), antes de producir:
+1. `list_posts` con `includeMetrics: true` y `status: sent` en los canales del horóscopo. Compara solo vídeos con 16 horas o más publicados, y cada red por separado: vistas, me gusta, compartidos, comentarios y **qué parte del vídeo se ve de media** (segundos vistos / duración).
+2. Compara por tipo (signo, pareja, diario), serie, signo, duración, hora y gancho. Usa la mediana, no un solo vídeo que salió muy bien.
+3. Apunta la tabla, lo aprendido y la decisión en `publicar/resultados.md`, arriba del todo, y súbelo.
+4. Haz más de lo que gana y menos de lo que pierde: temas y ganchos de los próximos 8 vídeos, duración, horas (`HORAS`) o cuántas parejas salen. Un cambio por vuelta, para saber qué lo causó. Con diferencias pequeñas, no cambies nada. Se mantienen siempre el horóscopo diario, los 12 signos completos, las 7 al día y las reglas de fechas y portadas.
+5. Cuéntaselo al dueño en 2 o 3 líneas: qué funcionó mejor y qué cambia.
+
 ## Publicador sin Claude
 `.github/workflows/publicar.yml` lanza `publicar/robot.py` tres veces al día en GitHub: rellena Buffer hasta 10 en espera por canal con lo que dice el calendario, mete las portadas y deja el resultado en `publicar/ultimo.txt`. Así sigue publicando aunque no haya créditos. Necesita el secreto `BUFFER_API_KEY` en el repositorio. Cuando se acaban los vídeos nuevos, repite el que lleve más tiempo sin salir. Haz `git pull` antes de tocar `programado.json`. Para lanzarlo a mano: cambia `publicar/lanzar.txt` y súbelo.
 
