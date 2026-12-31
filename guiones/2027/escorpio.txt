@@ -1,5 +1,5 @@
 # ESCORPIO|♏|8 OCHO|#8a1024
-cara | *Escorpio.* / Lo que *ocultas* / ya no cabe.
+persona | *Escorpio.* / Lo que *ocultas* / ya no cabe.
 
 lejos | *Plutón,* tu regente, / tensa tu signo / durante todo {2027|dos mil veintisiete}.
 ojo latido | Remueve lo *enterrado.* / Lo que nadie *sabe.*
@@ -9,7 +9,7 @@ llave titulo=FORTUNA | Tu *fortuna.* / Alguien te propondrá / algo a *medias.*
 monton | Pregunta quién *gana.* / Y mira sus *ojos.*
 reloj | Tu instinto... / ya lo *sabe.*
 
-amor titulo=AMOR | El *amor.* / Pones a prueba / a quien ya se *quedó.*
+persona2 titulo=AMOR | El *amor.* / Pones a prueba / a quien ya se *quedó.*
 rosa silencio | Baja la *guardia.* / Una vez.
 
 puerta titulo=CAMINO | Tu *camino.* / Tendrás ocasión / de *vengarte.*

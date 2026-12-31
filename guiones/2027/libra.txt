@@ -9,7 +9,7 @@ llave titulo=FORTUNA | Tu *fortuna.* / Un acuerdo te parecerá / *justo.*
 monton | Léelo otra vez. / Busca lo que no *dice.*
 reloj | Y no regales / tu *tiempo.*
 
-espejo titulo=AMOR | El *amor.* / Dices que todo está *bien* / para no discutir.
+persona2 titulo=AMOR | El *amor.* / Dices que todo está *bien* / para no discutir.
 rosa silencio | Esa paz / tiene un *precio.*
 
 puerta titulo=CAMINO | Tu *camino.* / No podrás gustarle / a *todos.*
@@ -20,7 +20,7 @@ luna golpe | La luna *llena* / cae sobre tu balanza. / Ese día, *decide.*
 
 velas numero | Tu *número,* / el *seis.*
 perfil color | Tu *color,* / el *azul.*
-ojo latido | Tu *advertencia:* / no confundas *paz*...
+persona latido | Tu *advertencia:* / no confundas *paz*...
 lejos | con *silencio.*
 
 firme trueno latido | Porque la *balanza* / no duda por miedo.

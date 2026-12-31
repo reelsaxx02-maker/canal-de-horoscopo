@@ -43,7 +43,7 @@ geminis-perfil signo=GÉMINIS+♊ | Lee otra vez / ese *acuerdo.* / Falta una pr
 
 cancer-perfil signo=CÁNCER+♋ | *Cáncer.* Alguien de tu *trabajo* / notó tu silencio. / Cuéntale un poco.
 
-cancer-persona2 signo=CÁNCER+♋ | Acuéstate media hora / *antes.* / Mañana lo agradeces.
+cancer-persona signo=CÁNCER+♋ | Acuéstate media hora / *antes.* / Mañana lo agradeces.
 
 leo-persona signo=LEO+♌ | *Leo.* Te arreglaste / y nadie dijo *nada.* / Dítelo tú primero.
 

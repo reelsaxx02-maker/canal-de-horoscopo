@@ -1,5 +1,5 @@
 # LEO|♌|1 UNO|#d9a648
-cara | *Leo.* / Este año / el *Sol* se apaga / en tu signo.
+persona | *Leo.* / Este año / el *Sol* se apaga / en tu signo.
 
 lejos | Tu astro. Tu *fuerza.* / A plena luz del *día.*
 ojo latido | Pero antes, *Júpiter* / camina contigo / hasta finales de *julio.*
@@ -9,7 +9,7 @@ monton titulo=FORTUNA | Tu *fortuna.* / Se abrirá una *ocasión.*
 llave | Pídela tú. / Nadie vendrá a *ofrecértela.*
 reloj | Y lee *dos veces* / antes de firmar.
 
-amor titulo=AMOR | El *amor.* / Quieres que te *admiren.*
+persona2 titulo=AMOR | El *amor.* / Quieres que te *admiren.*
 rosa silencio | Pero alguien solo quiere / *conocerte.*
 
 puerta titulo=CAMINO | Tu *camino.* / Te tocará *perder* / una discusión.

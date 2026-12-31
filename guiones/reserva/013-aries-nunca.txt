@@ -3,11 +3,11 @@ aries-cara signo=ARIES+♈ | *Aries.* / Hay una *frase* / que te apaga el fuego.
 
 espejo titulo=LA_FRASE latido | *Tranquilízate.* / Una palabra. / Y ya ardió todo.
 
-fuego titulo=LO_QUE_PASA | No escuchas nada más. / Hablas *fuerte.* / Y después te arrepientes.
+aries-persona2 titulo=LO_QUE_PASA | No escuchas nada más. / Hablas *fuerte.* / Y después te arrepientes.
 
 manos titulo=CÓMO_SE_ARREGLA silencio | Que te digan: / te *entiendo.* / Y se queden callados.
 
-reloj titulo=TU_CONSEJO | Antes de contestar, / cuenta hasta *diez.* / De verdad.
+aries-persona titulo=TU_CONSEJO | Antes de contestar, / cuenta hasta *diez.* / De verdad.
 
 aries-ojo apaga | Al fuego no se le *grita...*
 aries-accion corte final | se le hace / *compañía.*

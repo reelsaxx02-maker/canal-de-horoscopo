@@ -1,5 +1,5 @@
 # PISCIS|♓|7 SIETE|#1fa39a
-cara | *Piscis.* / Lo más *pesado* / ya pasó.
+persona | *Piscis.* / Lo más *pesado* / ya pasó.
 
 lejos | *Saturno* salió de tu signo. / Fueron tres años / de *peso.*
 ojo latido | Nadie supo / cuánto te *costó.*
@@ -9,7 +9,7 @@ llave titulo=FORTUNA | Tu *fortuna.* / Pon tu talento / por *escrito.*
 monton | Con *fecha.* / Con *precio.*
 reloj | Un sueño sin fecha... / se *hunde.*
 
-amor titulo=AMOR | El *amor.* / Quieres *salvar* / a quien no pidió ayuda.
+persona2 titulo=AMOR | El *amor.* / Quieres *salvar* / a quien no pidió ayuda.
 rosa silencio | Pregunta primero. / Y *créele.*
 
 puerta titulo=CAMINO | Tu *camino.* / Tendrás un *presentimiento.*

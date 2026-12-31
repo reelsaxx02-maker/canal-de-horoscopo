@@ -5,7 +5,7 @@ velas latido titulo=6_DE_ENERO | Casi no hay *Luna.* / Todo empieza a oscuras. /
 
 piscis-perfil signo=PISCIS+♓ | *Piscis.* Un amigo te contó algo / a *medias.* / Pregunta por la otra mitad.
 
-piscis-persona2 signo=PISCIS+♓ | No cargues hoy / con el *problema* de otro. / Escucha y suelta.
+piscis-persona signo=PISCIS+♓ | No cargues hoy / con el *problema* de otro. / Escucha y suelta.
 
 aries-persona signo=ARIES+♈ | *Aries.* Llegas a casa / con el *trabajo* encima. / Déjalo en la puerta.
 

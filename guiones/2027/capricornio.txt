@@ -9,7 +9,7 @@ llave titulo=FORTUNA | Tu *fortuna.* / Este año no pide / correr *más.*
 monton | Pide *reparar* / lo que cruje.
 reloj | Lo que arregles ahora... / te *sostendrá* después.
 
-amor titulo=AMOR | El *amor.* / Demuestras con *hechos.*
+persona2 titulo=AMOR | El *amor.* / Demuestras con *hechos.*
 rosa silencio | Pero alguien necesita / *oírlo.*
 
 puerta titulo=CAMINO | Tu *camino.* / Tu casa reclama / tu *atención.*
@@ -20,7 +20,7 @@ luna golpe | La luna *llena* / sube a tu montaña. / Mira cuánto has *subido.*
 
 velas numero | Tu *número,* / el *diez.*
 perfil color | Tu *color,* / el *gris.*
-ojo latido | Tu *advertencia:* / no confundas *descansar*...
+persona latido | Tu *advertencia:* / no confundas *descansar*...
 lejos | con *rendirte.*
 
 firme trueno latido | Porque la *cabra* / no mira el abismo.

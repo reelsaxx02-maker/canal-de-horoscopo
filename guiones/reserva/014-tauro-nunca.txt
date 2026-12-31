@@ -1,9 +1,9 @@
 # TAURO|♉||#2f8f4e|NUNCA SE LO DIGAS
-tauro-cara signo=TAURO+♉ | *Tauro.* / Lo aguantas *casi* todo. / Menos esto.
+tauro-persona signo=TAURO+♉ | *Tauro.* / Lo aguantas *casi* todo. / Menos esto.
 
 puerta titulo=LA_FRASE latido | *Eres un exagerado.* / Y se cierra / una puerta por dentro.
 
-copas titulo=LO_QUE_PASA | No discutes. / *Recuerdas.* / Y lo recuerdas años.
+tauro-persona2 titulo=LO_QUE_PASA | No discutes. / *Recuerdas.* / Y lo recuerdas años.
 
 rosa titulo=CÓMO_SE_ARREGLA silencio | Con *hechos.* / Una cena, un abrazo, / tiempo.
 
