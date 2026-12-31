@@ -34,6 +34,15 @@ El dueño pidió que generar, subir y programar se haga solo, sin pedirle permis
    - TikTok: `tiktok.isAiGenerated: true`. Facebook: `facebook.type: reel`. YouTube: `type: short`, `title` = titulo, `categoryId: "24"`, `privacy: public`, `madeForKids: false`, `isAiGenerated: true`.
 4. Si una publicación salió con error, mira el motivo y vuelve a programarla una vez en un hueco libre. Si YouTube rechaza los Shorts por la limitación del plan gratis, sigue con las otras redes y díselo al dueño una vez, sin insistir cada día.
 
+## Más llamativos y siempre mejorando (regla del dueño)
+- **Los 2 primeros segundos deciden.** Nombre del signo y, enseguida, una frase que pique: algo que esa persona hace y nunca ha dicho, una contradicción o una pregunta. Nada de presentaciones.
+- **Deja algo abierto** al principio y ciérralo al final («hay una frase que te apaga»; la frase llega después). Que haya que quedarse para saberlo.
+- **Detalles concretos** de la vida real (el mensaje borrado, la silla vacía, la llave en la mano), no ideas generales. Que diga «ese soy yo».
+- Frases de 3 a 7 palabras: la cámara da un golpe con cada una. Mínimo dos frases por plano y un plano nuevo cada 3 o 4 segundos.
+- El último golpe se queda en la cabeza y enlaza con el primero, para que se vuelva a ver.
+- El texto de la publicación termina con una pregunta fácil de contestar.
+- **Una mejora en cada tanda** (guion, imagen, sonido o ritmo): compárala con lo anterior en la hoja de revisión y apúntala en `publicar/resultados.md`. Serio y misterioso siempre: más fuerza no es más ruido, ni sustos, ni promesas.
+
 ## Mirar qué funciona (regla del dueño)
 Cada vez que se completan los 12 signos, es decir, cada día de parejas (3, 6, 9… de enero de 2027 y así cada tres días), antes de producir:
 1. `list_posts` con `includeMetrics: true` y `status: sent` en los canales del horóscopo. Compara solo vídeos con 16 horas o más publicados, y cada red por separado: vistas, me gusta, compartidos, comentarios y **qué parte del vídeo se ve de media** (segundos vistos / duración).

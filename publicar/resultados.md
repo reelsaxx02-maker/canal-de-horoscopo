@@ -1,5 +1,8 @@
 # Qué funciona (se actualiza cada vez que se completan los 12 signos)
 
+## Mejoras hechas
+- 31 de diciembre de 2026: subtítulos más grandes (en dos líneas si la frase es larga), golpe de cámara con cada frase, fotos con más luz. Para comparar: los vídeos publicados hasta el 2 de enero llevan el estilo anterior.
+
 ## 31 de diciembre de 2026: primera mirada (6 vídeos, muestra muy pequeña)
 | Vídeo | Hora | TikTok: vistas | Me gusta | Visto de media | Facebook: impresiones | Reacciones |
 |---|---|---|---|---|---|---|
