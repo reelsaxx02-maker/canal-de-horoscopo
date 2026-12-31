@@ -1,0 +1,58 @@
+# HOY|☽||#8a1010|5 DE ENERO
+velas | Mira arriba. / La Luna casi *no está.*
+
+puerta latido titulo=5_DE_ENERO | Lo que callas hoy / pesa el *doble.* / Busca tu *signo.*
+
+libra-persona2 signo=LIBRA+♎ | *Libra.* Tienes un mensaje / sin *contestar.* / Tú sabes de quién.
+
+libra-perfil signo=LIBRA+♎ | Pregunta el *precio* / antes de decir que sí. / Sin pena.
+
+escorpio-perfil signo=ESCORPIO+♏ | *Escorpio.* Quieres que lo *adivinen.* / Nadie puede. / Dilo tú.
+
+escorpio-persona signo=ESCORPIO+♏ | Eso que ibas a comprar... / déjalo hasta *mañana.* / Mira si aún lo quieres.
+
+sagitario-cara signo=SAGITARIO+♐ | *Sagitario.* La Luna está en tu *signo.* / Hoy entras / y todos voltean.
+
+sagitario-ojo signo=SAGITARIO+♐ | Prometes *rápido.* / Hoy promete una cosa. / Y hazla antes de cenar.
+
+capricornio-persona2 signo=CAPRICORNIO+♑ | *Capricornio.* Extrañas a alguien / y dices que es *cansancio.* / No es cansancio.
+
+capricornio-ojo signo=CAPRICORNIO+♑ | El Sol y Mercurio / hablan en tu *signo.* / Escribe esa idea.
+
+acuario-firme signo=ACUARIO+♒ | *Acuario.* En tu grupo / hay alguien muy *callado.* / Escríbele aparte.
+
+acuario-cara signo=ACUARIO+♒ | No llegas a *todo.* / Quita un plan / de esta semana.
+
+piscis-persona signo=PISCIS+♓ | *Piscis.* Le dices que sí / para que no se *enoje.* / Prueba con un no.
+
+piscis-perfil signo=PISCIS+♓ | Alguien habla *bien* de ti / cuando no estás. / Que se note por qué.
+
+anular trueno | *No te vayas.* / Aún falta tu *signo.*
+
+aries-perfil signo=ARIES+♈ | *Aries.* Pelear es fácil. / Hoy intenta algo *difícil:* / pregunta qué le pasa.
+
+aries-persona2 signo=ARIES+♈ | Ese *viaje* que aplazas / empieza con una fecha. / Ponla.
+
+tauro-persona signo=TAURO+♉ | *Tauro.* Revisas su última *conexión.* / Deja el teléfono. / Pregúntale.
+
+tauro-perfil signo=TAURO+♉ | Lo que prestaste... / pídelo con *calma.* / Pero pídelo.
+
+geminis-cara signo=GÉMINIS+♊ | *Géminis.* Bromeas / cuando algo te *importa.* / Hoy no bromees.
+
+geminis-perfil signo=GÉMINIS+♊ | Lee otra vez / ese *acuerdo.* / Falta una pregunta.
+
+cancer-perfil signo=CÁNCER+♋ | *Cáncer.* Alguien de tu *trabajo* / notó tu silencio. / Cuéntale un poco.
+
+cancer-persona2 signo=CÁNCER+♋ | Acuéstate media hora / *antes.* / Mañana lo agradeces.
+
+leo-persona signo=LEO+♌ | *Leo.* Te arreglaste / y nadie dijo *nada.* / Dítelo tú primero.
+
+leo-firme signo=LEO+♌ | Júpiter en tu signo / te pide *más.* / Tu cartera, no.
+
+virgo-cara signo=VIRGO+♍ | *Virgo.* En tu casa / hay una silla *vacía.* / Llama a quien falta.
+
+virgo-ojo signo=VIRGO+♍ | Marte te da *fuerza.* / Gástala en lo tuyo. / No en corregir a otros.
+
+espejo apaga | La Luna se *esconde...*
+
+velas corte final | y se ve / quién *eres.*

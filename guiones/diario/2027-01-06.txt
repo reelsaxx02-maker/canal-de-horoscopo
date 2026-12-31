@@ -1,0 +1,58 @@
+# HOY|☽||#8a1010|6 DE ENERO
+bosque | Esta noche / el cielo está *vacío.*
+
+velas latido titulo=6_DE_ENERO | Casi no hay *Luna.* / Todo empieza a oscuras. / Busca tu *signo.*
+
+piscis-perfil signo=PISCIS+♓ | *Piscis.* Un amigo te contó algo / a *medias.* / Pregunta por la otra mitad.
+
+piscis-persona2 signo=PISCIS+♓ | No cargues hoy / con el *problema* de otro. / Escucha y suelta.
+
+aries-persona signo=ARIES+♈ | *Aries.* Llegas a casa / con el *trabajo* encima. / Déjalo en la puerta.
+
+aries-firme signo=ARIES+♈ | Alguien *arriba* te mira. / No corras. / Hazlo limpio.
+
+tauro-perfil signo=TAURO+♉ | *Tauro.* Siempre van / a donde *tú* conoces. / Hoy que elija el otro.
+
+tauro-persona2 signo=TAURO+♉ | Lo sabes hacer. / Te falta el *papel.* / Pregunta cómo se saca.
+
+geminis-firme signo=GÉMINIS+♊ | *Géminis.* Hay algo / que *casi* cuentas. / Cuéntalo entero.
+
+geminis-ojo signo=GÉMINIS+♊ | Lo que compartes con otro / anótalo *hoy.* / La memoria engaña.
+
+cancer-persona signo=CÁNCER+♋ | *Cáncer.* Preguntas si está *enojado.* / Tres veces. / Con una basta.
+
+cancer-firme signo=CÁNCER+♋ | Un socio necesita *reglas.* / Tú también. / Díganlas en voz alta.
+
+leo-firme signo=LEO+♌ | *Leo.* Hoy el amor / es un detalle *pequeño.* / Lava su taza.
+
+leo-persona2 signo=LEO+♌ | Empieza por la tarea / que nadie *ve.* / Esa sostiene todo.
+
+reloj trueno | *Quédate.* / Aún falta tu *signo.*
+
+virgo-cara signo=VIRGO+♍ | *Virgo.* Te gusta alguien / y le buscas *defectos.* / Para. Míralo bien.
+
+virgo-perfil signo=VIRGO+♍ | Haz algo *mal* hoy. / Un dibujo, un pan. / Por puro gusto.
+
+libra-perfil signo=LIBRA+♎ | *Libra.* En familia dices: / lo que *quieran.* / Hoy di lo que quieres tú.
+
+libra-persona signo=LIBRA+♎ | Tira tres cosas / de tu *cuarto.* / Vas a dormir distinto.
+
+escorpio-persona2 signo=ESCORPIO+♏ | *Escorpio.* Lees su mensaje / buscando la *trampa.* / Tal vez no la hay.
+
+escorpio-firme signo=ESCORPIO+♏ | Tu palabra hoy *corta.* / Úsala / para abrir, no para herir.
+
+sagitario-perfil signo=SAGITARIO+♐ | *Sagitario.* Invitas a todos. / ¿Y a ti / quién te *invita?*
+
+sagitario-cara signo=SAGITARIO+♐ | La Luna deja tu *signo.* / Cuenta lo que gastaste. / Sin castigarte.
+
+capricornio-perfil signo=CAPRICORNIO+♑ | *Capricornio.* La Luna / llega a tu *signo.* / Deja que te vean cansado.
+
+capricornio-persona signo=CAPRICORNIO+♑ | Pide *menos* perdón. / Y más ayuda. / Empieza hoy.
+
+acuario-cara signo=ACUARIO+♒ | *Acuario.* Dices que estás / mejor *solo.* / Anoche no era verdad.
+
+acuario-ojo signo=ACUARIO+♒ | Apaga la pantalla / *una* hora. / Ahí está tu idea.
+
+mapa apaga | No ves el *camino...*
+
+puerta corte final | porque lo estás / *empezando.*
