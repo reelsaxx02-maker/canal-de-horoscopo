@@ -19,7 +19,7 @@ Lee antes `README.md` (series, estilo, formato de guion). Todo va en español se
 7. Sube a `main` el guion, el vídeo y `plan.json`, y envía el vídeo al dueño.
 
 ## Publicar (Buffer, en automático)
-El dueño pidió que generar, subir y programar se haga solo, sin pedirle permiso. Son 7 al día: 7:00 el horóscopo del día, y 6 vídeos de un solo signo a las 9:00, 11:00, 14:00, 16:00, 18:00 y 21:00 (Nueva York). Los 12 signos se completan cada dos días. Las parejas solo rellenan si falta el vídeo de un signo.
+El dueño pidió que generar, subir y programar se haga solo, sin pedirle permiso. Son 7 al día: 7:00 el horóscopo del día, y otros 6 a las 9:00, 11:00, 14:00, 16:00, 18:00 y 21:00 (Nueva York). **Orden (regla del dueño):** primero los 12 signos, uno por vídeo (dos días); cuando ya han salido los 12, un día de parejas (6 vídeos); y vuelta a empezar. Nunca parejas antes de completar los 12, salvo que a un signo no le quede vídeo nuevo.
 
 **Fechas (regla del dueño):** la fecha que se ve o se oye en un vídeo es exactamente la del día en que se publica. El diario sale solo en su día; si no llega a tiempo, no se sube otro día. Todo lo demás se hace sin fecha, sin mes y sin año. Los de los signos que dicen 2027 salen solo en enero de 2027.
 

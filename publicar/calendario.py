@@ -64,24 +64,32 @@ def ficha(a):
     if '/reserva/' in a:return next(x for x in reserva() if x['archivo']==a)
     return p_signo(n.split('-')[0])
 def calendario(hasta):
-    """REGLAS DEL DUEÑO: 7 al día, el horóscopo del día (7:00) y 6 vídeos de un solo signo; los 12 signos se completan cada dos días.
+    """REGLAS DEL DUEÑO: 7 al día, el horóscopo del día (7:00) y otros 6. Primero los 12 signos, de uno en uno (dos días);
+    cuando están los 12, un día de parejas (6); y se vuelve a empezar.
     La fecha que se ve en el vídeo es la del día en que se publica: el diario solo sale en su propia fecha.
     Los de los signos 2027 dicen el año: solo salen en enero de 2027. Parejas y reserva no llevan fecha.
-    Si a un signo no le queda vídeo nuevo, sale una pareja con ese signo; si no quedan parejas, se repite lo más antiguo."""
+    Si a un signo no le queda vídeo nuevo, sale una pareja con ese signo; si no quedan parejas, se repite uno suyo de hace 5 días o más o lo más antiguo."""
     Y=fijos();u=set(Y.values());libre=lambda L:[x for x in L if x['archivo'] not in u]
     P=libre(p_pareja(x) for x in parejas());G={s:libre([p_signo(s)]) for s in S};V={s:libre(x for x in reserva() if x['signo']==s) for s in S};o=[];d=INICIO
+    def ultimos():
+        """Última vez que sale cada vídeo sin fecha antes de la hora k."""
+        return {a:q for q,a in sorted(list(Y.items())+[(z['hora'],z['archivo']) for z in o]) if ('/parejas/' in a or '/reserva/' in a) and q<k}
     def toca(s):
         if G[s] and (d.year,d.month)==(2027,1):return G[s].pop()
         if V[s]:return V[s].pop(0)
         for x in P:
             if s in os.path.basename(x['archivo'])[:-4].split('-'):P.remove(x);return x
         if P:return P.pop(0)
-        uso={}
-        for q,a in sorted(list(Y.items())+[(z['hora'],z['archivo']) for z in o]):
-            if ('/parejas/' in a or '/reserva/' in a) and q<k:uso[a]=q
-        a=min(uso,key=uso.get);return dict(ficha(a),repetido=True)
+        uso=ultimos()
+        L=[a for a in uso if '/reserva/' in a and ficha(a)['signo']==s and datetime.fromisoformat(k)-datetime.fromisoformat(uso[a])>=timedelta(5)]
+        if L:return dict(ficha(min(L,key=uso.get)),repetido=True)
+        return pareja()
+    def pareja():
+        if P:return P.pop(0)
+        uso=ultimos();return dict(ficha(min(uso,key=uso.get)),repetido=True)
     while d<=hasta:
-        B=list(S)[6*(d.toordinal()%2==date(2027,1,2).toordinal()%2):][:6];T=[s for s in orden(d) if s in B]
+        c=(d-date(2027,1,1)).days%3;B=list(S)[6*(c==1):][:6]  # 0: Aries a Virgo; 1: Libra a Piscis; 2: parejas
+        T=[s for s in orden(d) if s in B]
         for h in HORAS:
             k=datetime(d.year,d.month,d.day,h,tzinfo=Z).isoformat()
             if k in Y:x=ficha(Y[k])
@@ -90,7 +98,7 @@ def calendario(hasta):
                 x=p_diario(d)
                 # si a 10 horas de salir no está hecho, su hueco es para uno sin fecha
                 if datetime.fromisoformat(k)-datetime.now(Z)<timedelta(hours=10) and not os.path.exists(f"{R}/{x['archivo']}"):x=toca(orden(d)[0])
-            else:x=toca(T[HORAS.index(h)-1])
+            else:x=pareja() if c==2 else toca(T[HORAS.index(h)-1])
             o.append(dict(hora=k,**x))
         d+=timedelta(1)
     return o
