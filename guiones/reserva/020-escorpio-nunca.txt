@@ -1,0 +1,13 @@
+# ESCORPIO|♏||#7a1024|NUNCA SE LO DIGAS
+escorpio-cara signo=ESCORPIO+♏ | *Escorpio.* / Ya sabías la verdad / *antes* de preguntar.
+
+escorpio-persona titulo=LA_FRASE latido | *Son ideas tuyas.* / Lo dicen / sin mirarte.
+
+escorpio-persona2 titulo=LO_QUE_PASA | No discutes más. / *Observas.* / Y todo empieza a encajar.
+
+velas titulo=CÓMO_SE_ARREGLA silencio | Con la *verdad.* / Aunque duela. / A la primera.
+
+hilo titulo=TU_CONSEJO | Pregunta una sola *vez.* / Y cree / lo que ves después.
+
+escorpio-ojo apaga | El escorpión no ataca *primero...*
+escorpio-accion corte final | pero nunca olvida / quién lo *pisó.*

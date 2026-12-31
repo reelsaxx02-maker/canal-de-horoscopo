@@ -1,0 +1,13 @@
+# GÉMINIS|♊||#c9a227|NUNCA SE LO DIGAS
+geminis-cara signo=GÉMINIS+♊ | *Géminis.* / Hay tres palabras / que te dejan *mudo.*
+
+espejo titulo=LA_FRASE latido | *Hablas por hablar.* / Te ríes. / Pero la guardas.
+
+geminis-firme titulo=LO_QUE_PASA | Sigues contando cosas. / Las importantes, *no.* / Esas ya no.
+
+manos titulo=CÓMO_SE_ARREGLA silencio | Que te pregunten: / ¿y *después* qué pasó? / Y escuchen.
+
+velas titulo=TU_CONSEJO | Repite lo que te *importa.* / Más despacio. / Mirando a los ojos.
+
+geminis-ojo apaga | Si un Géminis se *calla...*
+geminis-accion corte final | es que ya / se está *yendo.*

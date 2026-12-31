@@ -1,0 +1,13 @@
+# LIBRA|♎||#3f6fb5|NUNCA SE LO DIGAS
+libra-persona signo=LIBRA+♎ | *Libra.* / Dijiste: me da igual. / Era *mentira.*
+
+libra-persona2 titulo=LA_FRASE latido | *Decídete ya.* / Y eliges / lo que quiere el otro.
+
+copas titulo=LO_QUE_PASA | Vas. Sonríes. / Y por dentro / llevas la *cuenta.*
+
+manos titulo=CÓMO_SE_ARREGLA silencio | Que te den *tiempo.* / Y que tu respuesta / les importe.
+
+llave titulo=TU_CONSEJO | Lo primero que pensaste / era lo que *querías.* / Dilo antes de borrarlo.
+
+libra-ojo apaga | La balanza no es *débil...*
+libra-accion corte final | es que carga / con los *dos* lados.

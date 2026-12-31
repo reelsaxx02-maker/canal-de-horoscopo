@@ -1,0 +1,13 @@
+# LEO|♌||#d9a648|NUNCA SE LO DIGAS
+leo-cara signo=LEO+♌ | *Leo.* / Aguantas un insulto. / Pero *esto* no.
+
+leo-persona2 titulo=LA_FRASE latido | *No es para tanto.* / Lo dijeron el día / que estabas orgulloso.
+
+velas titulo=LO_QUE_PASA | Sonríes. / Cambias de *tema.* / Y no lo vuelves a contar.
+
+copas titulo=CÓMO_SE_ARREGLA silencio | Con cuatro palabras. / *Vi lo que hiciste.*
+
+leo-persona titulo=TU_CONSEJO | Celebra lo tuyo. / Aunque nadie *aplauda.* / Hoy mismo.
+
+leo-ojo apaga | El león no pide *aplausos...*
+leo-accion corte final | pide que alguien / se quede a *mirar.*

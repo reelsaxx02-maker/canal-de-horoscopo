@@ -1,0 +1,13 @@
+# VIRGO|♍||#b9b09a|NUNCA SE LO DIGAS
+virgo-cara signo=VIRGO+♍ | *Virgo.* / Lo hiciste todo *bien.* / Y te dijeron esto.
+
+espejo titulo=LA_FRASE latido | *Eres insoportable.* / Tú solo querías / que saliera bien.
+
+reloj titulo=LO_QUE_PASA | Lo repasas de *noche.* / Palabra por palabra. / Buscando tu error.
+
+manos titulo=CÓMO_SE_ARREGLA silencio | Que alguien diga *gracias.* / Y la próxima vez / lo haga contigo.
+
+rosa titulo=TU_CONSEJO | Deja un plato *sucio.* / Siéntate. / El mundo sigue ahí.
+
+virgo-ojo apaga | Virgo no *critica...*
+virgo-cara corte final | cuida / de la única forma / que le *enseñaron.*

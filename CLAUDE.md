@@ -41,6 +41,7 @@ El dueño pidió que generar, subir y programar se haga solo, sin pedirle permis
 - Frases de 3 a 7 palabras: la cámara da un golpe con cada una. Mínimo dos frases por plano y un plano nuevo cada 3 o 4 segundos.
 - El último golpe se queda en la cabeza y enlaza con el primero, para que se vuelva a ver.
 - El texto de la publicación termina con una pregunta fácil de contestar.
+- **No siempre el animal (regla del dueño):** en los signos de animal, y en Libra, saca también personas. Hay `-persona` (retrato) y `-persona2` (escena) de Aries, Tauro, Cáncer, Leo, Libra, Escorpio, Capricornio y Piscis; Géminis, Virgo, Sagitario y Acuario ya son personas. La mitad de los vídeos abre con la persona y la otra mitad con el animal; en el diario, cada signo lleva un plano de cada uno, alternando cuál va primero. La persona va con frases de su vida («te quedas quieto»); el animal, con las que hablan de él («el toro espera»). Varía hombre y mujer. Para no gastar siempre las mismas caras, añade de vez en cuando imágenes nuevas (`motor/imagenes.py`): siempre adultos, inventados y con ropa. Las portadas siguen sin personas ni animales.
 - **Una mejora en cada tanda** (guion, imagen, sonido o ritmo): compárala con lo anterior en la hoja de revisión y apúntala en `publicar/resultados.md`. Serio y misterioso siempre: más fuerza no es más ruido, ni sustos, ni promesas.
 
 ## Mirar qué funciona (regla del dueño)

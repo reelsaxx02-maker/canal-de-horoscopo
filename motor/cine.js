@@ -40,7 +40,7 @@ function build(){const P=PLAN.planos,G=[...PLAN.glifo],R=s=>rnd(s.length*13+P.le
  const NUM=PLAN.num.split(' ');let lum0=(l)=>.94+.06*S(l*11)*S(l*7.3);
  P.forEach((p,i)=>{const pre=p.corte?.08:p.titulo?.3:.2,t0=i?Math.max(p.t0-pre,P[i-1].t0+.5):0,o={t0,im:p.im,cam:CAM[(i+Math.floor(R('a')*5))%5],fog:.3,ash:30},dur=(P[i+1]?.t0??FIN)-p.t0,tops=[],fs=[];
   const base=p.im.split('-').pop();
-  if(base=='cara')o.cam=[[.5,.46,1.28],[.5,.44,1.08]];if(base=='lejos')o.cam=[[.5,.5,1],[.5,.5,1.13]];if(/^(luna|eclipse2|anular)$/.test(base)){o.cam=[[.5,.5,1],[.5,.42,1.24]];o.fog=.18}
+  if(base=='cara'||base=='persona')o.cam=[[.5,.46,1.28],[.5,.44,1.08]];if(base=='lejos')o.cam=[[.5,.5,1],[.5,.5,1.13]];if(/^(luna|eclipse2|anular)$/.test(base)){o.cam=[[.5,.5,1],[.5,.42,1.24]];o.fog=.18}
   if(/velas|reloj|llave|monton|mapa|rosa|copas/.test(base))o.lum=lum0;
   if(i==0){o.lum=l=>.12+.88*ez((l-.15)/1.2);if(!p.signo&&!G.includes('☽'))tops.push(l=>{const a=ez((l-.5)*1.6)*(1-ez((l-3.1)*1.6));G.forEach((g,k)=>glyph(g,540+(k-(G.length-1)/2)*300,255,170,a))})}
   if(i==0&&p.signo){o.lum=l=>.6+.4*ez(l/.22);o.cam=[[.5,.46,1.14],[.5,.45,1.05]]} // toma corta: el animal se ve desde el primer instante

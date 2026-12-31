@@ -1,0 +1,13 @@
+# CAPRICORNIO|♑||#6b6f78|NUNCA SE LO DIGAS
+capricornio-persona signo=CAPRICORNIO+♑ | *Capricornio.* / Todos te llaman *fuerte.* / Nadie pregunta por qué.
+
+reloj titulo=LA_FRASE latido | *Tú puedes con todo.* / Suena bonito. / Pesa como una *piedra.*
+
+capricornio-persona2 titulo=LO_QUE_PASA | Dices que *sí.* / Otra vez. / Y llegas a casa sin voz.
+
+manos titulo=CÓMO_SE_ARREGLA silencio | Que alguien diga: / dame, esto lo llevo *yo.*
+
+llave titulo=TU_CONSEJO | Suelta *una* cosa hoy. / La que no era tuya. / Tú sabes cuál.
+
+capricornio-ojo apaga | La cabra llega a la *cima...*
+capricornio-accion corte final | y arriba / busca a quien *contárselo.*

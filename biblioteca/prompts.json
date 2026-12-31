@@ -270,5 +270,21 @@
 "juntos": {
 "p": "A couple holding hands while walking away, close-up of their joined hands seen from behind, dark coats, night mist, golden rim light",
 "s": 3
-}
+},
+"aries-persona": {"p": "Close front portrait of a fierce adult woman in her thirties, dark hair tied back, small ram horn pendant on her neck, jaw tense, eyes full of fire looking straight at the camera, face half in shadow, warm red and gold rim light, sparks and smoke"},
+"aries-persona2": {"p": "An adult man in his thirties seen in profile from the chest up, dark coat, head lowered, clenching his fist near his chest, fire glowing behind him in the darkness, sparks floating"},
+"tauro-persona": {"p": "Close front portrait of a strong calm adult man in his forties with short beard, dark wool coat, steady patient eyes looking straight at the camera, face half in shadow, warm golden rim light, dust floating"},
+"tauro-persona2": {"p": "An adult woman in her thirties in a dark coat sitting alone at an old wooden table with an untouched cup and one candle, arms crossed, looking to the side, silent, golden light, darkness around"},
+"cancer-persona": {"p": "Close front portrait of a tender melancholic adult woman in her forties, dark shawl over her shoulders, moist eyes looking straight at the camera, face lit by cold silver moonlight on one side and a warm candle on the other, mist"},
+"cancer-persona2": {"p": "An adult man in his thirties seen from the side standing by a rainy window at night, one hand on the glass, dark sweater, moonlight on his face, sea in the darkness outside"},
+"leo-persona": {"p": "Close front portrait of a proud elegant adult woman in her thirties with voluminous curly golden-brown hair like a mane, dark velvet clothes with high collar, intense eyes looking straight at the camera, strong golden rim light on her hair, smoke"},
+"leo-persona2": {"p": "An adult man in his forties in an elegant black suit sitting alone on a dark carved throne-like chair, chin resting on his hand, looking down, tired, golden light from above, empty dark hall"},
+"escorpio-persona": {"p": "Close front portrait of a mysterious adult man in his thirties with dark hair and piercing eyes looking straight at the camera, black high collar, deep red rim light on one side, almost total darkness, smoke"},
+"escorpio-persona2": {"p": "An adult woman in her thirties in a dark hooded coat looking back over her shoulder at the camera, suspicious eyes, deep red light behind her, dark alley, mist"},
+"capricornio-persona": {"p": "Close front portrait of a serious weathered adult woman in her fifties with grey hair pulled back, dark coat, determined eyes looking straight at the camera, face half in shadow, cold blue and golden rim light, light snow falling"},
+"capricornio-persona2": {"p": "An adult man in a long dark coat seen from behind climbing a steep rocky mountain path at night, lonely small figure, golden light at the summit, fog"},
+"piscis-persona": {"p": "Close front portrait of a dreamy adult woman in her thirties with wet dark hair, eyes looking straight at the camera, underwater light ripples on her face, dark deep teal water around, golden rim light"},
+"piscis-persona2": {"p": "An adult man in his thirties in a dark coat standing at the edge of a black still lake at night looking at his own reflection, moonlight, mist over the water"},
+"libra-persona": {"p": "Close front portrait of an elegant adult woman in her thirties, half of her face lit by warm gold light and the other half by cold blue light, perfectly symmetrical, dark dress with high collar, calm doubtful eyes looking straight at the camera, smoke"},
+"libra-persona2": {"p": "An adult man in his thirties in a dark coat seen from behind standing where a dark road splits into two paths, one lit gold and the other lit blue, fog, night"}
 }

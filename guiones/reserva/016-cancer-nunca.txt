@@ -1,0 +1,13 @@
+# CÁNCER|♋||#8fa3b8|NUNCA SE LO DIGAS
+cancer-persona signo=CÁNCER+♋ | *Cáncer.* / Te lo dijeron una vez. / Todavía lo *oyes.*
+
+luna titulo=LA_FRASE latido | *Otra vez llorando.* / Y aprendiste / a llorar en el baño.
+
+cancer-persona2 titulo=LO_QUE_PASA | Contestas: estoy *bien.* / Lavas los platos. / Y nadie pregunta más.
+
+manos titulo=CÓMO_SE_ARREGLA silencio | Que se sienten a tu lado. / Sin arreglar *nada.*
+
+puerta titulo=TU_CONSEJO | Di: hoy *no* estoy bien. / A una sola persona. / Con eso basta.
+
+cancer-ojo apaga | El cangrejo tiene *coraza...*
+cancer-accion corte final | porque por dentro / lo siente *todo.*

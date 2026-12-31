@@ -1,0 +1,13 @@
+# SAGITARIO|♐||#6b3fa0|NUNCA SE LO DIGAS
+sagitario-cara signo=SAGITARIO+♐ | *Sagitario.* / Con esta frase / ya buscas la *puerta.*
+
+puerta titulo=LA_FRASE latido | *¿Dónde estabas?* / No es la pregunta. / Es el *tono.*
+
+bosque titulo=LO_QUE_PASA | Contestas con un *chiste.* / Y esa noche / miras el mapa.
+
+manos titulo=CÓMO_SE_ARREGLA silencio | Que te digan: *ve.* / Y cuéntame / cuando vuelvas.
+
+mapa titulo=TU_CONSEJO | Avisa antes de *irte.* / Un mensaje. / No es una cadena.
+
+sagitario-ojo apaga | La flecha siempre se *va...*
+sagitario-accion corte final | pero vuelve / donde no la *atan.*
