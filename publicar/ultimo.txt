@@ -1,5 +1,5 @@
-2026-12-31 06:45 Nueva York
-tiktok añadidos 0, en espera 10
-facebook añadidos 0, en espera 10
-youtube 2026-12-31T07:00 falló: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+2026-12-31 15:44 Nueva York
+tiktok añadidos 3, en espera 10
+facebook añadidos 3, en espera 10
+youtube 2026-12-31T16:00 falló: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
 youtube añadidos 0, en espera 0
