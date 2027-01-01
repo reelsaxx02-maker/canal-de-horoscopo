@@ -1,0 +1,14 @@
+# GÉMINIS|♊||#c9a227|POR QUÉ TE ALEJAS
+geminis-cara signo=GÉMINIS+♊ | *Géminis.* / Ayer, cien *mensajes.*
+geminis-ojo corte | Hoy, ninguno.
+
+geminis-firme titulo=QUÉ_TE_PASA latido | No es otra persona. / Es que ya *sabías* / lo que iba a decir.
+
+espejo titulo=CÓMO_SE_NOTA | Respondes con un *jaja.* / Miras el teléfono. / Y lo dejas boca abajo.
+
+manos titulo=QUÉ_TE_FRENA silencio | Una pregunta / que *nunca* te hicieron.
+
+rosa titulo=TU_CONSEJO | Di: me estoy *alejando.* / Antes de desaparecer. / Dos segundos.
+
+geminis-perfil apaga | No huyes de la *gente...*
+geminis-accion corte final | huyes / del *silencio.*

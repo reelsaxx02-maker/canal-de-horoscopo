@@ -1,0 +1,14 @@
+# VIRGO|♍||#b9b09a|POR QUÉ TE ALEJAS
+virgo-cara signo=VIRGO+♍ | *Virgo.* / Lo ayudaste en *todo.*
+virgo-ojo corte | Y un día dejaste de contestar.
+
+reloj titulo=QUÉ_TE_PASA latido | Contaste los favores. / No querías contarlos. / Eran *todos* tuyos.
+
+espejo titulo=CÓMO_SE_NOTA | Contestas: *ocupada.* / O ocupado. / Con punto final.
+
+manos titulo=QUÉ_TE_FRENA silencio | Que alguien te pregunte: / ¿y a *ti* quién te ayuda?
+
+rosa titulo=TU_CONSEJO | Pide algo / *antes* de cansarte. / Algo pequeño.
+
+virgo-perfil apaga | Virgo no se *enoja...*
+virgo-cara corte final | se va / en perfecto *orden.*

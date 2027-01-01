@@ -1,0 +1,14 @@
+# TAURO|♉||#2f8f4e|POR QUÉ TE ALEJAS
+tauro-persona signo=TAURO+♉ | *Tauro.* / No te vas de *golpe.*
+tauro-perfil corte | Te vas por dentro.
+
+reloj titulo=QUÉ_TE_PASA latido | Avisaste *una* vez. / Avisaste dos. / A la tercera, ya no avisas.
+
+tauro-persona2 titulo=CÓMO_SE_NOTA | Sigues sentado a la mesa. / Dejas de *contar* cosas. / Dejas de preguntar.
+
+manos titulo=QUÉ_TE_FRENA silencio | Un *cambio* pequeño. / Pero que dure.
+
+llave titulo=TU_CONSEJO | Dilo la *primera* vez / como si fuera la última. / Te van a oír.
+
+tauro-ojo apaga | El toro tarda en *irse...*
+tauro-accion corte final | pero no / mira *atrás.*

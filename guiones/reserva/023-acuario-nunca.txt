@@ -1,0 +1,14 @@
+# ACUARIO|♒||#1f7fd6|NUNCA SE LO DIGAS
+acuario-cara signo=ACUARIO+♒ | *Acuario.* / Te lo dicen *riendo.*
+acuario-ojo corte | Y tú dejas de reír.
+
+espejo titulo=LA_FRASE latido | *Qué raro eres.* / Lo oíste en la escuela. / Lo oyes todavía.
+
+acuario-firme titulo=LO_QUE_PASA | Sigues ahí sentado. / Pero ya te *fuiste.* / Nadie lo nota.
+
+manos titulo=CÓMO_SE_ARREGLA silencio | Que alguien diga: / explícame *más.* / Y de verdad quiera saber.
+
+llave titulo=TU_CONSEJO | No te hagas *pequeño* / para caber. / Busca otra mesa.
+
+acuario-perfil apaga | Acuario no es *frío...*
+acuario-accion corte final | es que se cansó / de *traducirse.*

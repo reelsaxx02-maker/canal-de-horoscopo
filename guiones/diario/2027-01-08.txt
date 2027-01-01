@@ -1,0 +1,58 @@
+# HOY|☽||#8a1010|8 DE ENERO
+espejo | Hoy alguien / va a querer *irse.*
+
+mapa latido titulo=8_DE_ENERO | *Venus* quiere quedarse. / Urano quiere correr. / Busca tu *signo.*
+
+capricornio-persona signo=CAPRICORNIO+♑ | *Capricornio.* Dices: no pasa *nada.* / Y cierras más fuerte / la puerta.
+
+capricornio-firme signo=CAPRICORNIO+♑ | Hoy piensas *claro.* / Decide eso / que llevas un mes dando vueltas.
+
+acuario-accion signo=ACUARIO+♒ | *Acuario.* La Luna / viene hacia tu *signo.* / Alguien vuelve a pensarte.
+
+acuario-cara signo=ACUARIO+♒ | Descansa *antes* / de estar agotado. / No después.
+
+piscis-persona signo=PISCIS+♓ | *Piscis.* Un amigo te *necesita.* / No para consejos. / Para compañía.
+
+piscis-accion signo=PISCIS+♓ | Di en voz alta / lo que *sabes* hacer. / Alguien toma nota.
+
+aries-perfil signo=ARIES+♈ | *Aries.* Te aburres / y crees que ya no *quieres.* / No es lo mismo.
+
+aries-persona signo=ARIES+♈ | Antes de renunciar, / *duerme.* / Mañana lo verás entero.
+
+tauro-persona2 signo=TAURO+♉ | *Tauro.* Algo cambió en él. / O en ella. / Pregunta sin *acusar.*
+
+tauro-cara signo=TAURO+♉ | No firmes con prisa. / El que te *apura* / tiene sus razones.
+
+geminis-perfil signo=GÉMINIS+♊ | *Géminis.* Quieres estar / y quieres *salir* corriendo. / Dilo así, tal cual.
+
+geminis-firme signo=GÉMINIS+♊ | Una idea tuya / está en boca de *otro.* / Ponle tu nombre.
+
+velas trueno | *Un momento.* / Aún falta tu *signo.*
+
+cancer-accion signo=CÁNCER+♋ | *Cáncer.* No leas su *silencio.* / Léele los ojos.
+
+cancer-persona signo=CÁNCER+♋ | Di que no / a una tarea *ajena.* / El mundo no se cae.
+
+leo-persona2 signo=LEO+♌ | *Leo.* Te gusta. / Y te da *miedo* que se note. / Ya se nota.
+
+leo-cara signo=LEO+♌ | Cambia el orden / de tu *mañana.* / Lo importante, primero.
+
+virgo-perfil signo=VIRGO+♍ | *Virgo.* En tu casa / alguien quiere *aire.* / Dáselo sin preguntar.
+
+virgo-ojo signo=VIRGO+♍ | Entrégalo / al *noventa* por ciento. / Nadie verá lo que falta.
+
+libra-firme signo=LIBRA+♎ | *Libra.* Te llega un mensaje *raro.* / No contestes / con la primera frase.
+
+libra-persona2 signo=LIBRA+♎ | Camina veinte minutos / *sin* música. / Ahí aparece la respuesta.
+
+escorpio-cara signo=ESCORPIO+♏ | *Escorpio.* Quieres revisar / su *teléfono.* / Pregunta mejor.
+
+escorpio-persona2 signo=ESCORPIO+♏ | Un gasto de *enojo* / se paga dos veces. / Espera.
+
+sagitario-perfil signo=SAGITARIO+♐ | *Sagitario.* Prometiste *volver.* / Hoy es buen día / para cumplirlo.
+
+sagitario-ojo signo=SAGITARIO+♐ | Venus está en tu *signo.* / Pide lo que vales. / Sin reírte al decirlo.
+
+puerta apaga | El que te *quiere...*
+
+llave corte final | deja la puerta *abierta.*

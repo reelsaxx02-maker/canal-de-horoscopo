@@ -1,0 +1,14 @@
+# LEO|♌||#d9a648|POR QUÉ TE ALEJAS
+leo-persona signo=LEO+♌ | *Leo.* / Nadie te *echó.*
+leo-ojo corte | Te fuiste tú, con la cabeza alta.
+
+velas titulo=QUÉ_TE_PASA latido | Un día / no te guardaron *sitio.* / Dijiste que daba igual.
+
+leo-persona2 titulo=CÓMO_SE_NOTA | Publicas que estás *feliz.* / Y miras / quién lo vio.
+
+copas titulo=QUÉ_TE_FRENA silencio | Que digan: / sin ti *no* es lo mismo.
+
+espejo titulo=TU_CONSEJO | Di que te *dolió.* / El orgullo no abraza. / Nunca lo hizo.
+
+leo-perfil apaga | El león se va / sin hacer *ruido...*
+leo-accion corte final | esperando / que alguien lo *llame.*

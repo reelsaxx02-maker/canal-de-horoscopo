@@ -1,0 +1,14 @@
+# CÁNCER|♋||#8fa3b8|POR QUÉ TE ALEJAS
+cancer-persona signo=CÁNCER+♋ | *Cáncer.* / Dijiste que *estabas* bien.
+cancer-ojo corte | Ese día empezaste a irte.
+
+puerta titulo=QUÉ_TE_PASA latido | Esperabas que *insistiera.* / Que preguntara otra vez. / No preguntó.
+
+cancer-persona2 titulo=CÓMO_SE_NOTA | Cocinas para uno. / Guardas sus cosas / en una *caja.*
+
+manos titulo=QUÉ_TE_FRENA silencio | Que vuelva a *tocar* la puerta. / Una vez más.
+
+velas titulo=TU_CONSEJO | No hagas *pruebas* / que nadie sabe que existen. / Pídelo.
+
+cancer-firme apaga | El cangrejo camina / hacia *atrás...*
+cancer-accion corte final | sin dejar de *mirarte.*

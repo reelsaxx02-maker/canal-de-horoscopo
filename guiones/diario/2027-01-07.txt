@@ -1,0 +1,58 @@
+# HOY|☽||#8a1010|7 DE ENERO
+eclipse2 | Hoy nace / una Luna *nueva.*
+
+reloj latido titulo=7_DE_ENERO | Lo que empieces hoy / va a *crecer.* / Busca tu *signo.*
+
+leo-perfil signo=LEO+♌ | *Leo.* Esperas que te *escriban.* / Escribe tú. / Una línea.
+
+leo-persona signo=LEO+♌ | Hoy empieza un hábito / de *cinco* minutos. / Cinco. No más.
+
+virgo-ojo signo=VIRGO+♍ | *Virgo.* Alguien te miró / y tú bajaste la *vista.* / La próxima, no.
+
+virgo-cara signo=VIRGO+♍ | Ese proyecto guardado... / sácalo del *cajón.* / Ya está listo.
+
+libra-persona signo=LIBRA+♎ | *Libra.* Dices que en casa / todo está *bien.* / Pregunta otra vez.
+
+libra-accion signo=LIBRA+♎ | Cambia un mueble / de *sitio.* / Algo se va a mover contigo.
+
+escorpio-firme signo=ESCORPIO+♏ | *Escorpio.* Tu *hermano,* o casi hermano, / espera tu llamada. / No te lo va a decir.
+
+escorpio-persona signo=ESCORPIO+♏ | Escribe lo que quieres / en *una* línea. / Si no cabe, aún no lo sabes.
+
+sagitario-accion signo=SAGITARIO+♐ | *Sagitario.* Venus / entra hoy en tu *signo.* / Arréglate. Por ti.
+
+sagitario-cara signo=SAGITARIO+♐ | Abre una cuenta aparte. / Pon ahí *poco.* / Pero ponlo hoy.
+
+capricornio-cara signo=CAPRICORNIO+♑ | *Capricornio.* La Luna nueva / nace en tu *signo.* / Pide algo para ti.
+
+capricornio-persona2 signo=CAPRICORNIO+♑ | Llevas años cumpliendo *metas.* / ¿Cuál era tuya?
+
+bosque trueno | *Quieto ahí.* / Aún falta tu *signo.*
+
+acuario-perfil signo=ACUARIO+♒ | *Acuario.* Piensas en *alguien* / antes de dormir. / Hoy no lo niegues.
+
+acuario-firme signo=ACUARIO+♒ | Cierra una puerta / que dejaste *a medias.* / Sin ruido.
+
+piscis-cara signo=PISCIS+♓ | *Piscis.* Hay un grupo / donde siempre te *callas.* / Habla primero.
+
+piscis-persona signo=PISCIS+♓ | Anota / lo que *soñaste.* / Antes de tocar el teléfono.
+
+aries-persona2 signo=ARIES+♈ | *Aries.* Quieres *ganar* la discusión. / ¿O quieres / que se quede?
+
+aries-cara signo=ARIES+♈ | Da el primer paso / en tu *trabajo.* / El segundo se aclara solo.
+
+tauro-accion signo=TAURO+♉ | *Tauro.* Invítalo a un sitio / donde *nunca* han ido. / Aunque te dé pereza.
+
+tauro-persona signo=TAURO+♉ | Inscríbete. / En ese *curso,* en esa clase. / Hoy, no el lunes.
+
+geminis-accion signo=GÉMINIS+♊ | *Géminis.* Le contaste la *mitad.* / Ya lo sospecha. / Dile el resto.
+
+geminis-cara signo=GÉMINIS+♊ | Revisa qué pagas / cada mes / y ya no *usas.*
+
+cancer-persona signo=CÁNCER+♋ | *Cáncer.* Siempre preguntas / cómo está el *otro.* / Hoy di cómo estás tú.
+
+cancer-cara signo=CÁNCER+♋ | Un trato nuevo / empieza con un *no* claro. / Dilo con cariño.
+
+puerta apaga | Toda semilla / empieza a *oscuras...*
+
+velas corte final | la tuya / ya está *dentro.*

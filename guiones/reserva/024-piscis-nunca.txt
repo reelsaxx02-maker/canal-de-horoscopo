@@ -1,0 +1,14 @@
+# PISCIS|♓||#2aa7a0|NUNCA SE LO DIGAS
+piscis-persona signo=PISCIS+♓ | *Piscis.* / Cuatro palabras.
+piscis-ojo corte | Y te tragas el *llanto.*
+
+espejo titulo=LA_FRASE latido | *Todo te lo tomas* / personal. / Y pides perdón tú.
+
+piscis-persona2 titulo=LO_QUE_PASA | Dices que tienes sueño. / Te acuestas *temprano.* / Y no duermes.
+
+manos titulo=CÓMO_SE_ARREGLA silencio | Un abrazo *largo.* / Sin explicar nada.
+
+copas titulo=TU_CONSEJO | No pidas perdón / por *sentir.* / Hoy, ni una vez.
+
+piscis-cara apaga | El pez no hace *ruido...*
+piscis-accion corte final | pero siente / todo lo que se *mueve.*

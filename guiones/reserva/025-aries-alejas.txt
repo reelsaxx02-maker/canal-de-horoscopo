@@ -1,0 +1,14 @@
+# ARIES|♈||#b5171a|POR QUÉ TE ALEJAS
+aries-cara signo=ARIES+♈ | *Aries.* / Un día estás *loco* por alguien.
+aries-persona corte | Al otro, no contestas.
+
+fuego titulo=QUÉ_TE_PASA latido | No dejaste de querer. / Dejó de haber *pelea.* / Y eso te asusta.
+
+aries-persona2 titulo=CÓMO_SE_NOTA | Contestas corto. / Buscas un *defecto.* / Inventas una prisa.
+
+manos titulo=QUÉ_TE_FRENA silencio | Que no te *persigan.* / Que te reten a quedarte.
+
+reloj titulo=TU_CONSEJO | Quédate un día *más* / cuando quieras irte. / Uno solo.
+
+aries-ojo apaga | El carnero corre *rápido...*
+aries-accion corte final | pero a veces corre / de lo que más *quiere.*
