@@ -19,7 +19,7 @@ escorpio-firme signo=ESCORPIO+♏ | *Escorpio.* Tu *hermano,* o casi hermano, / 
 
 escorpio-persona signo=ESCORPIO+♏ | Escribe lo que quieres / en *una* línea. / Si no cabe, aún no lo sabes.
 
-sagitario-accion signo=SAGITARIO+♐ | *Sagitario.* Venus / entra hoy en tu *signo.* / Arréglate. Por ti.
+sagitario-perfil signo=SAGITARIO+♐ | *Sagitario.* Venus / entra hoy en tu *signo.* / Arréglate. Por ti.
 
 sagitario-cara signo=SAGITARIO+♐ | Abre una cuenta aparte. / Pon ahí *poco.* / Pero ponlo hoy.
 
@@ -45,7 +45,7 @@ tauro-accion signo=TAURO+♉ | *Tauro.* Invítalo a un sitio / donde *nunca* han
 
 tauro-persona signo=TAURO+♉ | Inscríbete. / En ese *curso,* en esa clase. / Hoy, no el lunes.
 
-geminis-accion signo=GÉMINIS+♊ | *Géminis.* Le contaste la *mitad.* / Ya lo sospecha. / Dile el resto.
+geminis-perfil signo=GÉMINIS+♊ | *Géminis.* Le contaste la *mitad.* / Ya lo sospecha. / Dile el resto.
 
 geminis-cara signo=GÉMINIS+♊ | Revisa qué pagas / cada mes / y ya no *usas.*
 

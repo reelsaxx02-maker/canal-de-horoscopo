@@ -5,7 +5,7 @@ mapa latido titulo=8_DE_ENERO | *Venus* quiere quedarse. / Urano quiere correr. 
 
 capricornio-persona signo=CAPRICORNIO+♑ | *Capricornio.* Dices: no pasa *nada.* / Y cierras más fuerte / la puerta.
 
-capricornio-firme signo=CAPRICORNIO+♑ | Hoy piensas *claro.* / Decide eso / que llevas un mes dando vueltas.
+capricornio-cara signo=CAPRICORNIO+♑ | Hoy piensas *claro.* / Decide eso / que llevas un mes dando vueltas.
 
 acuario-accion signo=ACUARIO+♒ | *Acuario.* La Luna / viene hacia tu *signo.* / Alguien vuelve a pensarte.
 
