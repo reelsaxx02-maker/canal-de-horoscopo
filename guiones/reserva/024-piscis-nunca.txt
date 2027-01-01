@@ -1,5 +1,5 @@
 # PISCIS|♓||#2aa7a0|NUNCA SE LO DIGAS
-piscis-persona signo=PISCIS+♓ | *Piscis.* / Cuatro palabras.
+piscis-persona signo=PISCIS+♓ | *Piscis.* / Cinco palabras.
 piscis-ojo corte | Y te tragas el *llanto.*
 
 espejo titulo=LA_FRASE latido | *Todo te lo tomas* / personal. / Y pides perdón tú.

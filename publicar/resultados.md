@@ -4,6 +4,8 @@
 - 31 de diciembre de 2026: subtítulos más grandes (en dos líneas si la frase es larga), golpe de cámara con cada frase, fotos con más luz. Para comparar: los vídeos publicados hasta el 2 de enero llevan el estilo anterior.
 - 31 de diciembre de 2026: personas además de animales, desde Cáncer 2027 (1 de enero, 16:00). Comparar vídeos que abren con persona y con animal.
 
+- 1 de enero de 2027: serie nueva «por qué te alejas» (desde 025): gancho en dos golpes que se contradicen («Ayer, cien mensajes. Hoy, ninguno.»). Comparar con «nunca se lo digas».
+
 ## 31 de diciembre de 2026: primera mirada (6 vídeos, muestra muy pequeña)
 | Vídeo | Hora | TikTok: vistas | Me gusta | Visto de media | Facebook: impresiones | Reacciones |
 |---|---|---|---|---|---|---|
