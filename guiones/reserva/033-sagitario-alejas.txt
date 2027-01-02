@@ -1,0 +1,14 @@
+# SAGITARIO|♐||#6b3fa0|POR QUÉ TE ALEJAS
+sagitario-cara signo=SAGITARIO+♐ | *Sagitario.* / Dijiste: *vuelvo* pronto.
+sagitario-ojo corte | Y ya sabías que no.
+
+mapa titulo=QUÉ_TE_PASA latido | Te preguntaron dónde *estabas.* / Dos veces el mismo día. / Te faltó el aire.
+
+sagitario-firme titulo=CÓMO_SE_NOTA | Haces planes. / Muchos planes. / En *ninguno* dices nosotros.
+
+bosque titulo=QUÉ_TE_FRENA silencio | Una puerta *abierta.* / Y alguien que no la vigila.
+
+llave titulo=TU_CONSEJO | Di cuándo *vuelves.* / Y vuelve ese día. / Eso también es libertad.
+
+sagitario-perfil apaga | La flecha no mira *atrás...*
+sagitario-accion corte final | pero sabe / de qué mano *salió.*

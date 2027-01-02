@@ -1,0 +1,14 @@
+# CAPRICORNIO|♑||#6b6f78|POR QUÉ TE ALEJAS
+capricornio-persona signo=CAPRICORNIO+♑ | *Capricornio.* / Dijiste: tengo *trabajo.*
+capricornio-ojo corte | No tenías trabajo.
+
+reloj titulo=QUÉ_TE_PASA latido | Un día *necesitaste* a alguien. / Lo insinuaste. / Nadie lo entendió.
+
+capricornio-persona2 titulo=CÓMO_SE_NOTA | Resuelves. / Pagas. / Preguntas si hace falta *algo* más.
+
+juntos titulo=QUÉ_TE_FRENA silencio | Que alguien diga: / hoy me encargo *yo.*
+
+copas titulo=TU_CONSEJO | Di: hoy *no* puedo. / Tres palabras. / El techo no se cae.
+
+capricornio-perfil apaga | La cabra sube *sola...*
+capricornio-accion corte final | pero siempre mira / si *alguien* la sigue.

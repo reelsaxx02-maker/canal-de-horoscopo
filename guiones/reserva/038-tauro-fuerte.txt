@@ -1,0 +1,14 @@
+# TAURO|♉||#2f8f4e|LO QUE TE HACE FUERTE
+tauro-accion signo=TAURO+♉ | *Tauro.* / Te dijeron: *déjalo* ya.
+tauro-persona corte | Y te sentaste a seguir.
+
+reloj titulo=LO_QUE_CREEN latido | Creen que eres *lento.* / Lenta. / Que no te enteras.
+
+tauro-persona2 titulo=LA_VERDAD | Lo viste *todo.* / Lo pensaste tres veces. / Por eso no te moviste.
+
+rosa titulo=TU_FUERZA silencio | Cuando todos se *cansan,* / tú pones otro café.
+
+puerta titulo=TU_CONSEJO | Aguantar no es *siempre* ganar. / Elige / qué merece tu espalda.
+
+tauro-ojo apaga | Empujar a un toro es *fácil...*
+tauro-firme corte final | *moverlo,* / no.

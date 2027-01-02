@@ -1,0 +1,58 @@
+# HOY|☽||#8a1010|10 DE ENERO
+bosque | La Luna / acaba de *volver.*
+
+llave latido titulo=10_DE_ENERO | Es un hilo de *luz.* / Alcanza para empezar. / Busca tu *signo.*
+
+escorpio-cara signo=ESCORPIO+♏ | *Escorpio.* Alguien en tu casa / camina más *despacio* hoy. / Acompáñalo.
+
+escorpio-persona signo=ESCORPIO+♏ | Arregla eso que *gotea.* / La llave. / O la conversación.
+
+sagitario-perfil signo=SAGITARIO+♐ | *Sagitario.* Dices: te llamo *luego.* / Luego es hoy.
+
+sagitario-cara signo=SAGITARIO+♐ | Venus te abre una *puerta.* / Entra sin contar / toda tu vida.
+
+capricornio-persona2 signo=CAPRICORNIO+♑ | *Capricornio.* Nadie sabe / cuánto te *costó.* / Cuéntaselo a uno.
+
+capricornio-cara signo=CAPRICORNIO+♑ | Cobra lo que te *deben.* / Con una frase. / Sin explicar de más.
+
+acuario-perfil signo=ACUARIO+♒ | *Acuario.* La Luna sigue / en tu *signo.* / Alguien quiere leerte mejor.
+
+acuario-firme signo=ACUARIO+♒ | Ponte *primero* / en tu propia lista. / Hoy, una sola cosa.
+
+piscis-persona signo=PISCIS+♓ | *Piscis.* Soñaste con *alguien.* / No lo analices. / Salúdalo.
+
+piscis-perfil signo=PISCIS+♓ | Guarda una hora / para no hacer *nada.* / Y defiéndela.
+
+aries-accion signo=ARIES+♈ | *Aries.* En el grupo / hay alguien *nuevo.* / Siéntate a su lado.
+
+aries-persona2 signo=ARIES+♈ | Pide *ayuda* / antes de romperlo. / Tú sabes qué.
+
+copas trueno | *Despacio.* / Aún falta tu *signo.*
+
+tauro-persona signo=TAURO+♉ | *Tauro.* Trabajas para los *tuyos.* / Hoy llega temprano. / Eso querían.
+
+tauro-firme signo=TAURO+♉ | Te van a comparar. / No *contestes.* / Termina lo tuyo.
+
+geminis-cara signo=GÉMINIS+♊ | *Géminis.* Tu pareja te *aburre.* / ¿O hace cuánto / no le preguntas algo?
+
+geminis-firme signo=GÉMINIS+♊ | Aprende *una* palabra nueva. / Úsala hoy. / Así se abre un viaje.
+
+cancer-perfil signo=CÁNCER+♋ | *Cáncer.* Te prometieron *algo.* / Pregunta la fecha. / Con voz suave.
+
+cancer-persona signo=CÁNCER+♋ | Lo que se reparte, / se *cuenta.* / Delante de los dos.
+
+leo-persona signo=LEO+♌ | *Leo.* Siempre eliges *tú* / la película. / Hoy, que elija el otro.
+
+leo-cara signo=LEO+♌ | Un acuerdo viejo / pide *aire.* / Siéntense a hablarlo.
+
+virgo-ojo signo=VIRGO+♍ | *Virgo.* Notas cada *error.* / Hoy di en voz alta / un acierto.
+
+virgo-cara signo=VIRGO+♍ | Bebe agua. / Estira la *espalda.* / Después, la lista.
+
+libra-accion signo=LIBRA+♎ | *Libra.* Coqueteas / y luego *dudas.* / Hoy, no dudes tan rápido.
+
+libra-persona signo=LIBRA+♎ | Canta mal. / Baila *peor.* / Te hacía falta.
+
+espejo apaga | La Luna no volvió *entera...*
+
+anular corte final | y aun así / *volvió.*

@@ -6,6 +6,8 @@
 
 - 1 de enero de 2027: serie nueva «por qué te alejas» (desde 025): gancho en dos golpes que se contradicen («Ayer, cien mensajes. Hoy, ninguno.»). Comparar con «nunca se lo digas».
 
+- 2 de enero de 2027: los planos de ambiente cambian en cada vídeo (antes las manos salían en todos) y cada sección enseña algo distinto, desde el 031. Empieza la serie «lo que te hace fuerte» (037).
+
 ## 31 de diciembre de 2026: primera mirada (6 vídeos, muestra muy pequeña)
 | Vídeo | Hora | TikTok: vistas | Me gusta | Visto de media | Facebook: impresiones | Reacciones |
 |---|---|---|---|---|---|---|

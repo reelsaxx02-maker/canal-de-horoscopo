@@ -1,0 +1,14 @@
+# PISCIS|♓||#2aa7a0|POR QUÉ TE ALEJAS
+piscis-cara signo=PISCIS+♓ | *Piscis.* / No *cerraste* la puerta.
+piscis-persona corte | Solo dejaste de estar.
+
+anular titulo=QUÉ_TE_PASA latido | Perdonaste. / Y perdonaste. / Un día *no* te dolió. / Eso te asustó.
+
+piscis-persona2 titulo=CÓMO_SE_NOTA | Dices que *sí* a todo. / Y tus ojos / están en otra parte.
+
+rosa titulo=QUÉ_TE_FRENA silencio | Que alguien *note* / que llevas días callando.
+
+llave titulo=TU_CONSEJO | Dilo cuando *duele.* / No cuando ya no duele.
+
+piscis-ojo apaga | El pez no dice *adiós...*
+piscis-accion corte final | un día miras el agua / y ya *no* está.

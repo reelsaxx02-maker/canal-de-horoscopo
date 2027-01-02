@@ -1,0 +1,14 @@
+# ARIES|♈||#b5171a|LO QUE TE HACE FUERTE
+aries-persona2 signo=ARIES+♈ | *Aries.* / Nadie te vio *llorar.*
+aries-ojo corte | Al día siguiente, llegaste antes que todos.
+
+fuego titulo=LO_QUE_CREEN latido | Creen que no te *duele.* / Que eres de piedra. / Te conviene que lo crean.
+
+aries-persona titulo=LA_VERDAD | Te *tiemblan* las manos. / Y las usas igual.
+
+hilo titulo=TU_FUERZA silencio | No es la *rabia.* / Es empezar otra vez / sin que nadie aplauda.
+
+llave titulo=TU_CONSEJO | Guarda un poco / para *ti.* / Hoy no empujes a nadie.
+
+aries-perfil apaga | El carnero *cae...*
+aries-accion corte final | y se levanta / con la *cabeza* por delante.

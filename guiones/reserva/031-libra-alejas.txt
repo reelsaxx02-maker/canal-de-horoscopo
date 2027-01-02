@@ -1,0 +1,14 @@
+# LIBRA|♎||#3f6fb5|POR QUÉ TE ALEJAS
+libra-persona signo=LIBRA+♎ | *Libra.* / Dijiste: no estoy *enojado.*
+libra-ojo corte | Ni enojada. Y cerraste la puerta bajito.
+
+copas titulo=QUÉ_TE_PASA latido | Cediste en la cena. / Cediste en el viaje. / Un día no quedaba *nada* tuyo.
+
+libra-persona2 titulo=CÓMO_SE_NOTA | Sigues siendo *amable.* / Demasiado amable. / Como con un desconocido.
+
+juntos titulo=QUÉ_TE_FRENA silencio | Que te pregunten: / ¿tú qué *quieres?* / Y esperen la respuesta.
+
+reloj titulo=TU_CONSEJO | Di que *no* / en algo pequeño. / Esta misma semana.
+
+libra-firme apaga | La balanza aguanta *mucho...*
+libra-accion corte final | hasta que un día / se *cae* de un lado.

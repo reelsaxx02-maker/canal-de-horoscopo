@@ -1,0 +1,58 @@
+# HOY|☽||#8a1010|9 DE ENERO
+rosa | Hoy el amor / cambia de *humor.*
+
+anular latido titulo=9_DE_ENERO | Venus y Urano / se miran de *frente.* / Busca tu *signo.*
+
+geminis-cara signo=GÉMINIS+♊ | *Géminis.* Hoy tu pareja / te va a *sorprender.* / No tengas lista la respuesta.
+
+geminis-perfil signo=GÉMINIS+♊ | Lee algo *largo.* / Hasta el final. / Lo echas de menos.
+
+cancer-persona signo=CÁNCER+♋ | *Cáncer.* Guardas un *secreto* / que ya no pesa. / Cuéntalo riendo.
+
+cancer-firme signo=CÁNCER+♋ | Cambia una *rutina* del trabajo. / La que más te cansa.
+
+leo-perfil signo=LEO+♌ | *Leo.* Alguien quiere / caminar *contigo.* / No delante. No detrás.
+
+leo-persona2 signo=LEO+♌ | Antes de aceptar ese trato, / pregunta: / ¿y si sale *mal?*
+
+virgo-cara signo=VIRGO+♍ | *Virgo.* Hoy tu casa / se *desordena.* / Siéntate igual. Ríete.
+
+virgo-perfil signo=VIRGO+♍ | Haz una sola *cosa.* / Luego otra. / Nunca las dos.
+
+libra-persona2 signo=LIBRA+♎ | *Libra.* Te escribe alguien / que *no* esperabas. / Fíjate si sonríes.
+
+libra-perfil signo=LIBRA+♎ | Vuelve a ese *gusto* / que dejaste por falta de tiempo. / Una hora.
+
+escorpio-persona2 signo=ESCORPIO+♏ | *Escorpio.* En casa / hay una foto *guardada.* / Ponla donde se vea.
+
+escorpio-accion signo=ESCORPIO+♏ | Hoy algo que pagas / sube de *precio.* / Decide si lo sigues queriendo.
+
+hilo trueno | *No sueltes* el hilo. / Aún falta tu *signo.*
+
+sagitario-cara signo=SAGITARIO+♐ | *Sagitario.* Venus en tu *signo.* / Quieres algo nuevo. / Empieza por una pregunta nueva.
+
+sagitario-ojo signo=SAGITARIO+♐ | Manda ese *mensaje* corto. / Sin chistes. / Sin escudo.
+
+capricornio-perfil signo=CAPRICORNIO+♑ | *Capricornio.* Das cosas. / Ellos quieren *tiempo.* / Regala una tarde.
+
+capricornio-persona signo=CAPRICORNIO+♑ | Mira en qué gastas / cuando estás *triste.* / Solo míralo.
+
+acuario-cara signo=ACUARIO+♒ | *Acuario.* La Luna / está en tu *signo.* / Hoy no te escondas.
+
+acuario-accion signo=ACUARIO+♒ | Plutón te pide / *soltar* una versión vieja de ti. / Empieza por la ropa.
+
+piscis-persona2 signo=PISCIS+♓ | *Piscis.* Necesitas estar *solo.* / O sola. / Avisa. Y vuelve.
+
+piscis-firme signo=PISCIS+♓ | En el trabajo / te van a *escuchar.* / Lleva una sola idea.
+
+aries-persona signo=ARIES+♈ | *Aries.* Un amigo / te dice una verdad *incómoda.* / Invítale un café.
+
+aries-cara signo=ARIES+♈ | Tu plan es bueno. / Ponle un *martes.* / Ponle una hora.
+
+tauro-perfil signo=TAURO+♉ | *Tauro.* Te piden un *cambio.* / Di: déjame pensarlo. / Y piénsalo.
+
+tauro-persona2 signo=TAURO+♉ | Alguien mira tu trabajo / en *silencio.* / Hoy, hazlo como siempre.
+
+fuego apaga | El amor / no se *rompe* cuando cambia...
+
+juntos corte final | se rompe / cuando *no* lo dejan.

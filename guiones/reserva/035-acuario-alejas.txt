@@ -1,0 +1,14 @@
+# ACUARIO|♒||#1f7fd6|POR QUÉ TE ALEJAS
+acuario-firme signo=ACUARIO+♒ | *Acuario.* / Estás en la *fiesta.*
+acuario-ojo corte | Y ya te fuiste hace una hora.
+
+espejo titulo=QUÉ_TE_PASA latido | Te empezaron a *necesitar.* / Todos los días. / Y sentiste una cuerda.
+
+acuario-cara titulo=CÓMO_SE_NOTA | Hablas del *mundo.* / De las noticias. / Nunca de ti.
+
+hilo titulo=QUÉ_TE_FRENA silencio | Que te *extrañen* / sin reclamarte nada.
+
+velas titulo=TU_CONSEJO | Di: necesito una *noche.* / Y di / cuál es la mañana.
+
+acuario-perfil apaga | El agua no se deja *agarrar...*
+acuario-accion corte final | pero siempre / *vuelve* a la orilla.

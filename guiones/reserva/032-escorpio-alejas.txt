@@ -1,0 +1,14 @@
+# ESCORPIO|♏||#7a1024|POR QUÉ TE ALEJAS
+escorpio-cara signo=ESCORPIO+♏ | *Escorpio.* / Lo *supiste* antes que nadie.
+escorpio-persona corte | Y no dijiste nada.
+
+hilo titulo=QUÉ_TE_PASA latido | Fue un detalle. / Una *mentira* pequeña. / Para ti, no hay pequeñas.
+
+escorpio-persona2 titulo=CÓMO_SE_NOTA | Preguntas lo que ya *sabes.* / Esperas a ver / si te lo cuentan.
+
+puerta titulo=QUÉ_TE_FRENA silencio | Que te digan la *verdad* / antes de que la encuentres.
+
+fuego titulo=TU_CONSEJO | Di lo que viste. / Una vez. / Sin *interrogatorio.*
+
+escorpio-ojo apaga | El escorpión no *huye...*
+escorpio-accion corte final | se queda quieto / y te *borra.*
