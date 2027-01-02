@@ -41,7 +41,7 @@ acuario-cara signo=ACUARIO+♒ | *Acuario.* La Luna / está en tu *signo.* / Hoy
 
 acuario-accion signo=ACUARIO+♒ | Plutón te pide / *soltar* una versión vieja de ti. / Empieza por la ropa.
 
-piscis-persona2 signo=PISCIS+♓ | *Piscis.* Necesitas estar *solo.* / O sola. / Avisa. Y vuelve.
+piscis-persona signo=PISCIS+♓ | *Piscis.* Necesitas estar *solo.* / O sola. / Avisa. Y vuelve.
 
 piscis-firme signo=PISCIS+♓ | En el trabajo / te van a *escuchar.* / Lleva una sola idea.
 
