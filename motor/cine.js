@@ -55,4 +55,4 @@ function build(){const P=PLAN.planos,G=[...PLAN.glifo],R=s=>rnd(s.length*13+P.le
   if(p.apaga)o.lum=l=>mix(.95,.1,ez(l/Math.max(1,dur*1.1)));
   if(p.final){o.cam=[[.5,.5,1],[.5,.42,1.9]];o.fast=1;o.fog=.28;o.fsp=5;o.ash=100;o.up=2.4;o.shake=(l,u)=>4+30*u*u}
   o.f=l=>fs.forEach(f=>f(l));o.top=l=>tops.forEach(f=>f(l));SH.push(o)});
- SH.push({t0:FIN+.05,im:'',cam:[[0,0,1],[0,0,1]],cut:1,fog:.12,ash:26,top:l=>{const a=ez((l-.1)*2.8);G.forEach((g,k)=>glyph(g,540+(k-(G.length-1)/2)*330,760,G.length>3?150:300,a));const z=fit(PLAN.titulo,118,.18);gold(PLAN.titulo,540,1040,z,a,z*.18);gold(PLAN.pie||'2027',540,1160,56,a,22)}})}
+ SH.push({t0:FIN+.05,im:'',cam:[[0,0,1],[0,0,1]],cut:1,fog:.12,ash:26,top:l=>{const a=ez((l-.1)*2.8);G.forEach((g,k)=>glyph(g,540+(k-(G.length-1)/2)*330,760,G.length>3?150:300,a));const z=fit(PLAN.titulo,118,.18);gold(PLAN.titulo,540,1040,z,a,z*.18);const q=PLAN.pie||'2027',y=fit(q,56,22/56);gold(q,540,1160,y,a,y*22/56)}})}
